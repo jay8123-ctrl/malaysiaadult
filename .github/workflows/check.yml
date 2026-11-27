@@ -1,0 +1,13 @@
+name: Check content
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      # Fails if any item is malformed or docs/data.json was not rebuilt after editing content/.
+      - run: python3 build.py --check

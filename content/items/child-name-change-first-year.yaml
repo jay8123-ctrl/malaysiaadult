@@ -2,6 +2,8 @@ id: child-name-change-first-year
 title: Change or add your baby's name on the birth certificate
 stage: birth
 status: verified
+person_age: {max_years: 1}
+when_needed: true
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sarawak]

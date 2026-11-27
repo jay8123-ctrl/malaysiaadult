@@ -2,6 +2,7 @@ id: mykad-lost
 title: Replace a lost MyKad
 stage: life-events
 status: verified
+person_age: {min_years: 12}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak]

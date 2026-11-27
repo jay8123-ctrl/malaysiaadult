@@ -2,6 +2,7 @@ id: divorce-record-update
 title: Update your JPN record after a civil divorce or annulment (non-Muslims)
 stage: life-events
 status: verified
+person_age: {min_years: 18}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak, overseas]

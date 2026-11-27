@@ -1,0 +1,1390 @@
+{
+ "items": [
+  {
+   "age_window": null,
+   "agency": "Jabatan Imigresen Malaysia (Immigration Department)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak",
+     "overseas"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad or temporary identification document (KPPK 09)",
+    "Previous passport (for renewal)",
+    "Sabah/Sarawak: other documents may be required under state jurisdiction",
+    "Lost passport: police report plus MyKad"
+   ],
+   "fees": [
+    {
+     "amount": "RM200",
+     "label": "Age 18–59, 5-year passport"
+    },
+    {
+     "amount": "RM350",
+     "label": "Age 18–59, 10-year passport"
+    },
+    {
+     "amount": "RM100 / RM175",
+     "label": "Age 60 and above, 5-year / 10-year"
+    },
+    {
+     "amount": "RM100",
+     "label": "Student under 21 in a bachelor's degree programme abroad (5-year)"
+    },
+    {
+     "amount": "RM100",
+     "label": "Hajj pilgrim with Tabung Haji offer letter (5-year)"
+    },
+    {
+     "amount": "Free",
+     "label": "OKU card holder aged 18 and above (10-year)"
+    }
+   ],
+   "id": "adult-passport",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "Jabatan Imigresen Malaysia — Pasport Malaysia Antarabangsa",
+     "url": "https://www.imi.gov.my/index.php/perkhidmatan-utama/pasport/pasport-malaysia-antarabangsa/"
+    }
+   ],
+   "stage": "age-18",
+   "status": "verified",
+   "title": "Apply for or renew your Malaysian passport (adult)",
+   "when": {
+    "deadline": "No deadline",
+    "trigger": "You need to travel overseas"
+   },
+   "when_needed": true,
+   "where_how": "At an Immigration passport office (photo taken at the counter with a live camera — no hat, hair must not cover the face or forehead for those wearing tudung, no glasses or contact lenses). Malaysians abroad apply through the Malaysian mission (embassy/consulate)."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Completed form JPN.LM12 (Peninsular birth) / N1 (Sabah birth) / X (Sarawak birth) (original)",
+    "Applicant's MyKad or identity document (original and copy)"
+   ],
+   "fees": [
+    {
+     "amount": "RM5",
+     "label": "Birth certificate extract (Cabutan)"
+    },
+    {
+     "amount": "RM10",
+     "label": "Birth register search result (Keputusan Carian)"
+    }
+   ],
+   "id": "birth-certificate-copy",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Carian/Cabutan Daftar Kelahiran (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/carian-cabutan-daftar-kelahiran-semenanjung/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Kelahiran (FAQ)",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slkelahiran/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Get a copy (extract) of a birth certificate",
+   "when": {
+    "deadline": "No deadline",
+    "trigger": "Birth certificate is lost, damaged or destroyed, or you need an official copy"
+   },
+   "when_needed": true,
+   "where_how": "In person at a nearby JPN office. At Peninsular offices you can apply for births registered in Peninsular (form JPN.LM12), Sabah (form N1) or Sarawak (form X).",
+   "who_can_apply": [
+    "The certificate owner (who already has a MyKad or passport)",
+    "Mother or father (including lawful adoptive parents)",
+    "Lawful husband or wife",
+    "Child (including adopted or step-child)",
+    "Siblings, grandparents, biological grandchildren",
+    "Lawful guardian (with JKM Form 13 or a court order)",
+    "Law firms, statutory bodies and government agencies, with official letters"
+   ]
+  },
+  {
+   "age_window": {
+    "from": 0,
+    "to": 60
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN, National Registration Department)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Birth registration form JPN.LM01, fully completed (original)",
+    "Birth confirmation form from the hospital, or a doctor's confirmation letter for a home birth (original)",
+    "Police report and AM80 declaration (original and copy) — listed by JPN; ask the counter whether it applies to your case",
+    "Antenatal card (Buku Rawatan Mengandung) or pregnancy treatment card (original and copy)",
+    "MyKad or identity document of the mother and father (original and copy)",
+    "MyKad or identity document of the informant, if not the mother or father (original and copy)",
+    "Death certificate of the mother or father, if relevant (original and copy)",
+    "Parents' marriage or divorce documents (original and copy)",
+    "AM80 declaration if the mother did not get antenatal care",
+    "Utility bill (water, electricity, Astro or phone), if your home address differs from the address on the parent's MyKad"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Registration within 60 days"
+    },
+    {
+     "amount": "RM50",
+     "label": "Late registration (after 60 days)"
+    }
+   ],
+   "id": "birth-registration-peninsular",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "Non-Muslims, child born outside marriage: the father's details are not recorded in the birth register unless the mother and the man who acknowledges he is the father apply together and both sign the register.",
+    "Forms on the JPN website are for reference only; use the original form at the counter."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Kelahiran Biasa (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-semenanjung/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kelahiran (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-semenanjung/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Kelahiran (FAQ)",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slkelahiran/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Register the birth (Peninsular Malaysia)",
+   "when": {
+    "deadline": "Within 60 days of the date of birth",
+    "if_late": "After 60 days it becomes a \"late birth registration\" (Pendaftaran Lewat Kelahiran): RM50 fee and a much longer document list (child photos, siblings' documents, family information forms, sponsor declarations, school records if the child is 7 or older).",
+    "trigger": "Baby is born in Peninsular Malaysia"
+   },
+   "when_needed": false,
+   "where_how": "Go in person to a nearby JPN office with the documents.",
+   "who_can_apply": [
+    "Mother or father of the child",
+    "Guardian of the child",
+    "A person who knew about or witnessed the birth",
+    "Both mother and father together (for a child born outside marriage)"
+   ]
+  },
+  {
+   "age_window": {
+    "from": 0,
+    "to": 14
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN) — Sabah",
+   "applies_to": {
+    "region": [
+     "sabah"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form A (birth registration) and Form N1 (extract), fully completed",
+    "Birth confirmation form from the hospital, or a midwife's or doctor's declaration for a home birth (original)",
+    "Antenatal card (Buku Rawatan Mengandung) (original and copy)",
+    "Child health and immunisation card (original and copy)",
+    "MyKad, entry permit or passport of the mother, father and the person reporting the birth (original and copy)",
+    "Parents' marriage or divorce certificate, or death certificate (original and copy)",
+    "Utility bill, if your home address differs from the address on your identity document"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Within 14 days"
+    },
+    {
+     "amount": "RM5",
+     "label": "Day 15–42 (Lambat)"
+    },
+    {
+     "amount": "RM10",
+     "label": "After 42 days (Lewat)"
+    }
+   ],
+   "id": "birth-registration-sabah",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "The 14-day deadline in Sabah is much shorter than the 60 days in Peninsular Malaysia."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Kelahiran Biasa (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-sabah/"
+    },
+    {
+     "title": "JPN — Pendaftaran Kelahiran Lambat (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-lambat-sabah/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kelahiran (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-sabah/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Register the birth (Sabah)",
+   "when": {
+    "deadline": "Within 14 days of the date of birth (free)",
+    "if_late": "Day 15 to day 42 counts as \"slow registration\" (Pendaftaran Kelahiran Lambat), with an RM5 fee. After 42 days it becomes \"late registration\" (Pendaftaran Lewat Kelahiran): RM10 fee, done at a JPN Sabah office, with a much longer document list (photos, two witness declarations, siblings' documents, family information forms BMK-81/81A, statutory declaration JPN.LM27 by two sponsors).",
+    "trigger": "Baby is born in Sabah"
+   },
+   "when_needed": false,
+   "where_how": "Go in person to any JPN counter with the documents.",
+   "who_can_apply": [
+    "Mother or father of the child",
+    "The child's lawful guardian",
+    "A person who knows about the birth"
+   ]
+  },
+  {
+   "age_window": {
+    "from": 0,
+    "to": 14
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN) — Sarawak",
+   "applies_to": {
+    "region": [
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form I (birth registration) and Form X (extract), fully completed",
+    "Birth confirmation form from the hospital, or a midwife's or doctor's declaration for a home birth (original)",
+    "Antenatal card (Buku Rawatan Mengandung) (original and copy)",
+    "MyKad, entry permit or passport of the mother, father and the person reporting the birth (original and copy)",
+    "Parents' marriage or divorce certificate (original and copy)",
+    "Parents' death certificate, if relevant (original and copy)",
+    "Utility bill, if your home address differs from the address on your identity document"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Within 14 days"
+    },
+    {
+     "amount": "RM5",
+     "label": "Day 15–42 (Lambat)"
+    },
+    {
+     "amount": "Not stated by JPN — ask the counter",
+     "label": "After 42 days (Lewat)"
+    }
+   ],
+   "id": "birth-registration-sarawak",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "The 14-day deadline in Sarawak is much shorter than the 60 days in Peninsular Malaysia.",
+    "For late registration, the two sponsors must be 21 or older and at least 15 years older than the child."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Kelahiran Biasa (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-sarawak/"
+    },
+    {
+     "title": "JPN — Pendaftaran Kelahiran Lambat (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-lambat-sarawak/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kelahiran (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-sarawak/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Register the birth (Sarawak)",
+   "when": {
+    "deadline": "Within 14 days of the date of birth (free)",
+    "if_late": "Day 15 to day 42 counts as \"slow registration\" (Pendaftaran Kelahiran Lambat), with an RM5 fee. After 42 days it becomes \"late registration\" (Pendaftaran Lewat Kelahiran) at a JPN Sarawak office, with a much longer document list (Tuai Rumah/Ketua Kampung and midwife confirmation forms, photos, siblings' documents, BMK-81/81A, statutory declaration SA-81 by two sponsors). JPN's page does not state the fee for late registration — ask the counter.",
+    "trigger": "Baby is born in Sarawak"
+   },
+   "when_needed": false,
+   "where_how": "Go in person to a JPN counter in Sarawak with the documents.",
+   "who_can_apply": [
+    "Mother or father of the child",
+    "The child's lawful guardian",
+    "A person who knows about the birth",
+    "Both mother and father together (for a child born outside marriage)"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Peninsular: form JPN.LM21 (original), the child's birth certificate (original), parents' MyKad (original and copy), AM80 declaration by both parents (original), family information form BMK81 (original), parents' marriage documents if any",
+    "Sarawak: Form VII and Form X, a sworn declaration, BMK81 and BMK81A, the child's birth certificate, applicant's MyKad, the child's passport/insurance/bank book if any, child photos (3R and passport size), school letter if in school, a Penghulu's declaration, parents' MyKad, and JKM custody letter plus parents' consent letter if a guardian applies"
+   ],
+   "fees": [
+    {
+     "amount": "RM5",
+     "label": "Peninsular — change name, child under 1 year"
+    },
+    {
+     "amount": "RM50",
+     "label": "Peninsular — add name to 'no name' registration, child aged 1 to 21"
+    },
+    {
+     "amount": "RM2 application + RM5 approval + RM5 new birth certificate extract",
+     "label": "Sarawak — change or add name, child under 1 year"
+    }
+   ],
+   "id": "child-name-change-first-year",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "JPN's website did not have an equivalent page for Sabah when we checked. Ask a JPN Sabah office."
+   ],
+   "person_age": {
+    "max": 365
+   },
+   "sources": [
+    {
+     "title": "JPN — Pengubahan nama kanak-kanak di bawah 1 tahun (Semenanjung, seksyen 15(1))",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-151-dalam-sijil-kelahiran-bagi-pengubahan-nama-kanak-kanak-berumur-di-bawah-1-tahun-semenanjung/"
+    },
+    {
+     "title": "JPN — Kemasukan nama kanak-kanak di bawah 21 tahun (Semenanjung, seksyen 15(2)(a))",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-152a-dalam-sijil-kelahiran-bagi-kemasukan-nama-kanak-kanak-berumur-di-bawah-21-tahun-semenanjung/"
+    },
+    {
+     "title": "JPN — Pengubahan nama kanak-kanak di bawah 1 tahun (Sarawak, seksyen 13)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-13-dalam-sijil-kelahiran-bagi-pengubahan-nama-kanak-kanak-di-bawah-satu-1-tahun-sarawak/"
+    },
+    {
+     "title": "JPN — Kemasukan nama kanak-kanak kurang 1 tahun (Sarawak, seksyen 12)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-12-dalam-sijil-kelahiran-bagi-kemasukan-nama-kanak-kanak-kurang-daripada-satu-1-tahun-sarawak/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Change or add your baby's name on the birth certificate",
+   "when": {
+    "deadline": "Changing a registered name: only within 1 year of the date of birth (Peninsular and Sarawak). Adding a name to a \"no name\" registration: Sarawak — under 1 year; Peninsular — the RM5 route is for name changes under 1 year, while adding a name for a child aged 1 to 21 costs RM50.",
+    "if_late": "JPN states name changes on the birth certificate can only be made within the first year. Plan the name carefully before registering.",
+    "trigger": "You want to change the registered name, or the baby was registered without a name (\"Tanpa Nama\" / \"Tiada Bernama\")"
+   },
+   "when_needed": true,
+   "where_how": "In person at a JPN office in the same region (Peninsular office for Peninsular births; JPN Sarawak counter for Sarawak births).",
+   "who_can_apply": [
+    "Biological mother or father",
+    "Lawful guardian (with a care-and-custody letter from JKM, the Social Welfare Department)"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Imigresen Malaysia (Immigration Department)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Born in Malaysia: the child's birth certificate; MyKad or temporary identification document (KPPK 09) — as listed by Immigration; previous passport (for renewal); MyKad of the mother/father/lawful guardian (the mother or father must attend)",
+    "Born overseas: Form W / Form H / certificate confirming citizenship status; previous passport (for renewal); parent's MyKad (the mother or father must attend); birth certificate extract obtained after arriving in Malaysia",
+    "Sabah/Sarawak: Immigration may ask for other documents under state jurisdiction",
+    "Special cases (one or both parents deceased, parents divorced with a travel restriction, adopted child, OKU child): see the Immigration page for the extra documents"
+   ],
+   "fees": [
+    {
+     "amount": "RM100",
+     "label": "Under 12 years (5-year passport)"
+    },
+    {
+     "amount": "RM200",
+     "label": "Under 18 years (5-year passport)"
+    },
+    {
+     "amount": "Free",
+     "label": "OKU child under 18 with OKU card (5-year passport)"
+    },
+    {
+     "amount": "Not available for applicants under 18",
+     "label": "10-year passport"
+    }
+   ],
+   "id": "child-passport",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "Photo rules for children under 4: one 35mm x 50mm photo with a plain WHITE background and no shadows.",
+    "Lost passport replacement needs a police report and the same documents as a first application."
+   ],
+   "person_age": {
+    "max": 6574
+   },
+   "sources": [
+    {
+     "title": "Jabatan Imigresen Malaysia — Pasport Malaysia Antarabangsa",
+     "url": "https://www.imi.gov.my/index.php/perkhidmatan-utama/pasport/pasport-malaysia-antarabangsa/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Apply for your child's Malaysian passport",
+   "when": {
+    "deadline": "No deadline — apply before you book travel",
+    "trigger": "Your child needs to travel overseas (any age, including newborns)"
+   },
+   "when_needed": true,
+   "where_how": "At an Immigration passport office. The child's photo is taken at the counter with a live camera. For applicants under 18, the mother or father must be present."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "overseas",
+     "peninsular"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form JPN.LK01 (overseas death update)",
+    "Deceased's original MyKad or identity document",
+    "Applicant's MyKad or identity document (original and copy)",
+    "Proof of death: foreign death certificate (original and one copy), hospital death confirmation letter (original and copy), and death confirmation letter from the Malaysian embassy in that country (original and copy)"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Report"
+    }
+   ],
+   "id": "death-overseas-report",
+   "in_checklist": false,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Laporan Kematian Luar Negara (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/laporan-kematian-luar-negara-semenanjung/"
+    }
+   ],
+   "stage": "death",
+   "status": "verified",
+   "title": "Report a Malaysian's death that happened overseas",
+   "when": {
+    "deadline": "None stated",
+    "trigger": "A Malaysian dies outside Malaysia (every such death must be reported to JPN)"
+   },
+   "when_needed": false,
+   "where_how": "At any JPN office in Peninsular Malaysia. JPN updates its records and issues a Death Confirmation Letter (Perakuan Pengesahan Kematian). This is the Peninsular procedure; Sabah has its own page on JPN's site.",
+   "who_can_apply": [
+    "Husband or wife",
+    "Child aged 18 or above",
+    "Mother or father",
+    "Full sibling aged 18 or above",
+    "A person who knows about the death and can provide evidence"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Hospital / PDRM / DBKL (confirming agency), then Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Blue copy of the Death Register / Burial Permit JPN.LM02 (Pin.1/11)",
+    "Deceased's original MyKad or identity document",
+    "Informant's MyKad or identity document (original and copy)",
+    "Doctor's certificate of cause of death, form JPN.LM09 or JPN.LM10 (post-mortem), if the death was in hospital (original)"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Registration and death certificate"
+    }
+   ],
+   "id": "death-registration-peninsular",
+   "in_checklist": false,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Biasa Kematian (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-semenanjung/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kematian (Semenanjung)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-semenanjung/"
+    }
+   ],
+   "stage": "death",
+   "status": "verified",
+   "title": "Register a death and get the death certificate (Peninsular Malaysia)",
+   "when": {
+    "deadline": "Report the death to a death-confirming agency (hospital, police/PDRM, or DBKL) first — you need the burial permit before burial. JPN's page does not state a day limit for collecting the death certificate.",
+    "if_late": "JPN's late death registration (RM50, two sponsors, statutory declaration JPN.LM28) applies to deaths registered after the 7th day — but JPN states this only for deaths that happened before 1 December 2011.",
+    "trigger": "A person dies in Peninsular Malaysia"
+   },
+   "when_needed": false,
+   "where_how": "1) Report the death to the hospital, police or DBKL. They issue the Death Register / Burial Permit JPN.LM02 (Pin.1/11) — you get the BLUE copy. 2) Give a copy to the cemetery keeper for burial. 3) The agency sends the grey copy to JPN within 7 working days. 4) Go to the JPN office to collect the death certificate.",
+   "who_can_apply": [
+    "Who can collect the death certificate: the deceased's mother or father, husband or wife, children, full siblings, or the informant named on JPN.LM02"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN) — Sabah",
+   "applies_to": {
+    "region": [
+     "sabah"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form B (death registration) and Form N2 (extract), fully completed",
+    "Police report if the death happened at home (original and copy)",
+    "Death confirmation or certificate if the death happened in hospital (original and copy)",
+    "MyKad, entry permit or passport of the heir/informant (original and copy)",
+    "Deceased's original MyKad or identity document — if missing, a police report"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Within 24 hours"
+    },
+    {
+     "amount": "RM5",
+     "label": "Day 2–10"
+    },
+    {
+     "amount": "RM10",
+     "label": "After day 10"
+    }
+   ],
+   "id": "death-registration-sabah",
+   "in_checklist": false,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Biasa Kematian (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-sabah/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lambat Kematian (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lambat-kematian-sabah/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kematian (Sabah)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-sabah/"
+    }
+   ],
+   "stage": "death",
+   "status": "verified",
+   "title": "Register a death (Sabah)",
+   "when": {
+    "deadline": "Within 24 hours of the death (free)",
+    "if_late": "Day 2 to day 10: RM5 processing fee (\"lambat\"). After day 10: late registration (\"lewat\"), RM10, and only the deceased's mother, father, child, sibling, spouse (or the investigating police officer if there are no heirs) can apply, with a statement from the Native Chief or Village Head and a witness declaration.",
+    "trigger": "A person dies in Sabah"
+   },
+   "when_needed": false,
+   "where_how": "In person at a JPN counter.",
+   "who_can_apply": [
+    "An heir of the deceased",
+    "A person who knows about the death"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN) — Sarawak",
+   "applies_to": {
+    "region": [
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form III and Form XI, fully completed",
+    "Confirmation from the deceased's Community Leader or Ketua Kaum",
+    "Police report if the death happened at home (original and copy)",
+    "Medical Certificate of the Cause of Death (Form VIII) / After Post-Mortem (Form IX)",
+    "MyKad, entry permit or passport of the informant (original and copy)",
+    "Deceased's MyKad or identity document — if missing, a police report"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Within 24 hours"
+    },
+    {
+     "amount": "RM5",
+     "label": "Day 2–7"
+    },
+    {
+     "amount": "RM10",
+     "label": "After 7 days"
+    }
+   ],
+   "id": "death-registration-sarawak",
+   "in_checklist": false,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran Biasa Kematian (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-sarawak/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lambat Kematian (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lambat-kematian-sarawak/"
+    },
+    {
+     "title": "JPN — Pendaftaran Lewat Kematian (Sarawak)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-sarawak/"
+    }
+   ],
+   "stage": "death",
+   "status": "verified",
+   "title": "Register a death (Sarawak)",
+   "when": {
+    "deadline": "Within 24 hours of the time of death (free)",
+    "if_late": "Day 2 to day 7: RM5 processing fee (\"lambat\"). After 7 days: late registration (\"lewat\"), RM10, and only the deceased's mother, father, child, sibling, spouse (or the investigating police officer if there are no heirs) can apply.",
+    "trigger": "A person dies in Sarawak"
+   },
+   "when_needed": false,
+   "where_how": "In person at a JPN counter.",
+   "who_can_apply": [
+    "An heir of the deceased",
+    "A person who knows about the death"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak",
+     "overseas"
+    ],
+    "religion": [
+     "non-muslim"
+    ]
+   },
+   "documents": [
+    "MyKad or official identity document (original)",
+    "Valid passport and visa (original and copy)",
+    "Decree Nisi Absolute / annulment / High Court order (original)",
+    "If relevant: foreign divorce certificate, copy of the marriage register, letter of authority if a lawyer acts for you"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Record update"
+    },
+    {
+     "amount": "RM5",
+     "label": "Replacement record-update letter (JPN.KC32)"
+    }
+   ],
+   "id": "divorce-record-update",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "If you lost your Decree Nisi Absolute, get the original from your lawyer or a certified copy from the High Court."
+   ],
+   "person_age": {
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "JPN — Pengemaskinian rekod perkahwinan (perceraian/pembatalan)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/perkahwinan/perceraian/pengemaskinian-rekod-perkahwinan-perceraian-pembatalan/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Perkahwinan dan Perceraian",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slperkahwinan/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Update your JPN record after a civil divorce or annulment (non-Muslims)",
+   "when": {
+    "deadline": "None stated",
+    "trigger": "The court has granted a Decree Nisi Absolute (divorce/annulment), or a Malaysian High Court declaration for a foreign divorce"
+   },
+   "when_needed": false,
+   "where_how": "Decrees in the court e-filing system: JPN Putrajaya HQ or a state JPN HQ. Decrees without e-filing: Putrajaya HQ only, and only the original decree is accepted (a photocopy must be certified by the issuing court). A divorce obtained overseas first needs a declaration order from the Malaysian High Court. Check status at semakceraisivil.jpn.gov.my."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "non-muslim"
+    ]
+   },
+   "documents": [
+    "Form JPN.KC02 (Notice of Marriage and Written Declaration) — original only, from any JPN office",
+    "Malaysian citizen: MyKad (original and copy); latest birth certificate if no identity card (original and copy); one passport-size colour photo, blue or white background, per person",
+    "If relevant: divorce certificate, death certificate (of former spouse), name-change certificate, citizenship confirmation (original and copy)",
+    "Police / armed forces members: permission-to-marry letter (or HRMIS Lampiran A signed by a superior officer for police)",
+    "Foreign partner: MyPR/MyKAS, or valid passport and visa showing arrival date; marital status confirmation letter from their government; birth certificate; photo. Partners from Muslim-majority countries need a religion confirmation letter from their country.",
+    "Documents not in Malay or English must be translated by a certified translator"
+   ],
+   "fees": [
+    {
+     "amount": "RM10",
+     "label": "Marriage certificate"
+    },
+    {
+     "amount": "RM20",
+     "label": "Marriage registration (on the ceremony day)"
+    },
+    {
+     "amount": "RM100",
+     "label": "Special licence to waive the 21-day notice (if approved)"
+    }
+   ],
+   "id": "marriage-civil-non-muslim",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "Mixed couple with a non-citizen: if you apply at a JPN office other than Putrajaya HQ or a state JPN HQ, you need a 'Surat Pengesahan Taraf Perkahwinan Dalam Negara' first.",
+    "A non-citizen must have stayed in Malaysia for 7 consecutive days and can only apply on the 8th day."
+   ],
+   "person_age": {
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran perkahwinan bukan Islam tanpa lesen (Akta 164)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-perkahwinan-di-malaysia-bagi-pemohon-bukan-beragama-islam-dengan-permohonan-tanpa-lesen-di-bawah-akta-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Perkahwinan dan Perceraian",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slperkahwinan/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Register a civil marriage at JPN (non-Muslims)",
+   "when": {
+    "deadline": "Not a deadline but a waiting period — the marriage notice is displayed for 21+1 days, then the ceremony is held on an available date. The application is valid for 6 months from the date JPN receives it.",
+    "if_late": "All non-Muslim marriages after 1 March 1982 must be registered under the Law Reform (Marriage and Divorce) Act 1976 (Act 164). A marriage not done under the Act is invalid. Marriages are monogamous; marrying again while a marriage subsists is an offence under section 494 of the Penal Code.",
+    "trigger": "Non-Muslim couple wants to marry"
+   },
+   "when_needed": false,
+   "where_how": "Submit at the JPN office matching the address on your MyKad (or online at oskc.jpn.gov.my; check approval at semakoskc.jpn.gov.my). The ceremony can be held at any JPN office the couple chooses. Both partners must be 21 or older and single, divorced or widowed. To skip the 21-day notice for a ceremony at a JPN office, you can apply for a special licence (form JPN.KC01C) — RM100 if approved."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "non-muslim"
+    ]
+   },
+   "documents": [
+    "Form JPN.KC01B (original, from any JPN office)",
+    "Applicant: MyKad (original and copy), birth certificate, one passport-size colour photo (blue or white background)",
+    "Person giving consent: MyKad or valid identity document (original and copy)",
+    "If relevant: divorce, death, name-change or citizenship documents"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Consent application"
+    }
+   ],
+   "id": "marriage-consent-18-21",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "max": 7670,
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "JPN — Persetujuan perkahwinan 18 hingga bawah 21 tahun (JPN.KC01B)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/perkahwinan/persetujuan-perkawinan-bagi-seseorang-yang-telah-genap-18-tahun-tetapi-belum-genap-21-tahun-jpn-kc01b/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Parental consent to marry (aged 18 to under 21, non-Muslims)",
+   "when": {
+    "deadline": "Consent is valid for 6 months from approval",
+    "trigger": "A non-Muslim aged 18 but not yet 21 wants a civil marriage"
+   },
+   "when_needed": false,
+   "where_how": "At the JPN office receiving your marriage application. The applicant and the person giving consent must both appear before the marriage registrar (or a Malaysian mission if overseas). All normal civil-marriage requirements also apply.",
+   "who_can_apply": [
+    "Consent must come from: the father or mother; the mother only, if the person is illegitimate; the adoptive parent, if adopted; a guardian if both parents died before the person turned 21",
+    "In any other situation, permission from the High Court of Malaysia is needed"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "JPN, or a Malaysian mission (embassy/consulate) abroad",
+   "applies_to": {
+    "region": [
+     "overseas",
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "non-muslim"
+    ]
+   },
+   "documents": [
+    "Form JPN.KC06 (original only)",
+    "MyKad (original and copy)",
+    "Valid passport showing arrival dates in Malaysia and overseas (original and copy)",
+    "Foreign marriage certificate (original and copy) — must be verified by that country's embassy in Malaysia, then re-verified by Wisma Putra (Putrajaya, Kuching or Kota Kinabalu)",
+    "Birth certificate (original and copy)",
+    "One passport-size photo per person (blue or white background)",
+    "If relevant: Immigration travel-movement record, divorce or death certificate, name confirmation letter, religion confirmation letter",
+    "Documents not in Malay or English need a certified translation"
+   ],
+   "fees": [
+    {
+     "amount": "RM20",
+     "label": "Re-registration"
+    },
+    {
+     "amount": "RM100 (first year) + RM50 per year after",
+     "label": "Late penalty"
+    }
+   ],
+   "id": "marriage-overseas-reregister",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "JPN — Pendaftaran semula perkahwinan luar negara (Akta 164)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-semula-perkahwinan-luar-negara-di-bawah-akta-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164-bagi-pasangan-bukan-islam-yang-telah-didaftarkan-sebelum-atau-selepas-1-3/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Perkahwinan dan Perceraian",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slperkahwinan/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Re-register a marriage done overseas (non-Muslims)",
+   "when": {
+    "deadline": "Within 6 months of the overseas marriage (or, per JPN's FAQ, within 6 months of arriving in Malaysia)",
+    "if_late": "Penalty: RM100 for the first year late, plus RM50 for each following year or part of a year.",
+    "trigger": "A Malaysian citizen married under a foreign country's law (compulsory under section 31, Act 164)"
+   },
+   "when_needed": false,
+   "where_how": "In person at a JPN office or a Malaysian mission overseas."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN) + an appointed Assistant Registrar of Marriages (PPP)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "non-muslim"
+    ]
+   },
+   "documents": [
+    "Form JPN.KC01F with the statutory declaration made before a Commissioner for Oaths / JP / magistrate (original only)",
+    "MyKad of each partner (original)",
+    "One passport-size colour photo per person (blue or white background)",
+    "If relevant: divorce or death certificate (original and copy); police/armed forces permission-to-marry letter"
+   ],
+   "fees": [
+    {
+     "amount": "RM20",
+     "label": "Registration"
+    }
+   ],
+   "id": "marriage-temple-church",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "min": 6574
+   },
+   "sources": [
+    {
+     "title": "JPN — Perkahwinan di Penolong Pendaftar Perkahwinan (kuil/gereja/persatuan)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-perkahwinan-di-penolong-pendaftaran-perkahwinan-kuil-gereja-persatuan-agama-di-bawah-aktar-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164/"
+    },
+    {
+     "title": "JPN — Soalan Lazim Perkahwinan dan Perceraian",
+     "url": "https://www.jpn.gov.my/soalan-lazim/slperkahwinan/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Register your marriage at a temple, church or religious association",
+   "when": {
+    "deadline": "Application valid for 6 months from the date received",
+    "trigger": "Non-Muslim couple wants a religious ceremony that is also a legal registration"
+   },
+   "when_needed": false,
+   "where_how": "Only at a temple, church or association where JPN has appointed an Assistant Registrar of Marriages (check the list at semakanppp.jpn.gov.my/carianppp). One partner must follow the religion/custom of that place. Only couples who are BOTH Malaysian citizens can use this route. Both must first go to JPN together to verify marital status, and pay at the JPN marriage counter (receipt issued in the groom's name)."
+  },
+  {
+   "age_window": {
+    "from": 4383,
+    "to": 5844
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak",
+     "overseas"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Form JPN.KP01 (get it at the JPN counter), fully completed",
+    "Child (original): birth certificate, or adoption certificate, citizenship certificate, citizenship status confirmation, citizenship form or Lampiran A (JAKOA)",
+    "Child's passport, if the child lives overseas",
+    "Sponsor (original): MyKad of the mother, father or guardian; foreign passport if the sponsor is not a citizen",
+    "If the child's address differs from the sponsor's: proof of address (utility bill, assessment tax, tenancy agreement, letter from Penghulu/Ketua Kampung/ADUN/MP/employer, etc.)"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Within 30 days of turning 12"
+    },
+    {
+     "amount": "RM10",
+     "label": "12 years 30 days to 16 years"
+    }
+   ],
+   "id": "mykad-age-12",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Permohonan MyKad bagi kanak-kanak 12 tahun",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-mykad-bagi-kanak-kanak-12-tahun/"
+    }
+   ],
+   "stage": "school-age",
+   "status": "verified",
+   "title": "Apply for MyKad when your child turns 12",
+   "when": {
+    "deadline": "Within 30 days of the 12th birthday (free)",
+    "if_late": "From 12 years 30 days up to 16 years: RM10 processing fee. If the child reaches 16 without ever having a MyKad, the separate \"late identity card registration\" process applies, with many more forms.",
+    "trigger": "Child reaches age 12 (compulsory for citizens under Regulation 3, National Registration Regulations 1990)"
+   },
+   "when_needed": false,
+   "where_how": "The child goes to a JPN counter together with a sponsor (penganjur), bringing original documents.",
+   "who_can_apply": [
+    "Child aged 12 to under 16, accompanied by a sponsor: mother or father, or a guardian (grandparent, aunt, uncle, older sister or brother aged over 21)",
+    "Any other sponsor needs a statutory declaration plus a custody confirmation letter from JKM"
+   ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad (original)",
+    "Proof of address (utility bill, assessment tax, tenancy agreement or rent receipt, sale and purchase agreement, letter from Penghulu/Ketua Kampung/ADUN/MP/employer, etc.)"
+   ],
+   "fees": [
+    {
+     "amount": "RM10",
+     "label": "Citizen, if a new card is issued"
+    }
+   ],
+   "id": "mykad-change-address",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "min": 4383
+   },
+   "sources": [
+    {
+     "title": "JPN — Gantian tukar alamat kad pengenalan",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-tukar-alamat-kad-pengenalan/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Update the address on your MyKad",
+   "when": {
+    "deadline": "After moving (no specific number of days stated)",
+    "trigger": "You move to a home where you will live for 90 days or more (Regulation 15)"
+   },
+   "when_needed": false,
+   "where_how": "In person at any JPN counter. Must be a permanent home address in Malaysia — workplace, office, organisation or P.O. Box addresses are not allowed. Under 18: come with a parent or guardian."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Forms (from the JPN counter): JPN.KP01, DL-1 declaration, DL-2 statement by parent/guardian, DL-3 school register extract, DL-4 declaration if never schooled, BMK.81 and BMK.81A family forms, RK-JPN-KP-PU-06-03 (only if the sponsor is someone else)",
+    "Applicant (original and copy): birth/adoption/citizenship certificate or entry permit; a postcard-size full photo; passport (compulsory for entry-permit holders)",
+    "Sponsor (original and copy): MyKad and birth certificate (or passport/citizenship certificate); parents' marriage or divorce certificate (for parents married on or after 1 March 1982)",
+    "Family (original and copy): siblings' and spouse/children's identity documents if relevant; photo of the applicant with parents and siblings; death certificates if relevant; passport photos of applicant, parents and siblings pasted into BMK-81A",
+    "Proof of address"
+   ],
+   "fees": [
+    {
+     "amount": "RM10",
+     "label": "Citizen"
+    }
+   ],
+   "id": "mykad-late-registration",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {
+    "min": 5844
+   },
+   "sources": [
+    {
+     "title": "JPN — Daftar lewat kad pengenalan",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-daftar-lewat-kad-pengenalan-mykad-atau-mypr/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Late MyKad registration (16 or older, never had one)",
+   "when": {
+    "deadline": "Apply as soon as possible",
+    "trigger": "You are 16 or older, never had an identity card, and stayed in Malaysia between ages 12 and 16"
+   },
+   "when_needed": false,
+   "where_how": "Go to a JPN counter with a sponsor (mother, father, or a guardian over 21 such as grandparent, aunt, uncle, older sibling)."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Police report: needed if the card was lost through crime (every time), and compulsory for the second and later losses through carelessness. It must describe the incident and the lost card's details.",
+    "For fee relief as poor/destitute or OKU: confirmation letter or welfare card from JKM, or a letter from JAKOA, Penghulu, Ketua Kampung, District Office or JKKK",
+    "For natural disaster victims: confirmation letter from JKM, Fire and Rescue Department, Penghulu, Ketua Kampung, District Office or JKKK",
+    "Proof of address, if you are changing address at the same time"
+   ],
+   "fees": [
+    {
+     "amount": "RM110 (RM10 application + RM100 processing)",
+     "label": "First loss"
+    },
+    {
+     "amount": "RM310 (RM10 + RM300)",
+     "label": "Second loss"
+    },
+    {
+     "amount": "RM1,010 (RM10 + RM1,000)",
+     "label": "Third and later losses"
+    }
+   ],
+   "id": "mykad-lost",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "No refund once the replacement is processed, even if the old card is found."
+   ],
+   "person_age": {
+    "min": 4383
+   },
+   "sources": [
+    {
+     "title": "JPN — Gantian hilang kad pengenalan",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-hilang-kad-pengenalan-mykad-atau-mypr/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Replace a lost MyKad",
+   "when": {
+    "deadline": "Immediately",
+    "trigger": "Your MyKad is lost (Regulation 13 — you must apply for a replacement immediately)"
+   },
+   "when_needed": false,
+   "where_how": "At any JPN counter, or online via the \"Sistem Gantian MyKad\" on the JPN portal (citizens only, and only if your photo and details do not change; online payment is by credit card only)."
+  },
+  {
+   "age_window": {
+    "from": 6574,
+    "to": 9131
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Your current MyKad (original)",
+    "If you are also changing address, proof of address (utility bill, assessment tax, tenancy agreement, etc.)"
+   ],
+   "fees": [
+    {
+     "amount": "RM10",
+     "label": "Citizen"
+    }
+   ],
+   "id": "mykad-replace-age-18",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Gantian kad pengenalan 18 tahun",
+     "url": "https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-kad-pengenalan-mykad-atau-mypr-18-tahun-warganegara-atau-bukan-warganegara/"
+    }
+   ],
+   "stage": "age-18",
+   "status": "verified",
+   "title": "Replace your MyKad after turning 18 (by age 25)",
+   "when": {
+    "deadline": "Any time from age 18, at the latest when you reach age 25",
+    "trigger": "You turn 18 (Regulation 18, National Registration Regulations 1990)"
+   },
+   "when_needed": false,
+   "where_how": "In person at any JPN counter."
+  },
+  {
+   "age_window": {
+    "from": 0,
+    "to": 365
+   },
+   "agency": "JPN Citizenship Division, or the Malaysian embassy/consulate abroad",
+   "applies_to": {
+    "region": [
+     "overseas"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Child: birth certificate or latest extract, translated into Malay or English by a court, consulate or public translator; entry permit, passport or other travel document; 3 recent passport photos with a blue background; statutory declaration if relevant",
+    "Parents: birth certificates or latest extracts; MyKad (if any); passports; citizenship certificate; marriage documents",
+    "All copies on A4 paper"
+   ],
+   "fees": [
+    {
+     "amount": "RM20",
+     "label": "Application registration fee"
+    },
+    {
+     "amount": "RM10",
+     "label": "Certificate issued by the embassy (if approved)"
+    },
+    {
+     "amount": "RM30",
+     "label": "Certificate issued by the Registrar-General with Home Minister approval"
+    }
+   ],
+   "id": "overseas-birth-registration",
+   "in_checklist": true,
+   "last_verified": "2026-11-27",
+   "notes": [
+    "IMPORTANT: The JPN page describes this as confirming citizenship based on the FATHER's citizenship. A child born before the parents' marriage was registered follows the mother's status (Section 17, Part III, Second Schedule of the Federal Constitution).",
+    "A 2024 constitutional amendment to let Malaysian MOTHERS pass citizenship to children born overseas was reported to take effect around mid-2026. We could not confirm that it has started, and the JPN page does not mention it yet. If you are a Malaysian mother with a non-Malaysian husband, contact JPN or the nearest consulate before applying.",
+    "After the child gets citizenship status, use Form W / Form H to apply for the child's passport."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPN — Taraf kewarganegaraan di bawah Perkara 14 (kelahiran luar negara)",
+     "url": "https://www.jpn.gov.my/perkhidmatan/warganegara/permohonan-taraf-kewarganegaraan-di-bawah-perkara-14-perlembagaan-persekutuan-kelahiran-luar-negara/"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Register a child born overseas as a Malaysian citizen",
+   "when": {
+    "deadline": "Not stated on the JPN page — apply as soon as possible",
+    "trigger": "Your child is born outside Malaysia"
+   },
+   "when_needed": false,
+   "where_how": "The applicant AND the child must appear in person before the Citizenship Registrar or a consular officer — at the JPN Citizenship counter in Putrajaya, any state JPN headquarters, or a Malaysian consulate abroad. Use the original Form D (available at JPN counters and consulates).",
+   "who_can_apply": [
+    "Father or mother",
+    "Guardian or closest relative"
+   ]
+  }
+ ],
+ "last_verified": "2026-11-27",
+ "stages": [
+  {
+   "ages": "Before birth",
+   "id": "pregnancy",
+   "title": "Pregnancy"
+  },
+  {
+   "ages": "0–60 days",
+   "id": "birth",
+   "title": "Birth"
+  },
+  {
+   "ages": "0–6",
+   "id": "early-childhood",
+   "title": "Early childhood"
+  },
+  {
+   "ages": "6–12",
+   "id": "school-age",
+   "title": "School age"
+  },
+  {
+   "ages": "13–17",
+   "id": "teen",
+   "title": "Teenage years"
+  },
+  {
+   "ages": "18",
+   "id": "age-18",
+   "title": "Turning 18"
+  },
+  {
+   "ages": "18–25",
+   "id": "young-adult",
+   "title": "Young adult"
+  },
+  {
+   "ages": "Any age",
+   "id": "life-events",
+   "title": "Life events (any age)"
+  },
+  {
+   "ages": "55–60",
+   "id": "pre-retirement",
+   "title": "Pre-retirement"
+  },
+  {
+   "ages": "60+",
+   "id": "senior",
+   "title": "Senior"
+  },
+  {
+   "ages": "After death",
+   "id": "death",
+   "title": "Death and after"
+  }
+ ]
+}

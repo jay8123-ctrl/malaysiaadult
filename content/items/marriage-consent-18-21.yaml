@@ -2,6 +2,7 @@ id: marriage-consent-18-21
 title: Parental consent to marry (aged 18 to under 21, non-Muslims)
 stage: life-events
 status: verified
+person_age: {min_years: 18, max_years: 21}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak]

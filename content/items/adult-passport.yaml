@@ -2,13 +2,15 @@ id: adult-passport
 title: Apply for or renew your Malaysian passport (adult)
 stage: age-18
 status: verified
+person_age: {min_years: 18}
+when_needed: true
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak, overseas]
   religion: [all]
 when:
   trigger: You need to travel overseas
-  deadline: None
+  deadline: No deadline
 agency: Jabatan Imigresen Malaysia (Immigration Department)
 where_how: >-
   At an Immigration passport office (photo taken at the counter with a live camera — no hat, hair must not

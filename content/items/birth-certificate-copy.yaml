@@ -2,13 +2,14 @@ id: birth-certificate-copy
 title: Get a copy (extract) of a birth certificate
 stage: birth
 status: verified
+when_needed: true
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak]
   religion: [all]
 when:
   trigger: Birth certificate is lost, damaged or destroyed, or you need an official copy
-  deadline: None
+  deadline: No deadline
 agency: Jabatan Pendaftaran Negara (JPN)
 where_how: >-
   In person at a nearby JPN office. At Peninsular offices you can apply for births registered in

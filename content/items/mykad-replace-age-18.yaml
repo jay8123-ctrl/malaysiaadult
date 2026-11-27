@@ -2,6 +2,7 @@ id: mykad-replace-age-18
 title: Replace your MyKad after turning 18 (by age 25)
 stage: age-18
 status: verified
+age_window: {from_years: 18, to_years: 25}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak]

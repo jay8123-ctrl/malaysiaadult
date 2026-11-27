@@ -2,6 +2,7 @@ id: birth-registration-peninsular
 title: Register the birth (Peninsular Malaysia)
 stage: birth
 status: verified
+age_window: {from_days: 0, to_days: 60}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular]

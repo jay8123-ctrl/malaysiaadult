@@ -2,6 +2,7 @@ id: overseas-birth-registration
 title: Register a child born overseas as a Malaysian citizen
 stage: birth
 status: verified
+age_window: {from_days: 0, to_days: 365}
 last_verified: 2026-11-27
 applies_to:
   region: [overseas]

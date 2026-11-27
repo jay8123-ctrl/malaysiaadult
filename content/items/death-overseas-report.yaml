@@ -2,6 +2,7 @@ id: death-overseas-report
 title: Report a Malaysian's death that happened overseas
 stage: death
 status: verified
+in_checklist: false
 last_verified: 2026-11-27
 applies_to:
   region: [overseas, peninsular]

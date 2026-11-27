@@ -2,6 +2,7 @@ id: death-registration-peninsular
 title: Register a death and get the death certificate (Peninsular Malaysia)
 stage: death
 status: verified
+in_checklist: false
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular]

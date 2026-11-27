@@ -2,6 +2,7 @@ id: mykad-late-registration
 title: Late MyKad registration (16 or older, never had one)
 stage: life-events
 status: verified
+person_age: {min_years: 16}
 last_verified: 2026-11-27
 applies_to:
   region: [peninsular, sabah, sarawak]
