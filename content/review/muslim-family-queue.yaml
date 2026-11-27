@@ -1,0 +1,94 @@
+# Muslim marriage, divorce and ruju' — leads, NOT verified (collected 2026-11-27)
+# Each STATE has its own Islamic Family Law Enactment and religious department, so rules, forms and fees differ
+# by state. Leads below are only for the Federal Territories (JAWI, Act 303) and Selangor (JAIS, Enactment 2003).
+# Blocked from this environment: jawi.gov.my, mais.gov.my, islam.gov.my (403); jais.gov.my, jksm.gov.my,
+# esyariah.gov.my (TLS failure). Every lead is from a web-search summary, not a direct read.
+# Several JAWI pages in results appeared years old — confirm everything is current.
+
+- id: muslim-premarriage-course
+  title: Pre-marriage course (Kursus Praperkahwinan Islam, KPPI)
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: >-
+    Compulsory for Muslims who have never married; the certificate must be submitted with the marriage
+    permission application. Exemptions seen — JAWI: previously married, OKU, men 45+, women 40+.
+    JAIS: previously married, muallaf, foreign nationals, never-married people aged 45+.
+    JAIS: certificate has no expiry; online-course certificates accepted only if attended before 2 Jan 2023;
+    course fee seen as RM80 per person on an old JAIS page. JAWI: RM10 to replace a lost/damaged certificate.
+  caveat: Exemption rules differ between JAWI and JAIS; JAIS fee page is ~6 years old.
+  verify_at:
+    - https://www.jais.gov.my/en/soalan-lazim/
+    - https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk
+
+- id: muslim-marriage-permission
+  title: Apply for permission to marry (Kebenaran Berkahwin) — Muslims
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: >-
+    Apply to the state religious department where you live (JAWI requires at least 90 days' residence in the
+    Federal Territories; otherwise a residence confirmation is needed). Selangor applications can be made online
+    via SPPIM. Documents seen: Borang 1 (JAWI, female applicant), MyKad of both, wali's MyKad, KPPI certificate,
+    pre-marriage HIV screening result from a government clinic/hospital (JAIS checklist), white-background passport
+    photos, divorce/death certificate if previously married, embassy statement for foreign partners.
+  caveat: >-
+    No current fee for the permission itself was found. JAWI's HIV requirement was not confirmed (only a
+    "Borang HIV" in its forms list).
+  verify_at:
+    - https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/permohonan-kebenaran-berkahwin-bagi-permohonan-lelaki-luar-wilayah-persekutuan-dan-permohonan-perempuan-di-wilayah-persekutuan-serta-akad-nikah-di-wilayah-persekutuan
+    - https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf
+    - https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf
+
+- id: muslim-marriage-overseas
+  title: Register a Muslim marriage solemnised overseas
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: >-
+    With prior JAWI permission: register within 6 months of the nikah date. Documents: overseas marriage
+    certificate verified by that country's embassy in Malaysia and Wisma Putra's consular division, plus a
+    notification letter from the Malaysian embassy/consulate where the nikah took place. Without permission, or
+    registered after 6 months: first get a Syariah Court marriage confirmation order, then register with form 4P,
+    attaching the fine receipt or a release-from-prosecution letter. JAKIM guidelines: apply at the state
+    religious department within 6 months of returning to Malaysia.
+  verify_at:
+    - https://www.jawi.gov.my/index.php/prkahwinan/senarai-prosedur/pernikahan/daftar-nikah-yang-dilangsungkan-di-luar-negara-dengan-kebenaran-jawi
+    - https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/pendaftaran-nikah-yang-dilangsungkan-di-luar-negara-tanpa-kebenaran-jawi
+    - https://www.islam.gov.my/images/garis-panduan/garis_panduan_pengurusan_perkahwinan_perceraian_dan_rujuk_di_luar_negara.pdf
+
+- id: muslim-divorce-out-of-court
+  title: Talaq pronounced outside court — report within 7 days
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: >-
+    Federal Territories, Act 303 section 55A: a husband who pronounces talaq outside court without the court's
+    permission must report it to the Syariah Court within 7 days. The court investigates whether the talaq is valid
+    under Hukum Syarak and, if so, orders it registered. JAWI registers the divorce after receiving the Syariah
+    Court's registration order. Equivalent provisions exist in state enactments (not yet checked).
+  caveat: Penalty for failing to report within 7 days NOT found — check the offences part of Act 303.
+  verify_at:
+    - http://www2.esyariah.gov.my/esyariah/mal/portalv1/enakmen/Federal_Updated.nsf/b3ac9c218c8efdc4482568310022d8b3/9aa4ed04212a044a48256fd500184618
+    - https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju
+
+- id: muslim-divorce-court
+  title: Divorce through the Syariah Court (Muslims)
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: >-
+    Act 303 section 47 covers divorce by talaq or by court order. File at the Syariah Court where the husband or
+    wife lives. No procedure, fee or timeline details collected yet.
+  verify_at:
+    - http://www2.esyariah.gov.my/esyariah/mal/portalv1/enakmen/Federal_Updated.nsf/b3ac9c218c8efdc4482568310022d8b3/be07751de42d1fb748256fd500115827
+    - https://www.jksm.gov.my/soalan-lazim/?mcat=1
+
+- id: muslim-ruju
+  title: Ruju' (reconciliation during iddah) registration
+  stage: life-events
+  status: unverified
+  applies_to: {religion: [muslim]}
+  lead: None collected yet — covered in the JAIS "Tatacara Pengurusan Nikah, Cerai dan Pembatalan serta Ruju'" PDF.
+  verify_at:
+    - https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf
