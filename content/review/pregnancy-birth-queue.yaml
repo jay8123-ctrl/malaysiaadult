@@ -1,0 +1,76 @@
+# Pregnancy & birth — items not yet verified (checked 2026-11-27)
+- id: maternity-leave-private
+  title: Maternity leave (private sector employee)
+  stage: pregnancy
+  status: unverified
+  lead: >-
+    Secondary sources (law firms Skrine and Rahmat Lim, ACCA) say the Employment (Amendment) Act 2022,
+    in force 1 January 2023, raised maternity leave under section 37 of the Employment Act 1955 from 60 to 98 days.
+    The Employment Act covers Peninsular Malaysia and Labuan; Sabah and Sarawak have their own Labour Ordinances.
+  blocker: >-
+    AGC Laws of Malaysia (lom.agc.gov.my) returned a server database error. jtksm.mohr.gov.my fails at TLS from this environment.
+  verify_at:
+    - https://jtksm.mohr.gov.my
+    - https://lom.agc.gov.my (Act 265, section 37)
+- id: paternity-leave-private
+  title: Paternity leave (private sector employee)
+  stage: birth
+  status: unverified
+  lead: >-
+    Secondary sources say section 60FA of the Employment Act 1955 (from 1 January 2023) gives married male
+    employees 7 consecutive days of paid paternity leave, for up to 5 births.
+  blocker: Same as maternity leave.
+  verify_at:
+    - https://jtksm.mohr.gov.my
+- id: maternity-leave-civil-servant
+  title: Maternity and paternity leave (federal civil servants)
+  stage: pregnancy
+  status: unverified
+  lead: None collected yet.
+  blocker: www.jpa.gov.my fails at TLS from this environment.
+  verify_at:
+    - https://www.jpa.gov.my
+- id: antenatal-booking
+  title: Register the pregnancy at a Klinik Kesihatan (antenatal care)
+  stage: pregnancy
+  status: unverified
+  lead: None collected yet (fees, timing, maternal health record book).
+  blocker: www.moh.gov.my and hq.moh.gov.my return 403 (site blocks automated access); myhealth.moh.gov.my fails at TLS.
+  verify_at:
+    - https://www.moh.gov.my
+    - https://myhealth.moh.gov.my
+- id: newborn-screening
+  title: Newborn screening (G6PD, congenital hypothyroidism, hearing)
+  stage: birth
+  status: unverified
+  lead: None collected yet.
+  blocker: Same as antenatal-booking.
+- id: birth-vaccines
+  title: First vaccines and the National Immunisation Programme schedule
+  stage: birth
+  status: unverified
+  lead: None collected yet.
+  blocker: Same as antenatal-booking.
+- id: mykid
+  title: MyKid (child identity card, under 12)
+  stage: birth
+  status: unverified
+  lead: >-
+    Search results citing malaysia.gov.my and JPN statements say MyKid is optional (not compulsory), free to apply,
+    and open to Malaysian citizen children under 12. The birth certificate is the main document.
+  blocker: >-
+    www.malaysia.gov.my returns 403 to automated access; JPN's identity-card service list has no MyKid page.
+  verify_at:
+    - https://www.malaysia.gov.my/my/personas/ibu-bapa-kepada-anak-kecil-0-6-tahun/menyambut-cahaya-mata/permohonan-mykid
+- id: overseas-birth-mother-citizenship
+  title: Citizenship for overseas-born children of Malaysian mothers (2024 constitutional amendment)
+  stage: birth
+  status: unverified
+  lead: >-
+    News (Malay Mail Jan 2026, The Star Aug 2025, The Edge) reported the Home Minister expected automatic citizenship
+    for overseas-born children of Malaysian mothers to start around June–July 2026. Until then, mothers apply under
+    Article 15(2) of the Federal Constitution. No gazette or official start date was found.
+  blocker: No official commencement notice found; JPN Article 14 page still describes the father-based process.
+  verify_at:
+    - https://www.jpn.gov.my/perkhidmatan/warganegara/
+    - Federal Gazette (Warta Kerajaan)

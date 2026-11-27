@@ -1,0 +1,46 @@
+id: birth-registration-sabah
+title: Register the birth (Sabah)
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [sabah]
+  religion: [all]
+when:
+  trigger: Baby is born in Sabah
+  deadline: Within 14 days of the date of birth (free)
+  if_late: >-
+    Day 15 to day 42 counts as "slow registration" (Pendaftaran Kelahiran Lambat), with an RM5 fee.
+    After 42 days it becomes "late registration" (Pendaftaran Lewat Kelahiran): RM10 fee, done at a
+    JPN Sabah office, with a much longer document list (photos, two witness declarations, siblings'
+    documents, family information forms BMK-81/81A, statutory declaration JPN.LM27 by two sponsors).
+agency: Jabatan Pendaftaran Negara (JPN) — Sabah
+where_how: Go in person to any JPN counter with the documents.
+who_can_apply:
+  - Mother or father of the child
+  - The child's lawful guardian
+  - A person who knows about the birth
+documents:
+  - Form A (birth registration) and Form N1 (extract), fully completed
+  - Birth confirmation form from the hospital, or a midwife's or doctor's declaration for a home birth (original)
+  - Antenatal card (Buku Rawatan Mengandung) (original and copy)
+  - Child health and immunisation card (original and copy)
+  - MyKad, entry permit or passport of the mother, father and the person reporting the birth (original and copy)
+  - Parents' marriage or divorce certificate, or death certificate (original and copy)
+  - Utility bill, if your home address differs from the address on your identity document
+fees:
+  - label: Within 14 days
+    amount: Free
+  - label: Day 15–42 (Lambat)
+    amount: RM5
+  - label: After 42 days (Lewat)
+    amount: RM10
+notes:
+  - The 14-day deadline in Sabah is much shorter than the 60 days in Peninsular Malaysia.
+sources:
+  - title: JPN — Pendaftaran Kelahiran Biasa (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-sabah/
+  - title: JPN — Pendaftaran Kelahiran Lambat (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-lambat-sabah/
+  - title: JPN — Pendaftaran Lewat Kelahiran (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-sabah/

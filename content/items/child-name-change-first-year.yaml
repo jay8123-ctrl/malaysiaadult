@@ -1,0 +1,43 @@
+id: child-name-change-first-year
+title: Change or add your baby's name on the birth certificate
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sarawak]
+  religion: [all]
+when:
+  trigger: You want to change the registered name, or the baby was registered without a name ("Tanpa Nama" / "Tiada Bernama")
+  deadline: >-
+    Changing a registered name: only within 1 year of the date of birth (Peninsular and Sarawak).
+    Adding a name to a "no name" registration: Sarawak — under 1 year; Peninsular — the RM5 route is for
+    name changes under 1 year, while adding a name for a child aged 1 to 21 costs RM50.
+  if_late: >-
+    JPN states name changes on the birth certificate can only be made within the first year. Plan the
+    name carefully before registering.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: In person at a JPN office in the same region (Peninsular office for Peninsular births; JPN Sarawak counter for Sarawak births).
+who_can_apply:
+  - Biological mother or father
+  - Lawful guardian (with a care-and-custody letter from JKM, the Social Welfare Department)
+documents:
+  - "Peninsular: form JPN.LM21 (original), the child's birth certificate (original), parents' MyKad (original and copy), AM80 declaration by both parents (original), family information form BMK81 (original), parents' marriage documents if any"
+  - "Sarawak: Form VII and Form X, a sworn declaration, BMK81 and BMK81A, the child's birth certificate, applicant's MyKad, the child's passport/insurance/bank book if any, child photos (3R and passport size), school letter if in school, a Penghulu's declaration, parents' MyKad, and JKM custody letter plus parents' consent letter if a guardian applies"
+fees:
+  - label: "Peninsular — change name, child under 1 year"
+    amount: RM5
+  - label: "Peninsular — add name to 'no name' registration, child aged 1 to 21"
+    amount: RM50
+  - label: "Sarawak — change or add name, child under 1 year"
+    amount: RM2 application + RM5 approval + RM5 new birth certificate extract
+notes:
+  - JPN's website did not have an equivalent page for Sabah when we checked. Ask a JPN Sabah office.
+sources:
+  - title: JPN — Pengubahan nama kanak-kanak di bawah 1 tahun (Semenanjung, seksyen 15(1))
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-151-dalam-sijil-kelahiran-bagi-pengubahan-nama-kanak-kanak-berumur-di-bawah-1-tahun-semenanjung/
+  - title: JPN — Kemasukan nama kanak-kanak di bawah 21 tahun (Semenanjung, seksyen 15(2)(a))
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-152a-dalam-sijil-kelahiran-bagi-kemasukan-nama-kanak-kanak-berumur-di-bawah-21-tahun-semenanjung/
+  - title: JPN — Pengubahan nama kanak-kanak di bawah 1 tahun (Sarawak, seksyen 13)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-13-dalam-sijil-kelahiran-bagi-pengubahan-nama-kanak-kanak-di-bawah-satu-1-tahun-sarawak/
+  - title: JPN — Kemasukan nama kanak-kanak kurang 1 tahun (Sarawak, seksyen 12)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/permohonan-pembetulan-maklumat-seksyen-12-dalam-sijil-kelahiran-bagi-kemasukan-nama-kanak-kanak-kurang-daripada-satu-1-tahun-sarawak/

@@ -1,0 +1,52 @@
+id: birth-registration-peninsular
+title: Register the birth (Peninsular Malaysia)
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular]
+  religion: [all]
+when:
+  trigger: Baby is born in Peninsular Malaysia
+  deadline: Within 60 days of the date of birth
+  if_late: >-
+    After 60 days it becomes a "late birth registration" (Pendaftaran Lewat Kelahiran):
+    RM50 fee and a much longer document list (child photos, siblings' documents,
+    family information forms, sponsor declarations, school records if the child is 7 or older).
+agency: Jabatan Pendaftaran Negara (JPN, National Registration Department)
+where_how: >-
+  Go in person to a nearby JPN office with the documents.
+who_can_apply:
+  - Mother or father of the child
+  - Guardian of the child
+  - A person who knew about or witnessed the birth
+  - Both mother and father together (for a child born outside marriage)
+documents:
+  - Birth registration form JPN.LM01, fully completed (original)
+  - Birth confirmation form from the hospital, or a doctor's confirmation letter for a home birth (original)
+  - Police report and AM80 declaration (original and copy) — listed by JPN; ask the counter whether it applies to your case
+  - Antenatal card (Buku Rawatan Mengandung) or pregnancy treatment card (original and copy)
+  - MyKad or identity document of the mother and father (original and copy)
+  - MyKad or identity document of the informant, if not the mother or father (original and copy)
+  - Death certificate of the mother or father, if relevant (original and copy)
+  - Parents' marriage or divorce documents (original and copy)
+  - AM80 declaration if the mother did not get antenatal care
+  - Utility bill (water, electricity, Astro or phone), if your home address differs from the address on the parent's MyKad
+fees:
+  - label: Registration within 60 days
+    amount: Free
+  - label: Late registration (after 60 days)
+    amount: RM50
+notes:
+  - >-
+    Non-Muslims, child born outside marriage: the father's details are not recorded in the birth
+    register unless the mother and the man who acknowledges he is the father apply together
+    and both sign the register.
+  - Forms on the JPN website are for reference only; use the original form at the counter.
+sources:
+  - title: JPN — Pendaftaran Kelahiran Biasa (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-semenanjung/
+  - title: JPN — Pendaftaran Lewat Kelahiran (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-semenanjung/
+  - title: JPN — Soalan Lazim Kelahiran (FAQ)
+    url: https://www.jpn.gov.my/soalan-lazim/slkelahiran/

@@ -1,0 +1,35 @@
+id: child-passport
+title: Apply for your child's Malaysian passport
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: Your child needs to travel overseas (any age, including newborns)
+  deadline: None — apply before you book travel
+agency: Jabatan Imigresen Malaysia (Immigration Department)
+where_how: >-
+  At an Immigration passport office. The child's photo is taken at the counter with a live camera.
+  For applicants under 18, the mother or father must be present.
+documents:
+  - "Born in Malaysia: the child's birth certificate; MyKad or temporary identification document (KPPK 09) — as listed by Immigration; previous passport (for renewal); MyKad of the mother/father/lawful guardian (the mother or father must attend)"
+  - "Born overseas: Form W / Form H / certificate confirming citizenship status; previous passport (for renewal); parent's MyKad (the mother or father must attend); birth certificate extract obtained after arriving in Malaysia"
+  - "Sabah/Sarawak: Immigration may ask for other documents under state jurisdiction"
+  - "Special cases (one or both parents deceased, parents divorced with a travel restriction, adopted child, OKU child): see the Immigration page for the extra documents"
+fees:
+  - label: Under 12 years (5-year passport)
+    amount: RM100
+  - label: Under 18 years (5-year passport)
+    amount: RM200
+  - label: OKU child under 18 with OKU card (5-year passport)
+    amount: Free
+  - label: 10-year passport
+    amount: Not available for applicants under 18
+notes:
+  - "Photo rules for children under 4: one 35mm x 50mm photo with a plain WHITE background and no shadows."
+  - Lost passport replacement needs a police report and the same documents as a first application.
+sources:
+  - title: Jabatan Imigresen Malaysia — Pasport Malaysia Antarabangsa
+    url: https://www.imi.gov.my/index.php/perkhidmatan-utama/pasport/pasport-malaysia-antarabangsa/

@@ -1,0 +1,44 @@
+id: overseas-birth-registration
+title: Register a child born overseas as a Malaysian citizen
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [overseas]
+  religion: [all]
+when:
+  trigger: Your child is born outside Malaysia
+  deadline: Not stated on the JPN page — apply as soon as possible
+agency: JPN Citizenship Division, or the Malaysian embassy/consulate abroad
+where_how: >-
+  The applicant AND the child must appear in person before the Citizenship Registrar or a consular
+  officer — at the JPN Citizenship counter in Putrajaya, any state JPN headquarters, or a Malaysian
+  consulate abroad. Use the original Form D (available at JPN counters and consulates).
+who_can_apply:
+  - Father or mother
+  - Guardian or closest relative
+documents:
+  - "Child: birth certificate or latest extract, translated into Malay or English by a court, consulate or public translator; entry permit, passport or other travel document; 3 recent passport photos with a blue background; statutory declaration if relevant"
+  - "Parents: birth certificates or latest extracts; MyKad (if any); passports; citizenship certificate; marriage documents"
+  - All copies on A4 paper
+fees:
+  - label: Application registration fee
+    amount: RM20
+  - label: Certificate issued by the embassy (if approved)
+    amount: RM10
+  - label: Certificate issued by the Registrar-General with Home Minister approval
+    amount: RM30
+notes:
+  - >-
+    IMPORTANT: The JPN page describes this as confirming citizenship based on the FATHER's citizenship.
+    A child born before the parents' marriage was registered follows the mother's status (Section 17,
+    Part III, Second Schedule of the Federal Constitution).
+  - >-
+    A 2024 constitutional amendment to let Malaysian MOTHERS pass citizenship to children born overseas
+    was reported to take effect around mid-2026. We could not confirm that it has started, and the JPN page
+    does not mention it yet. If you are a Malaysian mother with a non-Malaysian husband, contact JPN or
+    the nearest consulate before applying.
+  - After the child gets citizenship status, use Form W / Form H to apply for the child's passport.
+sources:
+  - title: JPN — Taraf kewarganegaraan di bawah Perkara 14 (kelahiran luar negara)
+    url: https://www.jpn.gov.my/perkhidmatan/warganegara/permohonan-taraf-kewarganegaraan-di-bawah-perkara-14-perlembagaan-persekutuan-kelahiran-luar-negara/

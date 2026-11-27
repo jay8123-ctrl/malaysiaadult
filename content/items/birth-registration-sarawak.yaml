@@ -1,0 +1,49 @@
+id: birth-registration-sarawak
+title: Register the birth (Sarawak)
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [sarawak]
+  religion: [all]
+when:
+  trigger: Baby is born in Sarawak
+  deadline: Within 14 days of the date of birth (free)
+  if_late: >-
+    Day 15 to day 42 counts as "slow registration" (Pendaftaran Kelahiran Lambat), with an RM5 fee.
+    After 42 days it becomes "late registration" (Pendaftaran Lewat Kelahiran) at a JPN Sarawak office,
+    with a much longer document list (Tuai Rumah/Ketua Kampung and midwife confirmation forms, photos,
+    siblings' documents, BMK-81/81A, statutory declaration SA-81 by two sponsors). JPN's page does not
+    state the fee for late registration — ask the counter.
+agency: Jabatan Pendaftaran Negara (JPN) — Sarawak
+where_how: Go in person to a JPN counter in Sarawak with the documents.
+who_can_apply:
+  - Mother or father of the child
+  - The child's lawful guardian
+  - A person who knows about the birth
+  - Both mother and father together (for a child born outside marriage)
+documents:
+  - Form I (birth registration) and Form X (extract), fully completed
+  - Birth confirmation form from the hospital, or a midwife's or doctor's declaration for a home birth (original)
+  - Antenatal card (Buku Rawatan Mengandung) (original and copy)
+  - MyKad, entry permit or passport of the mother, father and the person reporting the birth (original and copy)
+  - Parents' marriage or divorce certificate (original and copy)
+  - Parents' death certificate, if relevant (original and copy)
+  - Utility bill, if your home address differs from the address on your identity document
+fees:
+  - label: Within 14 days
+    amount: Free
+  - label: Day 15–42 (Lambat)
+    amount: RM5
+  - label: After 42 days (Lewat)
+    amount: Not stated by JPN — ask the counter
+notes:
+  - The 14-day deadline in Sarawak is much shorter than the 60 days in Peninsular Malaysia.
+  - For late registration, the two sponsors must be 21 or older and at least 15 years older than the child.
+sources:
+  - title: JPN — Pendaftaran Kelahiran Biasa (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-biasa-sarawak/
+  - title: JPN — Pendaftaran Kelahiran Lambat (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-kelahiran-lambat-sarawak/
+  - title: JPN — Pendaftaran Lewat Kelahiran (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/pendaftaran-lewat-kelahiran-sarawak/

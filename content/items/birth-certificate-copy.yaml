@@ -1,0 +1,36 @@
+id: birth-certificate-copy
+title: Get a copy (extract) of a birth certificate
+stage: birth
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: Birth certificate is lost, damaged or destroyed, or you need an official copy
+  deadline: None
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  In person at a nearby JPN office. At Peninsular offices you can apply for births registered in
+  Peninsular (form JPN.LM12), Sabah (form N1) or Sarawak (form X).
+who_can_apply:
+  - The certificate owner (who already has a MyKad or passport)
+  - Mother or father (including lawful adoptive parents)
+  - Lawful husband or wife
+  - Child (including adopted or step-child)
+  - Siblings, grandparents, biological grandchildren
+  - Lawful guardian (with JKM Form 13 or a court order)
+  - Law firms, statutory bodies and government agencies, with official letters
+documents:
+  - Completed form JPN.LM12 (Peninsular birth) / N1 (Sabah birth) / X (Sarawak birth) (original)
+  - Applicant's MyKad or identity document (original and copy)
+fees:
+  - label: Birth certificate extract (Cabutan)
+    amount: RM5
+  - label: Birth register search result (Keputusan Carian)
+    amount: RM10
+sources:
+  - title: JPN — Carian/Cabutan Daftar Kelahiran (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kelahiran/carian-cabutan-daftar-kelahiran-semenanjung/
+  - title: JPN — Soalan Lazim Kelahiran (FAQ)
+    url: https://www.jpn.gov.my/soalan-lazim/slkelahiran/
