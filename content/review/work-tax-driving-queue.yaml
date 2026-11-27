@@ -1,0 +1,123 @@
+# EPF, income tax and driving licence — leads, NOT verified (collected 2026-11-27)
+# Source of every lead: web-search summaries of official pages (kwsp.gov.my, hasil.gov.my, jpj.gov.my).
+# Those sites block this cloud environment (KWSP/JPJ: 403, LHDN: TLS failure), so no page was read directly.
+# To publish: open each verify_at URL from a Malaysian connection, confirm every number, then write a full item.
+
+- id: epf-contribution-rates
+  title: EPF contributions when you start work
+  stage: young-adult
+  status: unverified
+  lead: >-
+    Malaysian employees under 60: employee 11%; employer 13% for wages RM5,000 and below, 12% above RM5,000.
+    Age 60 and above: employee 5.5%, employer 6.5% (≤RM5,000) or 6% (>RM5,000). Non-citizens registered
+    after 1 Aug 1998: 2% employee + 2% employer (Third Schedule from 1 October 2025).
+  caveat: One older KWSP page still shows a 9% employee rate — confirm the current Third Schedule.
+  verify_at:
+    - https://www.kwsp.gov.my/en/employer/responsibilities/mandatory-contribution
+    - https://www.kwsp.gov.my/documents/d/guest/third_schedule_from_-1-october-2025
+
+- id: epf-accounts-flexible-withdrawal
+  title: EPF accounts and Akaun Fleksibel withdrawals (below 55)
+  stage: life-events
+  status: unverified
+  lead: >-
+    Since the 2024 restructuring, savings are split into Akaun Persaraan (no withdrawal before 55),
+    Akaun Sejahtera and Akaun Fleksibel. Akaun Fleksibel: below 55, minimum withdrawal RM50.
+  verify_at:
+    - https://www.kwsp.gov.my/en/member/account-centre/account-restructuring
+    - https://www.kwsp.gov.my/en/member/life-stages/akaun-fleksibel-withdrawal
+
+- id: epf-age-50-withdrawal
+  title: EPF Age 50 withdrawal
+  stage: pre-retirement
+  status: unverified
+  lead: Ages 50–54, from Akaun Sejahtera, one time only.
+  caveat: Search summary conflicted on partial vs full withdrawal of Akaun Sejahtera — must check the page.
+  verify_at:
+    - https://www.kwsp.gov.my/en/member/life-stages/age-50-withdrawal
+
+- id: epf-age-55-60-withdrawal
+  title: EPF Age 55 and Age 60 withdrawals
+  stage: pre-retirement
+  status: unverified
+  lead: >-
+    At 55, Akaun Persaraan, Sejahtera and Fleksibel merge into Akaun 55 — full, partial, monthly (min RM100/month
+    or RM1,200 for at least 12 months) or dividend withdrawals. Contributions after 55 go to Akaun Emas,
+    withdrawable from 60. At 60, Akaun 55 and Akaun Emas merge for the Age 60 withdrawal.
+  verify_at:
+    - https://www.kwsp.gov.my/en/member/life-stages/age-55-60-withdrawal
+
+- id: epf-i-saraan
+  title: i-Saraan (EPF for self-employed / no fixed income)
+  stage: life-events
+  status: unverified
+  lead: >-
+    Malaysian EPF members under 60 who are self-employed or have no fixed income. Government adds 20% of voluntary
+    contributions, max RM500 a year (contribute RM2,500 to get the full amount), lifetime max RM5,000.
+    Extended for 2026 under Budget 2026. Separate i-Saraan Plus for e-hailing/p-hailing drivers (RM600/yr, RM6,000 lifetime).
+  verify_at:
+    - https://www.kwsp.gov.my/en/member/savings/i-saraan
+    - https://www.kwsp.gov.my/en/member/savings/i-saraan-plus
+
+- id: tax-register-income-tax-number
+  title: Register an income tax number (LHDN)
+  stage: young-adult
+  status: unverified
+  lead: >-
+    Must register if annual employment income exceeds RM34,000 after EPF deduction (single), or RM46,000+
+    for a married person with a non-working spouse (HASiL FAQ wording: "RM34,001" / "RM46,001"). Also anyone running a business
+    (even at a loss), new employees subject to monthly tax deduction (PCB/MTD), and people with other taxable income.
+    Register online via e-Daftar on MyTax, or at an LHDN branch with form CP600, MyKad and a payslip.
+  caveat: Thresholds came from a FAQ summary; one supporting source is an older HASiL article.
+  verify_at:
+    - https://www.hasil.gov.my/en/individu/soalan-lazim-individu/
+    - https://www.hasil.gov.my/individu/pengenalan-cukai-pendapatan-individu/siapa-kena-cukai/
+
+- id: tax-file-return
+  title: File your annual income tax return
+  stage: life-events
+  status: unverified
+  lead: >-
+    Form BE (employment income, no business): due 30 April; e-Filing (e-BE) grace to 15 May.
+    Form B (business income): due 30 June; e-B grace to 15 July. LHDN says online dates may change yearly.
+  verify_at:
+    - https://www.hasil.gov.my/en/individu/lapor-pendapatan/
+    - https://www.hasil.gov.my/wp-content/uploads/navigasi-hasil-2026.pdf
+
+- id: driving-learner-licence-ldl
+  title: Learner driving licence (LDL)
+  stage: teen
+  status: unverified
+  lead: >-
+    Minimum age: 16 for motorcycle classes (A, B2, B, C); 17 for car and others (A1, D, DA).
+    LDL issued/renewed for 3 or 6 months, up to 2 years max from issue; if training is not finished in 2 years
+    the LDL is cancelled and the theory course must be repeated. Combined motorcycle+car KPP course since 2025.
+  caveat: English page says "over 16", Malay FAQ says "16 tahun dan ke atas" — confirm exact cut-off.
+  verify_at:
+    - https://www.jpj.gov.my/en/learn-to-drive-license-application-ldl/
+    - https://www.jpj.gov.my/wp-content/uploads/2025/10/FAQ-KPP-GABUNGAN-NEW.pdf
+
+- id: driving-probationary-licence-pdl
+  title: Probationary driving licence (PDL)
+  stage: teen
+  status: unverified
+  lead: >-
+    After passing practical tests (parts 2 and 3, result valid 1 year). PDL lasts 2 years. Citizen fees seen:
+    class A/A1 or B2 only RM2; B/C RM40; D and above RM60. PDL holders cannot get a PSV licence or International Driving Permit.
+  caveat: The JPJ page in search results was ~4 years old — fees may have changed.
+  verify_at:
+    - https://www.jpj.gov.my/en/jpj-service-information/permohonan-lesen-memandu-percubaan-pdl/
+
+- id: driving-competent-licence-cdl
+  title: Convert PDL to competent licence (CDL) and renew it
+  stage: young-adult
+  status: unverified
+  lead: >-
+    Apply within 7 days before the PDL ends (or within 1 year after it expires); also possible in the MyJPJ app
+    since 17 Feb 2025. CDL period 1–5 years. Citizen fee per year: RM20 for B2/B/C, RM30 for D and above (A/A1 RM2).
+    Must not be blacklisted to renew. International Driving Permit only for CDL holders aged 18+.
+  caveat: Sources disagree slightly on the conversion window — check the FAQ.
+  verify_at:
+    - https://www.jpj.gov.my/en/jpj-service-information/competent-driver-license-cdl-application/
+    - https://www.jpj.gov.my/en/jpj-service-information/competent-drivers-license-cdl-renewal/
+    - https://www.jpj.gov.my/pr-permohonan-pdl-ke-cdl-melalui-aplikasi-myjpj-16022025/

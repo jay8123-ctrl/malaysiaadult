@@ -10,4 +10,4 @@ format as `content/items/`, set `status: verified`, and move it to `content/item
 - Muslim marriage, divorce and rujuk — handled by each state's Islamic religious department / Syariah courts, not JPN.
 - Muslim estate (faraid) and non-Muslim estate (probate / small estates via JKPTG / Amanah Raya).
 - Voter registration at 18 (automatic since Undi18 — to verify with SPR).
-- EPF, SOCSO, income tax, PTPTN, STR/SARA, driving licence.
+- SOCSO (PERKESO), PTPTN, STR/SARA. (EPF, income tax and driving licence: leads collected in work-tax-driving-queue.yaml.)
