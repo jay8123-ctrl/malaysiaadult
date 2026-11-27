@@ -11,3 +11,11 @@ format as `content/items/`, set `status: verified`, and move it to `content/item
 - Muslim estate (faraid) and non-Muslim estate (probate / small estates via JKPTG / Amanah Raya).
 - Voter registration at 18 (automatic since Undi18 — to verify with SPR).
 - SOCSO (PERKESO), PTPTN, STR/SARA. (EPF, income tax and driving licence: leads collected in work-tax-driving-queue.yaml.)
+
+## Drafts (`drafts/`)
+Full item files built from leads, in the same format as `content/items/`. Parts still unconfirmed are marked
+`[CHECK]`. To publish one: confirm every fact on the official page, remove all `[CHECK]` markers, set
+`status: verified` and `last_verified`, move it to `content/items/`, then run `python3 build.py`.
+The build refuses to publish any verified item that still contains `[CHECK]`.
+
+Current drafts — Muslim family law, Federal Territories (JAWI) and Selangor (JAIS) first; other states later.

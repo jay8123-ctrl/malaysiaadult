@@ -1,0 +1,30 @@
+# DRAFT — not published. Built from search summaries of JAWI pages; every fact must be checked on the official page.
+id: muslim-marriage-permission-wp
+title: Apply for permission to marry (Muslims, Federal Territories)
+stage: life-events
+status: unverified
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A Muslim couple plans to marry where the bride lives in the Federal Territories
+  deadline: "[CHECK] Processing time and how far ahead to apply"
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga
+where_how: >-
+  [CHECK] Apply to JAWI. You must have lived in the Federal Territories for at least 90 days; if the address on
+  your MyKad is elsewhere, bring proof of residence. A groom from another state also needs permission from his own state.
+documents:
+  - "Female applicant: Borang 1 (two copies) [CHECK]"
+  - "MyKad of the applicant and the wali (guardian), copies [CHECK]"
+  - "Pre-marriage course certificate (original and copy), unless exempt [CHECK]"
+  - "If relevant: proof of residence in the Federal Territories, divorce certificate, statement from a foreign embassy [CHECK]"
+  - "[CHECK] Whether an HIV screening result is required (JAWI lists a 'Borang HIV')"
+fees:
+  - label: Permission to marry
+    amount: "[CHECK] not found yet"
+sources:
+  - title: JAWI — Permohonan Kebenaran Berkahwin
+    url: https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/permohonan-kebenaran-berkahwin-bagi-permohonan-lelaki-luar-wilayah-persekutuan-dan-permohonan-perempuan-di-wilayah-persekutuan-serta-akad-nikah-di-wilayah-persekutuan
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk

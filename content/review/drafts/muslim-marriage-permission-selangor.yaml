@@ -1,0 +1,33 @@
+# DRAFT — not published. Built from search summaries of JAIS documents; every fact must be checked on the official page.
+id: muslim-marriage-permission-selangor
+title: Apply for permission to marry (Muslims, Selangor)
+stage: life-events
+status: unverified
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [selangor]
+when:
+  trigger: A Muslim couple plans to marry in Selangor
+  deadline: "[CHECK] Processing time and how far ahead to apply"
+agency: Jabatan Agama Islam Selangor (JAIS), through the district religious office (PAID)
+where_how: >-
+  Apply online through SPPIM (Permohonan Kebenaran Berkahwin) or at the district religious office. The application
+  is checked by the marriage registrar (PPP / PNCR / PPNCR) and approved by the PAID. If the address on your MyKad
+  is outside the district or state, you need a residence confirmation (Akuan Pengesahan Permastautinan). [CHECK]
+documents:
+  - "MyKad of the bride, groom and wali (guardian) [CHECK]"
+  - "Pre-marriage course (KPPI) certificate, unless exempt [CHECK]"
+  - "Pre-marriage HIV screening result from a government clinic or hospital (original to the PAID, copy kept by the clinic) [CHECK]"
+  - "Passport-size photos with a white background [CHECK]"
+  - "Surat Perakuan Nikah (compulsory for the woman applying) [CHECK]"
+  - "If previously married: marriage, divorce or death certificate; parents' marriage or divorce documents may be asked for [CHECK]"
+  - Originals must be shown at the counter
+fees:
+  - label: Permission to marry
+    amount: "[CHECK] not found yet"
+sources:
+  - title: JAIS — Panduan permohonan kebenaran berkahwin online
+    url: https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf
+  - title: JAIS — Tatacara pengurusan nikah, cerai dan pembatalan serta ruju'
+    url: https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf

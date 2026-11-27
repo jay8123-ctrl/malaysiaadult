@@ -1,0 +1,32 @@
+# DRAFT — not published. Built from search summaries of JAWI and JAKIM pages; every fact must be checked.
+id: muslim-marriage-overseas-wp
+title: Register a Muslim marriage done overseas (Federal Territories)
+stage: life-events
+status: unverified
+applies_to:
+  region: [overseas, peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A Federal Territories resident had their nikah outside Malaysia
+  deadline: Within 6 months of the nikah date [CHECK]
+  if_late: >-
+    After 6 months, or if the nikah was done without JAWI's permission: first get a marriage confirmation order
+    from the Syariah Court, then register with form 4P and attach the fine receipt or a release-from-prosecution
+    letter. [CHECK — fine amount not found]
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI)
+where_how: "[CHECK] Apply at JAWI; you must be resident in the Federal Territories (at least 90 days)."
+documents:
+  - "Overseas marriage certificate or book (original and copy), verified by that country's embassy in Malaysia and by Wisma Putra's consular division [CHECK]"
+  - "Marriage notification letter from the Malaysian embassy or consulate in the country where the nikah took place [CHECK]"
+  - "Late or without permission: Syariah Court confirmation order, and fine receipt or release letter [CHECK]"
+fees:
+  - label: Registration
+    amount: "[CHECK] not found yet"
+sources:
+  - title: JAWI — Daftar nikah di luar negara dengan kebenaran JAWI
+    url: https://www.jawi.gov.my/index.php/prkahwinan/senarai-prosedur/pernikahan/daftar-nikah-yang-dilangsungkan-di-luar-negara-dengan-kebenaran-jawi
+  - title: JAWI — Daftar nikah di luar negara tanpa kebenaran JAWI
+    url: https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/pendaftaran-nikah-yang-dilangsungkan-di-luar-negara-tanpa-kebenaran-jawi
+  - title: JAKIM — Garis panduan perkahwinan, perceraian dan ruju' di luar negara
+    url: https://www.islam.gov.my/images/garis-panduan/garis_panduan_pengurusan_perkahwinan_perceraian_dan_rujuk_di_luar_negara.pdf

@@ -19,6 +19,8 @@ REQUIRED = ["id", "title", "stage", "status", "last_verified", "applies_to",
             "when", "agency", "where_how", "documents", "fees", "sources"]
 REGIONS = {"peninsular", "sabah", "sarawak", "overseas"}
 RELIGIONS = {"all", "muslim", "non-muslim"}
+STATES = {"johor", "kedah", "kelantan", "melaka", "negeri-sembilan", "pahang", "perak", "perlis",
+          "pulau-pinang", "sabah", "sarawak", "selangor", "terengganu", "wp"}
 
 
 def fail(msg):
@@ -58,10 +60,14 @@ def build():
             fail(f"{name}: bad region {d['applies_to']['region']}")
         if not set(d["applies_to"]["religion"]) <= RELIGIONS:
             fail(f"{name}: bad religion {d['applies_to']['religion']}")
+        if not set(d["applies_to"].get("state", [])) <= STATES:
+            fail(f"{name}: bad state {d['applies_to']['state']}")
         if not d["sources"]:
             fail(f"{name}: at least one source is required")
         if d["status"] != "verified":
             continue  # unverified items never reach the site
+        if "[CHECK" in open(path).read():
+            fail(f"{name}: still contains [CHECK] markers — verify every fact before publishing")
         d["last_verified"] = str(d["last_verified"])
         d["age_window"] = window_days(d.get("age_window"))
         d["when_needed"] = bool(d.get("when_needed"))
@@ -69,6 +75,16 @@ def build():
         pa = d.get("person_age") or {}
         d["person_age"] = {k: round(pa[k + "_years"] * 365.25) for k in ("min", "max") if k + "_years" in pa}
         items.append(d)
+    # Drafts are never published, but must stay in valid shape so they can be moved to items/ once verified.
+    for path in sorted(glob.glob(os.path.join(ROOT, "content", "review", "drafts", "*.yaml"))):
+        d = yaml.safe_load(open(path))
+        missing = [k for k in REQUIRED if k not in d and k != "last_verified"]
+        if missing:
+            fail(f"drafts/{os.path.basename(path)}: missing {missing}")
+        if d.get("status") == "verified":
+            fail(f"drafts/{os.path.basename(path)}: verified items belong in content/items/")
+        if not set(d["applies_to"].get("state", [])) <= STATES:
+            fail(f"drafts/{os.path.basename(path)}: bad state")
     last = max((i["last_verified"] for i in items), default="")
     return {"stages": stages, "items": items, "last_verified": last}
 

@@ -1,0 +1,28 @@
+# DRAFT — not published. Section 55A text seen via search of the e-Syariah portal; must be read directly.
+id: muslim-talaq-report-wp
+title: Report a talaq pronounced outside court within 7 days (Federal Territories)
+stage: life-events
+status: unverified
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A husband pronounces talaq outside court without the court's permission
+  deadline: Report to the Syariah Court within 7 days of the pronouncement (Act 303, section 55A) [CHECK]
+  if_late: "[CHECK] Penalty for not reporting within 7 days — not found yet"
+agency: Mahkamah Syariah Wilayah Persekutuan, then JAWI (registration)
+where_how: >-
+  The husband or wife goes to the Syariah Court where they live to confirm the pronouncement. The court
+  investigates whether the talaq is valid under Hukum Syarak; if it is, the court orders it registered. JAWI
+  registers the divorce after receiving the court's registration order. [CHECK]
+documents:
+  - "[CHECK] Documents for the Syariah Court application"
+fees:
+  - label: Court and registration fees
+    amount: "[CHECK] not found yet"
+sources:
+  - title: e-Syariah — Act 303, section 55A (Pendaftaran perceraian di luar Mahkamah)
+    url: http://www2.esyariah.gov.my/esyariah/mal/portalv1/enakmen/Federal_Updated.nsf/b3ac9c218c8efdc4482568310022d8b3/9aa4ed04212a044a48256fd500184618
+  - title: JAWI — Cawangan Nikah Cerai Ruju'
+    url: https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju

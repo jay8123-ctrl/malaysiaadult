@@ -1,0 +1,26 @@
+# DRAFT — not published. Built from search summaries of JAWI pages; every fact must be checked on the official page.
+id: muslim-premarriage-course-wp
+title: Attend the pre-marriage course (Muslims, Federal Territories)
+stage: life-events
+status: unverified
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A Muslim who has never married plans to marry
+  deadline: Before applying for permission to marry — the certificate must be attached to the application
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI)
+where_how: "[CHECK] Course providers recognised by JAWI / JAKIM module — confirm how and where to register."
+documents:
+  - "[CHECK] MyKad"
+fees:
+  - label: Course fee
+    amount: "[CHECK] not found yet"
+  - label: Replacement of a lost or damaged course certificate
+    amount: "RM10 [CHECK]"
+notes:
+  - "Exempt (JAWI): people who have married before, OKU, men aged 45 and above, women aged 40 and above. [CHECK]"
+sources:
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk

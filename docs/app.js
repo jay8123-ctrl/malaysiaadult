@@ -7,6 +7,11 @@
   var STORE_KEY = "malaysiaadult.v1";
   var REGION_LABEL = { peninsular: "Peninsular", sabah: "Sabah", sarawak: "Sarawak", overseas: "Overseas" };
   var RELIGION_LABEL = { all: "All", muslim: "Muslim", "non-muslim": "Non-Muslim" };
+  // States matter where rules are set per state (e.g. Muslim family law).
+  var STATE_LABEL = { johor: "Johor", kedah: "Kedah", kelantan: "Kelantan", melaka: "Melaka",
+    "negeri-sembilan": "Negeri Sembilan", pahang: "Pahang", perak: "Perak", perlis: "Perlis",
+    "pulau-pinang": "Pulau Pinang", sabah: "Sabah", sarawak: "Sarawak", selangor: "Selangor",
+    terengganu: "Terengganu", wp: "Federal Territories (KL, Putrajaya, Labuan)" };
   var DAY = 86400000;
   var SOON_DAYS = 3 * 365; // "coming up" horizon
 
@@ -60,9 +65,10 @@
     var d = new Date(iso + "T00:00:00");
     return isNaN(d) ? iso : d.toLocaleDateString("en-MY", { day: "numeric", month: "short", year: "numeric" });
   }
-  function matchesFilters(item, region, religion) {
+  function matchesFilters(item, region, religion, st) {
     var a = item.applies_to;
     if (region && a.region.indexOf(region) === -1) return false;
+    if (st && a.state && a.state.indexOf(st) === -1) return false;
     if (religion && a.religion.indexOf("all") === -1 && a.religion.indexOf(religion) === -1) return false;
     return true;
   }
@@ -78,6 +84,7 @@
     var chips = el("div", { class: "chips" }, [
       el("span", { class: "chip" }, [a.region.map(function (r) { return REGION_LABEL[r]; }).join(" · ")]),
       a.religion.indexOf("all") === -1 ? el("span", { class: "chip" }, [a.religion.map(function (r) { return RELIGION_LABEL[r]; }).join(", ") + " only"]) : null,
+      a.state ? el("span", { class: "chip state" }, [a.state.map(function (x) { return STATE_LABEL[x]; }).join(", ")]) : null,
       item.fees[0] ? el("span", { class: "chip fee" }, [feeSummary(item)]) : null
     ]);
     var summary = el("summary", null, [
@@ -87,6 +94,11 @@
     ]);
 
     var body = el("div", { class: "item-body" });
+    if (a.state) {
+      body.appendChild(el("p", { class: "state-note", text: "Rules for this are set by each state. This item covers only: " +
+        a.state.map(function (x) { return STATE_LABEL[x]; }).join(", ") +
+        ". If you live in another state, check with your state's Islamic religious department or Syariah court." }));
+    }
     body.appendChild(el("h3", { text: "When" }));
     body.appendChild(p(item.when.trigger));
     if (item.when.if_late) body.appendChild(p("If late: " + item.when.if_late, "late"));
@@ -135,12 +147,17 @@
       el("option", { value: "muslim", selected: f.religion === "muslim" ? "" : null }, ["Muslim"]),
       el("option", { value: "non-muslim", selected: f.religion === "non-muslim" ? "" : null }, ["Non-Muslim"])
     ]);
+    var stateSel = el("select", { id: "f-state", onchange: function () { f.state = this.value; save(); render(); } },
+      [el("option", { value: "" }, ["All states"])].concat(Object.keys(STATE_LABEL).map(function (k) {
+        return el("option", { value: k, selected: f.state === k ? "" : null }, [STATE_LABEL[k]]);
+      })));
     var search = el("input", { type: "search", id: "f-q", placeholder: "Search e.g. passport, MyKad, marriage", value: f.q || "",
       oninput: function () { f.q = this.value; save(); renderResults(); } });
     frag.appendChild(el("div", { class: "filters" }, [
       el("label", { class: "field search" }, ["Search", search]),
       el("label", { class: "field" }, ["Where it happens", regionSel]),
-      el("label", { class: "field" }, ["Religion", relSel])
+      el("label", { class: "field" }, ["Religion", relSel]),
+      el("label", { class: "field search" }, ["State (for state-specific rules)", stateSel])
     ]));
     frag.appendChild(el("div", { class: "toolbar" }, [
       el("button", { class: "btn small", type: "button", onclick: function () { window.print(); } }, ["Print / save as PDF"])
@@ -158,7 +175,7 @@
       function inText(it) {
         return JSON.stringify([it.title, it.agency, it.where_how, it.documents, it.notes || [], it.when, it.fees]).toLowerCase().indexOf(query) !== -1;
       }
-      var visible = DATA.items.filter(function (it) { return matchesFilters(it, f.region, f.religion); });
+      var visible = DATA.items.filter(function (it) { return matchesFilters(it, f.region, f.religion, f.state); });
       var matcher = !query ? null : (visible.some(inTitle) ? inTitle : inText);
       DATA.stages.forEach(function (s) {
         var items = visible.filter(function (it) {
@@ -208,7 +225,7 @@
       e.preventDefault();
       var fd = new FormData(form);
       var person = { id: String(Date.now()), name: (fd.get("name") || "").trim() || "Me", dob: fd.get("dob"),
-        region: fd.get("region"), religion: fd.get("religion") };
+        region: fd.get("region"), religion: fd.get("religion"), state: fd.get("state") || "" };
       if (!person.dob) return;
       state.people.push(person); save(); render();
     } }, [
@@ -220,6 +237,10 @@
       el("label", { class: "field" }, ["Religion", el("select", { name: "religion" }, [
         el("option", { value: "non-muslim" }, ["Non-Muslim"]), el("option", { value: "muslim" }, ["Muslim"])
       ])]),
+      el("label", { class: "field full" }, ["State (optional — needed for state-specific rules such as Muslim marriage)", el("select", { name: "state" },
+        [el("option", { value: "" }, ["Not set"])].concat(Object.keys(STATE_LABEL).map(function (k) {
+          return el("option", { value: k }, [STATE_LABEL[k]]);
+        })))]),
       el("div", { class: "full" }, [el("button", { class: "btn primary", type: "submit" }, ["Add person"])])
     ]);
     frag.appendChild(form);
@@ -237,7 +258,7 @@
     var days = ageDays(person.dob);
     var groups = { due: [], soon: [], past: [], anytime: [] };
     DATA.items.forEach(function (it) {
-      if (!it.in_checklist || !matchesFilters(it, person.region, person.religion)) return;
+      if (!it.in_checklist || !matchesFilters(it, person.region, person.religion, person.state)) return;
       var pa = it.person_age || {};
       if ((pa.min !== undefined && days < pa.min) || (pa.max !== undefined && days > pa.max)) return;
       var w = it.age_window;
@@ -252,7 +273,7 @@
       el("div", { class: "person-head" }, [
         el("div", null, [
           el("h2", { text: person.name }),
-          el("div", { class: "person-meta", text: ageText(days) + " · " + REGION_LABEL[person.region] + " · " + RELIGION_LABEL[person.religion] })
+          el("div", { class: "person-meta", text: [ageText(days), REGION_LABEL[person.region], person.state ? STATE_LABEL[person.state] : null, RELIGION_LABEL[person.religion]].filter(Boolean).join(" · ") })
         ]),
         el("button", { class: "btn small", type: "button", onclick: function () {
           if (!window.confirm("Remove " + person.name + " and their ticks from this browser?")) return;

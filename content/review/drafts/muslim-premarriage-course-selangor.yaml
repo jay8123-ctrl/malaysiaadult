@@ -1,0 +1,26 @@
+# DRAFT — not published. Built from search summaries of JAIS pages; every fact must be checked on the official page.
+id: muslim-premarriage-course-selangor
+title: Attend the pre-marriage course (Muslims, Selangor)
+stage: life-events
+status: unverified
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [selangor]
+when:
+  trigger: A Muslim who has never married plans to marry
+  deadline: Before applying for permission to marry — the KPPI certificate must be submitted with the application
+agency: Jabatan Agama Islam Selangor (JAIS)
+where_how: "[CHECK] Register for a course using the JAKIM-recognised module; confirm providers and booking method."
+documents:
+  - "[CHECK] MyKad"
+fees:
+  - label: Course fee
+    amount: "RM80 per person [CHECK — source page about 6 years old]"
+notes:
+  - "Exempt (JAIS): people who have married before, muallaf, foreign nationals, never-married people aged 45 and above. [CHECK]"
+  - "The certificate has no expiry date. Online-course certificates are accepted only if the course was attended before 2 January 2023. [CHECK]"
+  - Attending the course is not permission to marry — you still need to apply for permission separately.
+sources:
+  - title: JAIS — Soalan Lazim
+    url: https://www.jais.gov.my/en/soalan-lazim/
