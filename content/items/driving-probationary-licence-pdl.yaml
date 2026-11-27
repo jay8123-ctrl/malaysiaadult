@@ -1,0 +1,29 @@
+id: driving-probationary-licence-pdl
+title: Probationary driving licence (PDL)
+stage: teen
+status: verified
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You pass the practical driving test (parts 2 and 3)
+  deadline: Apply while the test result is still valid — within 1 year
+agency: Jabatan Pengangkutan Jalan (JPJ)
+where_how: >-
+  At any state or branch JPJ office only. You must not be blacklisted. The probation period is 2 years, counted from
+  your earliest licence class.
+documents:
+  - MyKad (original), or a copy if a representative goes for you, plus the representative's ID
+  - 1 colour photo, white background, 25mm x 32mm (optional)
+fees:
+  - label: "Class B and C (citizen)"
+    amount: RM40
+  - label: "Class A/A1, or B2 only (citizen)"
+    amount: RM2
+  - label: "Class D and above (citizen)"
+    amount: RM60
+sources:
+  - title: JPJ — Application for Probationary Driving License (PDL)
+    url: https://www.jpj.gov.my/en/jpj-service-information/permohonan-lesen-memandu-percubaan-pdl/

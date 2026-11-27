@@ -1,0 +1,35 @@
+id: epf-contribution-rates
+title: EPF contributions when you start work
+stage: young-adult
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You start work as an employee under a contract of service or apprenticeship (EPF Act 1991, section 43(1))
+  deadline: >-
+    Your employer pays both shares to EPF every month, on or before the 15th of the following month (for example,
+    January salary is paid by 15 February). Your share is deducted from your salary.
+  if_late: >-
+    Unpaid contributions become outstanding and EPF may assess them. The employer pays a late payment charge
+    (the lower of that year's Simpanan Konvensional and Simpanan Shariah dividend rates plus 1%), at least RM10.
+agency: Kumpulan Wang Simpanan Pekerja (KWSP / EPF)
+where_how: >-
+  Your employer registers you and remits the contributions. The minimum age to register and contribute is 14;
+  contributions can be made up to age 75.
+documents:
+  - None from you — your employer handles registration and payment
+fees:
+  - label: "Malaysian under 60, salary RM5,000 and below"
+    amount: "Employee 11%, employer 13%"
+  - label: "Malaysian under 60, salary above RM5,000"
+    amount: "Employee 11%, employer 12%"
+  - label: Malaysian aged 60 and above (any salary)
+    amount: "Employee 0%, employer 4%"
+notes:
+  - "Rates effective from the October 2025 salary (Third Schedule, EPF Act 1991). For salaries up to RM20,000, contributions follow the Third Schedule table, not an exact percentage."
+  - "Permanent residents and non-citizens who joined before 1 August 1998 pay different rates from age 60 (employee 5.5%, employer 6.5% or 6%). Non-citizens who joined from 1 August 1998 pay 2% + 2%."
+sources:
+  - title: KWSP — Employer mandatory contribution
+    url: https://www.kwsp.gov.my/en/employer/responsibilities/mandatory-contribution

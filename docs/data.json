@@ -782,6 +782,376 @@
   },
   {
    "age_window": null,
+   "agency": "Jabatan Pengangkutan Jalan (JPJ)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad (original), or a copy if a representative goes for you, plus the representative's ID",
+    "Renewal: your driving licence (original or copy)",
+    "1 colour photo, white background, 25mm x 32mm (optional for conversion; listed for renewal)"
+   ],
+   "fees": [
+    {
+     "amount": "RM20 a year",
+     "label": "Class B2, B and C (citizen)"
+    },
+    {
+     "amount": "RM2",
+     "label": "Class A/A1 (citizen)"
+    },
+    {
+     "amount": "RM30 a year",
+     "label": "Class D and above (citizen)"
+    }
+   ],
+   "id": "driving-competent-licence-cdl",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPJ — Competent Driver's License (CDL) application",
+     "url": "https://www.jpj.gov.my/en/jpj-service-information/competent-driver-license-cdl-application/"
+    },
+    {
+     "title": "JPJ — Competent Driver's License (CDL) renewal",
+     "url": "https://www.jpj.gov.my/en/jpj-service-information/competent-drivers-license-cdl-renewal/"
+    },
+    {
+     "title": "JPJ — Media statement, PDL to CDL via MyJPJ (16 Feb 2025)",
+     "url": "https://www.jpj.gov.my/wp-content/uploads/2025/03/PR-PERMOHONAN-PDL-KE-CDL-MELALUI-APLIKASI-MyJPJ-16022025.pdf"
+    }
+   ],
+   "stage": "young-adult",
+   "status": "verified",
+   "title": "Convert your PDL to a competent licence (CDL) and renew it",
+   "when": {
+    "deadline": "Apply from 7 days before the probation period ends. You can still apply up to 1 year after the PDL's effective period expires.",
+    "trigger": "Your 2-year probationary licence (PDL) is ending"
+   },
+   "when_needed": true,
+   "where_how": "Since 17 February 2025 you can convert in the MyJPJ app (menu \"Permohonan CDL\", choose the renewal period and pay online), or at any state or branch JPJ office. The CDL is issued for 1 to 5 years. Renew it at a JPJ office, UTC, 1JPJ counter, eKhidmat kiosk or Pos Malaysia office, for 1 to 5 years. You must not be blacklisted."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Pengangkutan Jalan (JPJ)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad (original), or a copy if a representative goes for you, plus the representative's ID",
+    "1 colour photo, white background, 25mm x 32mm (optional)"
+   ],
+   "fees": [
+    {
+     "amount": "RM40",
+     "label": "Class B and C (citizen)"
+    },
+    {
+     "amount": "RM2",
+     "label": "Class A/A1, or B2 only (citizen)"
+    },
+    {
+     "amount": "RM60",
+     "label": "Class D and above (citizen)"
+    }
+   ],
+   "id": "driving-probationary-licence-pdl",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPJ — Application for Probationary Driving License (PDL)",
+     "url": "https://www.jpj.gov.my/en/jpj-service-information/permohonan-lesen-memandu-percubaan-pdl/"
+    }
+   ],
+   "stage": "teen",
+   "status": "verified",
+   "title": "Probationary driving licence (PDL)",
+   "when": {
+    "deadline": "Apply while the test result is still valid — within 1 year",
+    "trigger": "You pass the practical driving test (parts 2 and 3)"
+   },
+   "when_needed": true,
+   "where_how": "At any state or branch JPJ office only. You must not be blacklisted. The probation period is 2 years, counted from your earliest licence class."
+  },
+  {
+   "age_window": null,
+   "agency": "Kumpulan Wang Simpanan Pekerja (KWSP / EPF)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Malaysian members: none — just make sure your bank account is active",
+    "Non-Malaysian members applying at an EPF office: a bank document confirming the account holder's details"
+   ],
+   "fees": [
+    {
+     "amount": "Free (minimum withdrawal RM50)",
+     "label": "Withdrawal"
+    }
+   ],
+   "id": "epf-accounts-flexible-withdrawal",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Since 11 May 2024, members under 55 have three accounts: Akaun Persaraan (formerly Account 1, for retirement), Akaun Sejahtera (formerly Account 2 — housing, education, health, insurance/takaful, hajj and the Age 50 withdrawal) and Akaun Fleksibel (withdraw any time).",
+    "Akaun Fleksibel started at RM0 and grows from new contributions. The option to transfer an initial amount from Akaun Sejahtera ended on 1 September 2024."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "KWSP — Account restructuring",
+     "url": "https://www.kwsp.gov.my/en/member/account-centre/account-restructuring"
+    },
+    {
+     "title": "KWSP — Akaun Fleksibel withdrawal",
+     "url": "https://www.kwsp.gov.my/en/member/life-stages/akaun-fleksibel-withdrawal"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "EPF accounts and Akaun Fleksibel withdrawals (below 55)",
+   "when": {
+    "deadline": "Any time while you are below 55",
+    "trigger": "You need short-term or emergency money from your EPF savings"
+   },
+   "when_needed": true,
+   "where_how": "Apply on the KWSP i-Akaun app, the i-Akaun (Member) web portal, or at any EPF office. Payment goes straight into your own active savings or current account (not a joint or company account)."
+  },
+  {
+   "age_window": {
+    "from": 18262,
+    "to": 20089
+   },
+   "agency": "Kumpulan Wang Simpanan Pekerja (KWSP / EPF)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad",
+    "Birth certificate or JPN identity verification letter, if the date of birth on your IC differs from your actual date of birth",
+    "Bank account number, or a bank letter verifying the account holder's details",
+    "Form KWSP 3 (Pindaan) — only if thumbprint verification fails",
+    "Without MyKad: Form KWSP 9B (AHL) with its checklist, identity documents (copy plus original), and a bank document confirming the account holder's details"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Withdrawal"
+    }
+   ],
+   "id": "epf-age-50-withdrawal",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "KWSP — Age 50 withdrawal",
+     "url": "https://www.kwsp.gov.my/en/member/life-stages/age-50-withdrawal"
+    }
+   ],
+   "stage": "pre-retirement",
+   "status": "verified",
+   "title": "EPF Age 50 withdrawal",
+   "when": {
+    "deadline": "Optional — once only, any time from age 50 until you turn 55",
+    "trigger": "You are aged 50 to 54 and have savings in Akaun Sejahtera"
+   },
+   "when_needed": true,
+   "where_how": "Withdraw all or part of your Akaun Sejahtera savings. Apply on the KWSP i-Akaun app, the i-Akaun (Member) web portal, a Self-Service Terminal (SST) or an EPF office. Withdrawing the entire Akaun Sejahtera balance can only be done at an SST in an EPF office. Payment goes to your bank account if it is with a panel bank and your ID matches the bank's records; otherwise you get a banker's cheque."
+  },
+  {
+   "age_window": null,
+   "agency": "Kumpulan Wang Simpanan Pekerja (KWSP / EPF)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad",
+    "Birth certificate or JPN identity verification letter, if the date of birth on your IC differs from your actual date of birth",
+    "Bank account statement, or a bank letter verifying the account holder's details",
+    "Form KWSP 3 (Pindaan) — only if thumbprint verification fails"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "Withdrawal"
+    }
+   ],
+   "id": "epf-age-55-60-withdrawal",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Civil servants under the government pension scheme: make sure the government share has been returned to KWAP first, by applying for Pre-PEN (Early Government Share Calculation). You can apply for Pre-PEN and the withdrawal at the same time, but the balance can only be withdrawn after the government share is returned."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "KWSP — Age 55 and Age 60 withdrawal",
+     "url": "https://www.kwsp.gov.my/en/member/life-stages/age-55-60-withdrawal"
+    }
+   ],
+   "stage": "pre-retirement",
+   "status": "verified",
+   "title": "EPF Age 55 and Age 60 withdrawals",
+   "when": {
+    "deadline": "None — at 55, Akaun Persaraan, Akaun Sejahtera and Akaun Fleksibel are consolidated into Akaun 55, which you can withdraw from at any time. Contributions after 55 go into Akaun Emas, which can only be withdrawn from age 60. At 60, Akaun 55 and Akaun Emas are consolidated for the Age 60 withdrawal.",
+    "trigger": "You reach age 55"
+   },
+   "when_needed": true,
+   "where_how": "Choose how to take your savings: full withdrawal; partial withdrawal (no minimum); i-Emas monthly payments (minimum RM100 a month or RM1,200 a year, for at least 12 months or until age 100, paid on the 25th); a mix of i-Emas and partial; yearly dividend withdrawal; or monthly dividend withdrawal (at least RM100 a month for 6 to 12 months). You can also transfer at least RM1,000 to an appointed fund manager through i-Akaun (Member), keeping at least RM1,000 in Akaun 55."
+  },
+  {
+   "age_window": null,
+   "agency": "Kumpulan Wang Simpanan Pekerja (KWSP / EPF)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "None from you — your employer handles registration and payment"
+   ],
+   "fees": [
+    {
+     "amount": "Employee 11%, employer 13%",
+     "label": "Malaysian under 60, salary RM5,000 and below"
+    },
+    {
+     "amount": "Employee 11%, employer 12%",
+     "label": "Malaysian under 60, salary above RM5,000"
+    },
+    {
+     "amount": "Employee 0%, employer 4%",
+     "label": "Malaysian aged 60 and above (any salary)"
+    }
+   ],
+   "id": "epf-contribution-rates",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Rates effective from the October 2025 salary (Third Schedule, EPF Act 1991). For salaries up to RM20,000, contributions follow the Third Schedule table, not an exact percentage.",
+    "Permanent residents and non-citizens who joined before 1 August 1998 pay different rates from age 60 (employee 5.5%, employer 6.5% or 6%). Non-citizens who joined from 1 August 1998 pay 2% + 2%."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "KWSP — Employer mandatory contribution",
+     "url": "https://www.kwsp.gov.my/en/employer/responsibilities/mandatory-contribution"
+    }
+   ],
+   "stage": "young-adult",
+   "status": "verified",
+   "title": "EPF contributions when you start work",
+   "when": {
+    "deadline": "Your employer pays both shares to EPF every month, on or before the 15th of the following month (for example, January salary is paid by 15 February). Your share is deducted from your salary.",
+    "if_late": "Unpaid contributions become outstanding and EPF may assess them. The employer pays a late payment charge (the lower of that year's Simpanan Konvensional and Simpanan Shariah dividend rates plus 1%), at least RM10.",
+    "trigger": "You start work as an employee under a contract of service or apprenticeship (EPF Act 1991, section 43(1))"
+   },
+   "when_needed": false,
+   "where_how": "Your employer registers you and remits the contributions. The minimum age to register and contribute is 14; contributions can be made up to age 75."
+  },
+  {
+   "age_window": null,
+   "agency": "Kumpulan Wang Simpanan Pekerja (KWSP / EPF)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "MyKad",
+    "At an EPF office: form KWSP 16G (M), Permohonan Pendaftaran Caruman Sukarela i-Saraan/i-Suri"
+   ],
+   "fees": [
+    {
+     "amount": "From RM1; up to RM100,000 a year across all voluntary contributions",
+     "label": "Contribution"
+    },
+    {
+     "amount": "20% of your voluntary contributions for the year, up to RM500 a year; lifetime limit RM5,000 or until age 60, whichever comes first",
+     "label": "Government special incentive"
+    }
+   ],
+   "id": "epf-i-saraan",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Eligible: Malaysian, self-employed (earning income from your own work, not employed by others), EPF member, below 60.",
+    "e-hailing and p-hailing drivers: i-Saraan Plus gives 20% up to RM600 a year (lifetime RM6,000 or until 60). Register for i-Saraan first; you join i-Saraan Plus automatically when your platform provider contributes for you through i-Akaun (Employer).",
+    "The 20% incentive is subject to the Government's terms and conditions."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "KWSP — i-Saraan",
+     "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan"
+    },
+    {
+     "title": "KWSP — i-Saraan Plus",
+     "url": "https://www.kwsp.gov.my/en/member/savings/i-saraan-plus"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "i-Saraan (EPF for the self-employed)",
+   "when": {
+    "deadline": "Voluntary — available while you are an EPF member below 60",
+    "trigger": "You are self-employed or a gig worker without a fixed income and want to save in EPF"
+   },
+   "when_needed": true,
+   "where_how": "Register on the KWSP i-Akaun app, at any Self-Service Terminal (SST) with your MyKad, or at an EPF office with form KWSP 16G (M). Then contribute through the i-Akaun app, internet banking or a registered bank agent. Payments are credited within 3 working days (electronic) or 7 working days (other channels)."
+  },
+  {
+   "age_window": null,
    "agency": "Jabatan Pendaftaran Negara (JPN)",
    "applies_to": {
     "region": [
@@ -1595,6 +1965,104 @@
     "Father or mother",
     "Guardian or closest relative"
    ]
+  },
+  {
+   "age_window": null,
+   "agency": "Lembaga Hasil Dalam Negeri (LHDN / HASiL)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Don't send supporting documents with the return; keep them for 7 years — e.g. EA/EC form, dividend vouchers, insurance, donation and zakat receipts, children's birth certificates, marriage certificate"
+   ],
+   "fees": [
+    {
+     "amount": "None stated",
+     "label": "Filing"
+    }
+   ],
+   "id": "tax-file-return",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Refunds: within 30 working days of e-Filing, or 90 working days of a manual submission, if filed on time.",
+    "Forms: BE (resident, no business), B (resident with business income), M (non-resident), BT/MT (knowledge/expert workers)."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "HASiL — Income declaration (Lapor Pendapatan)",
+     "url": "https://www.hasil.gov.my/en/individu/lapor-pendapatan/"
+    },
+    {
+     "title": "HASiL — Frequently Asked Questions (Individual)",
+     "url": "https://www.hasil.gov.my/en/individu/soalan-lazim-individu/"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "File your annual income tax return",
+   "when": {
+    "deadline": "No business income (Form BE): manual by 30 April, e-Filing (e-BE) by 15 May. Business income (Form B): manual by 30 June, e-Filing (e-B) by 15 July. HASiL says online dates may change. Any tax balance is due by 30 April (employment income) or 30 June (business income).",
+    "if_late": "Late filing is an offence and leads to a penalty or tax increase under the Income Tax Act 1967. Unpaid tax after 30 April of the following year gets a 10% penalty, plus another 5% if the tax and penalty are still unpaid 60 days later. Not keeping records can mean a fine of RM300 to RM10,000, up to 1 year in jail, or both (section 119A).",
+    "trigger": "Every year, if you had taxable income in the past year (or had to file before). With monthly tax deduction (PCB/MTD) you still file, unless your PCB counts as final tax: one employer, one source of employment income, PCB deducted per the rules, tax not borne by the employer, and no joint assessment with your spouse."
+   },
+   "when_needed": false,
+   "where_how": "Online through MyTax (mytax.hasil.gov.my) — first-time users activate a digital certificate by e-CP55D or e-KYC — or by post to HASiL's Tax Information & Record Management Section, Karung Berkunci 00222, 43650 Bandar Baru Bangi, Selangor. Pay any balance through ByrHasil, internet banking or HASiL collection agents (payment code 084 or 095)."
+  },
+  {
+   "age_window": null,
+   "agency": "Lembaga Hasil Dalam Negeri (LHDN / HASiL)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Citizens and PRs aged 18+: none",
+    "Non-citizens / non-residents applying on e-Daftar: copy of passport or related document (social visit pass, UNHCR card, etc.)",
+    "Temporary residents: copy of MyKAS"
+   ],
+   "fees": [
+    {
+     "amount": "None stated",
+     "label": "Registration"
+    }
+   ],
+   "id": "tax-register-income-tax-number",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Having a TIN doesn't mean you owe tax. Once registered, file a return each year if required, and keep your records for 7 years."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "HASiL — Frequently Asked Questions (Individual)",
+     "url": "https://www.hasil.gov.my/en/individu/soalan-lazim-individu/"
+    }
+   ],
+   "stage": "young-adult",
+   "status": "verified",
+   "title": "Your income tax number (TIN) with LHDN",
+   "when": {
+    "deadline": "None stated for registration",
+    "trigger": "Citizens and permanent residents get a Tax Identification Number (TIN) automatically from age 18, using JPN data. You must have one if you are single with employment income above RM34,001 a year (after EPF), married with a non-working spouse and employment income above RM46,001 a year, run a business (even at a loss), are a new employee with monthly tax deduction (PCB/MTD), have other taxable income, or sell or buy real estate."
+   },
+   "when_needed": false,
+   "where_how": "Citizens and PRs aged 18+: no application needed — the TIN is created automatically. Everyone else applies through e-Daftar on the MyTax portal (mytax.hasil.gov.my). Keep your details up to date through e-Kemaskini (ez.hasil.gov.my/ci), the Customer Feedback Form, or at the HASiL office handling your file."
   }
  ],
  "last_verified": "2026-11-28",

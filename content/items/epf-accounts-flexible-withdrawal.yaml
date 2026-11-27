@@ -1,0 +1,30 @@
+id: epf-accounts-flexible-withdrawal
+title: EPF accounts and Akaun Fleksibel withdrawals (below 55)
+stage: life-events
+status: verified
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You need short-term or emergency money from your EPF savings
+  deadline: Any time while you are below 55
+agency: Kumpulan Wang Simpanan Pekerja (KWSP / EPF)
+where_how: >-
+  Apply on the KWSP i-Akaun app, the i-Akaun (Member) web portal, or at any EPF office. Payment goes straight into
+  your own active savings or current account (not a joint or company account).
+documents:
+  - "Malaysian members: none — just make sure your bank account is active"
+  - "Non-Malaysian members applying at an EPF office: a bank document confirming the account holder's details"
+fees:
+  - label: Withdrawal
+    amount: "Free (minimum withdrawal RM50)"
+notes:
+  - "Since 11 May 2024, members under 55 have three accounts: Akaun Persaraan (formerly Account 1, for retirement), Akaun Sejahtera (formerly Account 2 — housing, education, health, insurance/takaful, hajj and the Age 50 withdrawal) and Akaun Fleksibel (withdraw any time)."
+  - "Akaun Fleksibel started at RM0 and grows from new contributions. The option to transfer an initial amount from Akaun Sejahtera ended on 1 September 2024."
+sources:
+  - title: KWSP — Account restructuring
+    url: https://www.kwsp.gov.my/en/member/account-centre/account-restructuring
+  - title: KWSP — Akaun Fleksibel withdrawal
+    url: https://www.kwsp.gov.my/en/member/life-stages/akaun-fleksibel-withdrawal
