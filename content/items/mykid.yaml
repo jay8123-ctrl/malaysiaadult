@@ -1,0 +1,26 @@
+id: mykid
+title: MyKid (chip identity card for children under 12)
+stage: birth
+status: verified
+age_window: {from_days: 0, to_years: 12}
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak, overseas]
+  religion: [all]
+when:
+  trigger: Your child is a Malaysian citizen under 12 and has a birth certificate
+  deadline: None stated
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Go to any JPN branch with the documents. MyKid is a smart chip card holding the child's name, birth registration
+  number, date of birth and address; the chip stores birth (JPN), health and education data. It is used at clinics,
+  hospitals, schools and government agencies.
+documents:
+  - "Child's original birth certificate (or Borang W, or Borang H for a birth overseas)"
+  - Both parents' identity cards (original and copy)
+fees:
+  - label: First application
+    amount: Free
+sources:
+  - title: MyGOV — Permohonan MyKid
+    url: https://www.malaysia.gov.my/my/personas/ibu-bapa-kepada-anak-kecil-0-6-tahun/menyambut-cahaya-mata/permohonan-mykid

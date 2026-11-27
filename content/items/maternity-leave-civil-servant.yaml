@@ -1,0 +1,42 @@
+id: maternity-leave-civil-servant
+title: Maternity and spouse-birth leave (federal civil servants)
+stage: pregnancy
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You are a federal civil servant (permanent, temporary or contract) and you or your wife are expecting a baby
+  deadline: >-
+    Apply to your Head of Department with a letter from a registered medical practitioner confirming the expected
+    delivery date. Maternity leave starts on the day you give birth, or — if you choose — at any time in the 14 days
+    before the expected date.
+agency: Jabatan Perkhidmatan Awam (JPA) — Pekeliling Perkhidmatan Sumber Manusia, Ceraian SR.5.4.1 and SR.5.7.1
+where_how: >-
+  Submit the maternity leave form (Lampiran SR.5.4.1(B)) to your Head of Department. You choose a period of 60 to 98
+  days for each birth (60 days is the mandatory minimum). To return before 60 days, you can shorten it to no less
+  than 42 days with a registered medical practitioner's confirmation that you are fit. Once approved, the period
+  cannot otherwise be changed. The leave includes weekends and public holidays.
+documents:
+  - Maternity leave form, Lampiran SR.5.4.1(B)
+  - Letter from a registered medical practitioner (government or private, in Malaysia or abroad) confirming the expected or actual delivery date
+  - "Husband taking spouse-birth leave: copy of your wife's delivery certificate"
+fees:
+  - label: Maternity leave
+    amount: Free (full pay within your entitlement)
+notes:
+  - "From 1 January 2027, the full-pay maternity entitlement is 490 days over your whole career (replacing Pekeliling Perkhidmatan Bil. 5/2017, under which it was 360 days). If you have less than 60 days of full-pay maternity leave left, the balance is made up from annual leave and then unpaid maternity leave (teachers in term: up to 14 days at half pay first)."
+  - "A delivery after at least 22 weeks of pregnancy, live or stillborn, qualifies if a registered medical practitioner issues a delivery certificate."
+  - "Husbands: spouse-birth leave (Isteri Bersalin) is part of the Cuti Tanpa Rekod Kelompok — 1 to 20 days a calendar year shared with other CTR purposes, starting on the day of the birth, limited to 5 times in your career (from 1 December 2024)."
+  - "Childcare leave (Cuti Menjaga Anak, unpaid) can follow maternity leave — up to 5 years over a career for women; up to 1 year, or until the child turns 5, for men and women (SR.5.2.2, from 1 December 2024)."
+  - State services, statutory bodies and local authorities apply these rules only if they adopt them.
+sources:
+  - title: JPA — Ceraian SR.5.4.1 Kemudahan Cuti Bersalin Pegawai Perkhidmatan Awam (MyPPSM)
+    url: https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/153/
+  - title: JPA — Ceraian SR.5.7.1 Kemudahan Cuti Tanpa Rekod Kelompok, Lampiran A (Isteri Bersalin)
+    url: https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/234/
+  - title: JPA — Ceraian SR.5.2.2 Kemudahan Cuti Menjaga Anak
+    url: https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/120/
+  - title: JPA — Kemudahan (cuti)
+    url: https://www.jpa.gov.my/kemudahan

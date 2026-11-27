@@ -1382,6 +1382,120 @@
   },
   {
    "age_window": null,
+   "agency": "Jabatan Perkhidmatan Awam (JPA) — Pekeliling Perkhidmatan Sumber Manusia, Ceraian SR.5.4.1 and SR.5.7.1",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Maternity leave form, Lampiran SR.5.4.1(B)",
+    "Letter from a registered medical practitioner (government or private, in Malaysia or abroad) confirming the expected or actual delivery date",
+    "Husband taking spouse-birth leave: copy of your wife's delivery certificate"
+   ],
+   "fees": [
+    {
+     "amount": "Free (full pay within your entitlement)",
+     "label": "Maternity leave"
+    }
+   ],
+   "id": "maternity-leave-civil-servant",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "From 1 January 2027, the full-pay maternity entitlement is 490 days over your whole career (replacing Pekeliling Perkhidmatan Bil. 5/2017, under which it was 360 days). If you have less than 60 days of full-pay maternity leave left, the balance is made up from annual leave and then unpaid maternity leave (teachers in term: up to 14 days at half pay first).",
+    "A delivery after at least 22 weeks of pregnancy, live or stillborn, qualifies if a registered medical practitioner issues a delivery certificate.",
+    "Husbands: spouse-birth leave (Isteri Bersalin) is part of the Cuti Tanpa Rekod Kelompok — 1 to 20 days a calendar year shared with other CTR purposes, starting on the day of the birth, limited to 5 times in your career (from 1 December 2024).",
+    "Childcare leave (Cuti Menjaga Anak, unpaid) can follow maternity leave — up to 5 years over a career for women; up to 1 year, or until the child turns 5, for men and women (SR.5.2.2, from 1 December 2024).",
+    "State services, statutory bodies and local authorities apply these rules only if they adopt them."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JPA — Ceraian SR.5.4.1 Kemudahan Cuti Bersalin Pegawai Perkhidmatan Awam (MyPPSM)",
+     "url": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/153/"
+    },
+    {
+     "title": "JPA — Ceraian SR.5.7.1 Kemudahan Cuti Tanpa Rekod Kelompok, Lampiran A (Isteri Bersalin)",
+     "url": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/234/"
+    },
+    {
+     "title": "JPA — Ceraian SR.5.2.2 Kemudahan Cuti Menjaga Anak",
+     "url": "https://docs.jpa.gov.my/docs/myppsm/PPSM/SR/Kemudahan-Cuti/120/"
+    },
+    {
+     "title": "JPA — Kemudahan (cuti)",
+     "url": "https://www.jpa.gov.my/kemudahan"
+    }
+   ],
+   "stage": "pregnancy",
+   "status": "verified",
+   "title": "Maternity and spouse-birth leave (federal civil servants)",
+   "when": {
+    "deadline": "Apply to your Head of Department with a letter from a registered medical practitioner confirming the expected delivery date. Maternity leave starts on the day you give birth, or — if you choose — at any time in the 14 days before the expected date.",
+    "trigger": "You are a federal civil servant (permanent, temporary or contract) and you or your wife are expecting a baby"
+   },
+   "when_needed": false,
+   "where_how": "Submit the maternity leave form (Lampiran SR.5.4.1(B)) to your Head of Department. You choose a period of 60 to 98 days for each birth (60 days is the mandatory minimum). To return before 60 days, you can shorten it to no less than 42 days with a registered medical practitioner's confirmation that you are fit. Once approved, the period cannot otherwise be changed. The leave includes weekends and public holidays."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Employment Act 1955 (Act 265), sections 37 to 41A",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Written notice to your employer of the expected confinement and your leave start date",
+    "To return early: a fitness-to-work certificate from a registered medical practitioner"
+   ],
+   "fees": [
+    {
+     "amount": "Free (paid leave)",
+     "label": "Maternity leave"
+    }
+   ],
+   "id": "maternity-leave-private",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "No maternity allowance (but still maternity leave) if you already have 5 or more surviving children at the time of confinement.",
+    "It is an offence for an employer to dismiss you while you are pregnant or ill from the pregnancy, except for wilful breach of contract, misconduct or closure of the business — or to dismiss you while you are on maternity leave.",
+    "The Employment Act covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own Labour Ordinances (not covered here)."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JTKSM — Akta Kerja 1955 (Akta 265), updated text as at 1 January 2023",
+     "url": "https://jtksm.gov.my/sites/default/files/2023-11/Akta%20Kerja%201955%20%28Akta%20265%29.pdf"
+    },
+    {
+     "title": "JTKSM — Soalan lazim Akta Kerja 1955 (pindaan 2022)",
+     "url": "https://jtksm.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022"
+    }
+   ],
+   "stage": "pregnancy",
+   "status": "verified",
+   "title": "Maternity leave (private sector employee, Peninsular Malaysia and Labuan)",
+   "when": {
+    "deadline": "Tell your employer within the 60 days before your expected confinement, with the date you plan to start leave. Leave can start no earlier than 30 days before confinement and no later than the day after it.",
+    "if_late": "If you start leave without notifying your employer, your maternity allowance may be suspended until you do. If you leave your job knowing you will give birth within 4 months, tell the employer before you go or you lose the allowance from that employer. Days you stop work earlier than 30 days before confinement are not maternity leave.",
+    "trigger": "You are a female employee and are expecting a baby (confinement after at least 22 weeks of pregnancy)"
+   },
+   "when_needed": false,
+   "where_how": "Notify your employer in writing. You are entitled to at least 98 consecutive days of maternity leave for each confinement (from 1 January 2023). You get a maternity allowance at your ordinary rate of pay (or the rate the Minister prescribes, whichever is higher) if you worked for the employer for at least 90 days in the 9 months before confinement and at any time in the 4 months before it. Monthly-paid employees simply keep receiving their wages. You can go back to work early only if you ask, your employer agrees and a registered doctor certifies you fit — your employer cannot order you back."
+  },
+  {
+   "age_window": null,
    "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
    "applies_to": {
     "region": [
@@ -1907,6 +2021,53 @@
   {
    "age_window": {
     "from": 0,
+    "to": 4383
+   },
+   "agency": "Jabatan Pendaftaran Negara (JPN)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak",
+     "overseas"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Child's original birth certificate (or Borang W, or Borang H for a birth overseas)",
+    "Both parents' identity cards (original and copy)"
+   ],
+   "fees": [
+    {
+     "amount": "Free",
+     "label": "First application"
+    }
+   ],
+   "id": "mykid",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "MyGOV — Permohonan MyKid",
+     "url": "https://www.malaysia.gov.my/my/personas/ibu-bapa-kepada-anak-kecil-0-6-tahun/menyambut-cahaya-mata/permohonan-mykid"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "MyKid (chip identity card for children under 12)",
+   "when": {
+    "deadline": "None stated",
+    "trigger": "Your child is a Malaysian citizen under 12 and has a birth certificate"
+   },
+   "when_needed": false,
+   "where_how": "Go to any JPN branch with the documents. MyKid is a smart chip card holding the child's name, birth registration number, date of birth and address; the chip stores birth (JPN), health and education data. It is used at clinics, hospitals, schools and government agencies."
+  },
+  {
+   "age_window": {
+    "from": 0,
     "to": 365
    },
    "agency": "JPN Citizenship Division, or the Malaysian embassy/consulate abroad",
@@ -1965,6 +2126,55 @@
     "Father or mother",
     "Guardian or closest relative"
    ]
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Employment Act 1955 (Act 265), section 60FA",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "all"
+    ]
+   },
+   "documents": [
+    "Notice to your employer of your wife's pregnancy or the birth"
+   ],
+   "fees": [
+    {
+     "amount": "Free (paid leave)",
+     "label": "Paternity leave"
+    }
+   ],
+   "id": "paternity-leave-private",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Limited to 5 births in total, however many wives you have — not per employer. Twins or other multiple births count as one birth.",
+    "Paternity leave given before 1 January 2023 does not count toward the 5.",
+    "The Employment Act covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own Labour Ordinances (not covered here)."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JTKSM — Soalan lazim Akta Kerja 1955 (pindaan 2022), Cuti Paterniti",
+     "url": "https://jtksm.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022"
+    },
+    {
+     "title": "JTKSM — Akta Kerja (Pindaan) 2022 (Akta A1651), section 60FA",
+     "url": "https://jtksm.gov.my/sites/default/files/2023-03/1.%20Akta%20Kerja%20%28Pindaan%29%202022%20A1651%20BM_0.pdf"
+    }
+   ],
+   "stage": "birth",
+   "status": "verified",
+   "title": "Paternity leave (private sector employee, Peninsular Malaysia and Labuan)",
+   "when": {
+    "deadline": "Tell your employer about the pregnancy at least 30 days before the expected birth, or as early as possible after the birth. The leave starts on the day your wife gives birth and runs for 7 consecutive days, including rest days and public holidays.",
+    "trigger": "Your wife gives birth (including a stillbirth after at least 22 weeks of pregnancy)"
+   },
+   "when_needed": false,
+   "where_how": "Notify your employer. You get 7 consecutive days of paid paternity leave at your ordinary rate of pay for each birth if you are married and have worked for the same employer for at least 12 months before the leave starts."
   },
   {
    "age_window": null,

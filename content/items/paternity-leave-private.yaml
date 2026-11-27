@@ -1,0 +1,32 @@
+id: paternity-leave-private
+title: Paternity leave (private sector employee, Peninsular Malaysia and Labuan)
+stage: birth
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular]
+  religion: [all]
+when:
+  trigger: Your wife gives birth (including a stillbirth after at least 22 weeks of pregnancy)
+  deadline: >-
+    Tell your employer about the pregnancy at least 30 days before the expected birth, or as early as possible after
+    the birth. The leave starts on the day your wife gives birth and runs for 7 consecutive days, including rest days
+    and public holidays.
+agency: Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Employment Act 1955 (Act 265), section 60FA
+where_how: >-
+  Notify your employer. You get 7 consecutive days of paid paternity leave at your ordinary rate of pay for each
+  birth if you are married and have worked for the same employer for at least 12 months before the leave starts.
+documents:
+  - Notice to your employer of your wife's pregnancy or the birth
+fees:
+  - label: Paternity leave
+    amount: Free (paid leave)
+notes:
+  - "Limited to 5 births in total, however many wives you have — not per employer. Twins or other multiple births count as one birth."
+  - Paternity leave given before 1 January 2023 does not count toward the 5.
+  - "The Employment Act covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own Labour Ordinances (not covered here)."
+sources:
+  - title: JTKSM — Soalan lazim Akta Kerja 1955 (pindaan 2022), Cuti Paterniti
+    url: https://jtksm.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022
+  - title: JTKSM — Akta Kerja (Pindaan) 2022 (Akta A1651), section 60FA
+    url: https://jtksm.gov.my/sites/default/files/2023-03/1.%20Akta%20Kerja%20%28Pindaan%29%202022%20A1651%20BM_0.pdf
