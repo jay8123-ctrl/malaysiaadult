@@ -1,0 +1,37 @@
+id: driving-competent-licence-cdl
+title: Convert your PDL to a competent licence (CDL) and renew it
+stage: young-adult
+status: verified
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: Your 2-year probationary licence (PDL) is ending
+  deadline: >-
+    Apply from 7 days before the probation period ends. You can still apply up to 1 year after the PDL's effective
+    period expires.
+agency: Jabatan Pengangkutan Jalan (JPJ)
+where_how: >-
+  Since 17 February 2025 you can convert in the MyJPJ app (menu "Permohonan CDL", choose the renewal period and pay
+  online), or at any state or branch JPJ office. The CDL is issued for 1 to 5 years. Renew it at a JPJ office, UTC,
+  1JPJ counter, eKhidmat kiosk or Pos Malaysia office, for 1 to 5 years. You must not be blacklisted.
+documents:
+  - MyKad (original), or a copy if a representative goes for you, plus the representative's ID
+  - "Renewal: your driving licence (original or copy)"
+  - "1 colour photo, white background, 25mm x 32mm (optional for conversion; listed for renewal)"
+fees:
+  - label: "Class B2, B and C (citizen)"
+    amount: RM20 a year
+  - label: "Class A/A1 (citizen)"
+    amount: RM2
+  - label: "Class D and above (citizen)"
+    amount: RM30 a year
+sources:
+  - title: JPJ — Competent Driver's License (CDL) application
+    url: https://www.jpj.gov.my/en/jpj-service-information/competent-driver-license-cdl-application/
+  - title: JPJ — Competent Driver's License (CDL) renewal
+    url: https://www.jpj.gov.my/en/jpj-service-information/competent-drivers-license-cdl-renewal/
+  - title: JPJ — Media statement, PDL to CDL via MyJPJ (16 Feb 2025)
+    url: https://www.jpj.gov.my/wp-content/uploads/2025/03/PR-PERMOHONAN-PDL-KE-CDL-MELALUI-APLIKASI-MyJPJ-16022025.pdf

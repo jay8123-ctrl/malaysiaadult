@@ -1,0 +1,49 @@
+id: muslim-marriage-permission-selangor
+title: Apply for permission to marry (Muslims, Selangor)
+stage: life-events
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [selangor]
+when:
+  trigger: A Muslim couple plans to marry in Selangor
+  deadline: >-
+    None stated — apply before the akad nikah. The HIV screening result is valid for 6 months from the test date
+    up to the date of the akad nikah; redo the test if it has expired.
+agency: Jabatan Agama Islam Selangor (JAIS), through the district religious office (Pejabat Agama Islam Daerah, PAID)
+where_how: >-
+  Fill in the application online at sppim.gov.my, then print the forms: Permohonan Kebenaran Berkahwin (2 copies),
+  the HIV screening forms, residence confirmation (Akuan Pengesahan Permastautinan, if relevant — Selangor applicants
+  need at least 6 months' residence), Pengesahan Tempat Tinggal, wali forms for a female applicant, and the
+  checklist. Have the forms confirmed by the marriage registrar (PPP / PNCR / PPNCR) at your mosque kariah, then
+  get approval from the PAID. Bring the original documents to the PAID. Only complete applications are processed.
+documents:
+  - Permohonan Kebenaran Berkahwin form (2 copies)
+  - Your MyKad (original and 2 copies) and your partner's MyKad or passport (2 copies)
+  - "Birth certificate if you have no MyKad — Malaysian citizens only (original and 2 copies)"
+  - Pre-marriage HIV screening application form, Ministry of Health (2 originals) — test at a government clinic or hospital
+  - Pre-marriage course (KPPI, MBKPI module) certificate (original and 1 copy), unless exempt
+  - "Bride: wali's MyKad (2 copies); parents' marriage certificate or divorce certificate showing the marriage date (1 copy); wali forms (wakalah wali if relevant, tertib susunan wali); if relevant, death certificate of the father or grandfather, or of the wali mujbir (1 copy)"
+  - "If relevant: conversion letter or card, and registration with a state religious council if converted overseas (original and 1 copy); employer's permission (police or armed forces); residence confirmation if your MyKad address is outside the district or state; Syariah Court permission for an under-age applicant"
+  - Passport-size photo with a white background (1)
+fees:
+  - label: Permission to marry, within the kariah (citizen, or one partner a citizen)
+    amount: RM20
+  - label: Permission to marry, within the kariah (non-citizen)
+    amount: RM40
+  - label: Marriage certificate (Surat Perakuan Nikah)
+    amount: RM40 (citizen, or one partner a citizen); RM80 (non-citizen)
+  - label: Permission to marry outside the kariah
+    amount: RM20 (citizen, or one partner a citizen); RM40 (non-citizen)
+notes:
+  - "HIV screening must be done at a government clinic or hospital, in Malaysia or abroad. A result from a private clinic abroad is accepted only if there is no government facility there doing the test."
+  - "No HIV screening needed if you are remarrying the same partner within 6 months after the iddah ends, or within 6 months after the court dissolved the marriage."
+  - "Under-age applicants attend a family counselling session at the PAID after getting the court's permission."
+  - "Polygamy: go to the PAID first for a registrar's covering letter, apply to the Syariah Court, then return to the PAID for permission to marry."
+sources:
+  - title: JAIS — Panduan permohonan kebenaran berkahwin online (SPPIM)
+    url: https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf
+  - title: JAIS — Tatacara pengurusan nikah, cerai dan pembatalan serta ruju'
+    url: https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf

@@ -1,0 +1,40 @@
+id: maternity-leave-private
+title: Maternity leave (private sector employee, Peninsular Malaysia and Labuan)
+stage: pregnancy
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular]
+  religion: [all]
+when:
+  trigger: You are a female employee and are expecting a baby (confinement after at least 22 weeks of pregnancy)
+  deadline: >-
+    Tell your employer within the 60 days before your expected confinement, with the date you plan to start leave.
+    Leave can start no earlier than 30 days before confinement and no later than the day after it.
+  if_late: >-
+    If you start leave without notifying your employer, your maternity allowance may be suspended until you do. If you
+    leave your job knowing you will give birth within 4 months, tell the employer before you go or you lose the
+    allowance from that employer. Days you stop work earlier than 30 days before confinement are not maternity leave.
+agency: Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Employment Act 1955 (Act 265), sections 37 to 41A
+where_how: >-
+  Notify your employer in writing. You are entitled to at least 98 consecutive days of maternity leave for each
+  confinement (from 1 January 2023). You get a maternity allowance at your ordinary rate of pay (or the rate the
+  Minister prescribes, whichever is higher) if you worked for the employer for at least 90 days in the 9 months
+  before confinement and at any time in the 4 months before it. Monthly-paid employees simply keep receiving their
+  wages. You can go back to work early only if you ask, your employer agrees and a registered doctor certifies you
+  fit — your employer cannot order you back.
+documents:
+  - Written notice to your employer of the expected confinement and your leave start date
+  - "To return early: a fitness-to-work certificate from a registered medical practitioner"
+fees:
+  - label: Maternity leave
+    amount: Free (paid leave)
+notes:
+  - "No maternity allowance (but still maternity leave) if you already have 5 or more surviving children at the time of confinement."
+  - "It is an offence for an employer to dismiss you while you are pregnant or ill from the pregnancy, except for wilful breach of contract, misconduct or closure of the business — or to dismiss you while you are on maternity leave."
+  - "The Employment Act covers Peninsular Malaysia and Labuan. Sabah and Sarawak have their own Labour Ordinances (not covered here)."
+sources:
+  - title: JTKSM — Akta Kerja 1955 (Akta 265), updated text as at 1 January 2023
+    url: https://jtksm.gov.my/sites/default/files/2023-11/Akta%20Kerja%201955%20%28Akta%20265%29.pdf
+  - title: JTKSM — Soalan lazim Akta Kerja 1955 (pindaan 2022)
+    url: https://jtksm.gov.my/ms/soalan-lazim/akta-kerja-1955-pindaan-2022

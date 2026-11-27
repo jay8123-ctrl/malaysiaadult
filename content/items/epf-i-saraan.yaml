@@ -1,0 +1,34 @@
+id: epf-i-saraan
+title: i-Saraan (EPF for the self-employed)
+stage: life-events
+status: verified
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You are self-employed or a gig worker without a fixed income and want to save in EPF
+  deadline: Voluntary — available while you are an EPF member below 60
+agency: Kumpulan Wang Simpanan Pekerja (KWSP / EPF)
+where_how: >-
+  Register on the KWSP i-Akaun app, at any Self-Service Terminal (SST) with your MyKad, or at an EPF office with form
+  KWSP 16G (M). Then contribute through the i-Akaun app, internet banking or a registered bank agent. Payments are
+  credited within 3 working days (electronic) or 7 working days (other channels).
+documents:
+  - MyKad
+  - "At an EPF office: form KWSP 16G (M), Permohonan Pendaftaran Caruman Sukarela i-Saraan/i-Suri"
+fees:
+  - label: Contribution
+    amount: "From RM1; up to RM100,000 a year across all voluntary contributions"
+  - label: Government special incentive
+    amount: "20% of your voluntary contributions for the year, up to RM500 a year; lifetime limit RM5,000 or until age 60, whichever comes first"
+notes:
+  - "Eligible: Malaysian, self-employed (earning income from your own work, not employed by others), EPF member, below 60."
+  - "e-hailing and p-hailing drivers: i-Saraan Plus gives 20% up to RM600 a year (lifetime RM6,000 or until 60). Register for i-Saraan first; you join i-Saraan Plus automatically when your platform provider contributes for you through i-Akaun (Employer)."
+  - The 20% incentive is subject to the Government's terms and conditions.
+sources:
+  - title: KWSP — i-Saraan
+    url: https://www.kwsp.gov.my/en/member/savings/i-saraan
+  - title: KWSP — i-Saraan Plus
+    url: https://www.kwsp.gov.my/en/member/savings/i-saraan-plus

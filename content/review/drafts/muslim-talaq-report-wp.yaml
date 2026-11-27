@@ -1,4 +1,5 @@
-# DRAFT — not published. Section 55A text seen via search of the e-Syariah portal; must be read directly.
+# DRAFT — not published. 2026-11-28: www2.esyariah.gov.my does not connect from this machine, so the 7-day rule in
+# section 55A is still unconfirmed. JAWI's NCR page and FAQ confirm the court-first process and the RM20 fee.
 id: muslim-talaq-report-wp
 title: Report a talaq pronounced outside court within 7 days (Federal Territories)
 stage: life-events
@@ -16,10 +17,15 @@ where_how: >-
   The husband or wife goes to the Syariah Court where they live to confirm the pronouncement. The court
   investigates whether the talaq is valid under Hukum Syarak; if it is, the court orders it registered. JAWI
   registers the divorce after receiving the court's registration order. [CHECK]
+notes:
+  - "Confirmed on JAWI's NCR page: the divorce letter is issued within 2 weeks of registration. JAWI's client charter says 14 working days."
 documents:
   - "[CHECK] Documents for the Syariah Court application"
+  - Registration at JAWI (confirmed on JAWI NCR page) — the Syariah Court's registration order and the original marriage certificate
 fees:
-  - label: Court and registration fees
+  - label: Divorce registration at JAWI (confirmed on JAWI NCR page)
+    amount: RM20 per couple
+  - label: Syariah Court fees
     amount: "[CHECK] not found yet"
 sources:
   - title: e-Syariah — Act 303, section 55A (Pendaftaran perceraian di luar Mahkamah)

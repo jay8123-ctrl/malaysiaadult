@@ -1,0 +1,35 @@
+id: epf-age-55-60-withdrawal
+title: EPF Age 55 and Age 60 withdrawals
+stage: pre-retirement
+status: verified
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You reach age 55
+  deadline: >-
+    None — at 55, Akaun Persaraan, Akaun Sejahtera and Akaun Fleksibel are consolidated into Akaun 55, which you can
+    withdraw from at any time. Contributions after 55 go into Akaun Emas, which can only be withdrawn from age 60.
+    At 60, Akaun 55 and Akaun Emas are consolidated for the Age 60 withdrawal.
+agency: Kumpulan Wang Simpanan Pekerja (KWSP / EPF)
+where_how: >-
+  Choose how to take your savings: full withdrawal; partial withdrawal (no minimum); i-Emas monthly payments
+  (minimum RM100 a month or RM1,200 a year, for at least 12 months or until age 100, paid on the 25th); a mix of
+  i-Emas and partial; yearly dividend withdrawal; or monthly dividend withdrawal (at least RM100 a month for 6 to 12
+  months). You can also transfer at least RM1,000 to an appointed fund manager through i-Akaun (Member), keeping at
+  least RM1,000 in Akaun 55.
+documents:
+  - MyKad
+  - Birth certificate or JPN identity verification letter, if the date of birth on your IC differs from your actual date of birth
+  - "Bank account statement, or a bank letter verifying the account holder's details"
+  - Form KWSP 3 (Pindaan) — only if thumbprint verification fails
+fees:
+  - label: Withdrawal
+    amount: Free
+notes:
+  - "Civil servants under the government pension scheme: make sure the government share has been returned to KWAP first, by applying for Pre-PEN (Early Government Share Calculation). You can apply for Pre-PEN and the withdrawal at the same time, but the balance can only be withdrawn after the government share is returned."
+sources:
+  - title: KWSP — Age 55 and Age 60 withdrawal
+    url: https://www.kwsp.gov.my/en/member/life-stages/age-55-60-withdrawal

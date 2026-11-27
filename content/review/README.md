@@ -10,7 +10,7 @@ format as `content/items/`, set `status: verified`, and move it to `content/item
 - Muslim marriage and divorce for the other 12 states (leads for FT and Selangor are in muslim-family-queue.yaml).
 - Muslim estate (faraid) and non-Muslim estate (probate / small estates via JKPTG / Amanah Raya).
 - Voter registration at 18 (automatic since Undi18 — to verify with SPR).
-- SOCSO (PERKESO), PTPTN, STR/SARA. (EPF, income tax and driving licence: leads collected in work-tax-driving-queue.yaml.)
+- SOCSO (PERKESO), PTPTN, STR/SARA. (EPF, income tax, PDL and CDL: published. Learner licence (LDL): in work-tax-driving-queue.yaml.)
 
 ## Drafts (`drafts/`)
 Full item files built from leads, in the same format as `content/items/`. Parts still unconfirmed are marked

@@ -1,0 +1,32 @@
+id: tax-register-income-tax-number
+title: Your income tax number (TIN) with LHDN
+stage: young-adult
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: >-
+    Citizens and permanent residents get a Tax Identification Number (TIN) automatically from age 18, using JPN data.
+    You must have one if you are single with employment income above RM34,001 a year (after EPF), married with a
+    non-working spouse and employment income above RM46,001 a year, run a business (even at a loss), are a new
+    employee with monthly tax deduction (PCB/MTD), have other taxable income, or sell or buy real estate.
+  deadline: None stated for registration
+agency: Lembaga Hasil Dalam Negeri (LHDN / HASiL)
+where_how: >-
+  Citizens and PRs aged 18+: no application needed — the TIN is created automatically. Everyone else applies through
+  e-Daftar on the MyTax portal (mytax.hasil.gov.my). Keep your details up to date through e-Kemaskini
+  (ez.hasil.gov.my/ci), the Customer Feedback Form, or at the HASiL office handling your file.
+documents:
+  - "Citizens and PRs aged 18+: none"
+  - "Non-citizens / non-residents applying on e-Daftar: copy of passport or related document (social visit pass, UNHCR card, etc.)"
+  - "Temporary residents: copy of MyKAS"
+fees:
+  - label: Registration
+    amount: None stated
+notes:
+  - "Having a TIN doesn't mean you owe tax. Once registered, file a return each year if required, and keep your records for 7 years."
+sources:
+  - title: HASiL — Frequently Asked Questions (Individual)
+    url: https://www.hasil.gov.my/en/individu/soalan-lazim-individu/

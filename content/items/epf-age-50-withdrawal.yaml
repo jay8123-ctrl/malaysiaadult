@@ -1,0 +1,31 @@
+id: epf-age-50-withdrawal
+title: EPF Age 50 withdrawal
+stage: pre-retirement
+status: verified
+age_window: {from_years: 50, to_years: 55}
+when_needed: true
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You are aged 50 to 54 and have savings in Akaun Sejahtera
+  deadline: Optional — once only, any time from age 50 until you turn 55
+agency: Kumpulan Wang Simpanan Pekerja (KWSP / EPF)
+where_how: >-
+  Withdraw all or part of your Akaun Sejahtera savings. Apply on the KWSP i-Akaun app, the i-Akaun (Member) web
+  portal, a Self-Service Terminal (SST) or an EPF office. Withdrawing the entire Akaun Sejahtera balance can only
+  be done at an SST in an EPF office. Payment goes to your bank account if it is with a panel bank and your ID
+  matches the bank's records; otherwise you get a banker's cheque.
+documents:
+  - MyKad
+  - Birth certificate or JPN identity verification letter, if the date of birth on your IC differs from your actual date of birth
+  - "Bank account number, or a bank letter verifying the account holder's details"
+  - Form KWSP 3 (Pindaan) — only if thumbprint verification fails
+  - "Without MyKad: Form KWSP 9B (AHL) with its checklist, identity documents (copy plus original), and a bank document confirming the account holder's details"
+fees:
+  - label: Withdrawal
+    amount: Free
+sources:
+  - title: KWSP — Age 50 withdrawal
+    url: https://www.kwsp.gov.my/en/member/life-stages/age-50-withdrawal

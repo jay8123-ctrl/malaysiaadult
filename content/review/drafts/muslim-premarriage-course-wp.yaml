@@ -1,4 +1,5 @@
-# DRAFT — not published. Built from search summaries of JAWI pages; every fact must be checked on the official page.
+# DRAFT — not published. Checked against JAWI's FAQ on 2026-11-28: exemptions and certificate copies confirmed.
+# Still missing on any JAWI page: where/how to register for the course and the course fee.
 id: muslim-premarriage-course-wp
 title: Attend the pre-marriage course (Muslims, Federal Territories)
 stage: life-events
@@ -17,10 +18,9 @@ documents:
 fees:
   - label: Course fee
     amount: "[CHECK] not found yet"
-  - label: Replacement of a lost or damaged course certificate
-    amount: "RM10 [CHECK]"
 notes:
-  - "Exempt (JAWI): people who have married before, OKU, men aged 45 and above, women aged 40 and above. [CHECK]"
+  - "Exempt (JAWI FAQ, confirmed 2026-11-28): people who have married before, OKU, men aged 45 and above, women aged 40 and above."
+  - "Lost certificate: get a copy at JAWI's marriage division with an attendance letter from the course centre, or a statutory declaration before a Muslim Commissioner for Oaths if the centre has closed (JAWI FAQ). No fee stated — the RM10 in the lead is JAIS's fee, not JAWI's."
 sources:
   - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
     url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk

@@ -1,0 +1,39 @@
+id: tax-file-return
+title: File your annual income tax return
+stage: life-events
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: >-
+    Every year, if you had taxable income in the past year (or had to file before). With monthly tax deduction (PCB/MTD)
+    you still file, unless your PCB counts as final tax: one employer, one source of employment income, PCB deducted
+    per the rules, tax not borne by the employer, and no joint assessment with your spouse.
+  deadline: >-
+    No business income (Form BE): manual by 30 April, e-Filing (e-BE) by 15 May. Business income (Form B): manual by
+    30 June, e-Filing (e-B) by 15 July. HASiL says online dates may change. Any tax balance is due by 30 April
+    (employment income) or 30 June (business income).
+  if_late: >-
+    Late filing is an offence and leads to a penalty or tax increase under the Income Tax Act 1967. Unpaid tax after
+    30 April of the following year gets a 10% penalty, plus another 5% if the tax and penalty are still unpaid 60 days
+    later. Not keeping records can mean a fine of RM300 to RM10,000, up to 1 year in jail, or both (section 119A).
+agency: Lembaga Hasil Dalam Negeri (LHDN / HASiL)
+where_how: >-
+  Online through MyTax (mytax.hasil.gov.my) — first-time users activate a digital certificate by e-CP55D or e-KYC —
+  or by post to HASiL's Tax Information & Record Management Section, Karung Berkunci 00222, 43650 Bandar Baru Bangi,
+  Selangor. Pay any balance through ByrHasil, internet banking or HASiL collection agents (payment code 084 or 095).
+documents:
+  - "Don't send supporting documents with the return; keep them for 7 years — e.g. EA/EC form, dividend vouchers, insurance, donation and zakat receipts, children's birth certificates, marriage certificate"
+fees:
+  - label: Filing
+    amount: None stated
+notes:
+  - "Refunds: within 30 working days of e-Filing, or 90 working days of a manual submission, if filed on time."
+  - "Forms: BE (resident, no business), B (resident with business income), M (non-resident), BT/MT (knowledge/expert workers)."
+sources:
+  - title: HASiL — Income declaration (Lapor Pendapatan)
+    url: https://www.hasil.gov.my/en/individu/lapor-pendapatan/
+  - title: HASiL — Frequently Asked Questions (Individual)
+    url: https://www.hasil.gov.my/en/individu/soalan-lazim-individu/
