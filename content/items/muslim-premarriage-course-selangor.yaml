@@ -1,0 +1,39 @@
+id: muslim-premarriage-course-selangor
+title: Attend the pre-marriage course (Muslims, Selangor)
+stage: life-events
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [selangor]
+when:
+  trigger: A Muslim who has never married plans to marry in Selangor
+  deadline: >-
+    Before applying for permission to marry — the KPPI certificate must be submitted with the application, and
+    you cannot marry first and attend the course later.
+agency: Jabatan Agama Islam Selangor (JAIS)
+where_how: >-
+  Register and pay online with one of the 10 KPPI organisers in Selangor: JAIS's Bahagian Undang-Undang Keluarga
+  in Shah Alam, or the district religious office (PAID) of Petaling, Klang, Hulu Langat, Sepang, Gombak, Kuala
+  Langat, Kuala Selangor, Hulu Selangor or Sabak Bernam. JAIS does not authorise private companies to run KPPI.
+  You must attend every module to get the certificate.
+documents:
+  - None listed by JAIS for registering — contact the organiser you choose
+fees:
+  - label: Course fee (includes meals and stationery)
+    amount: RM100
+  - label: Copy of a lost KPPI certificate (from JAIS or the PAID)
+    amount: RM10
+notes:
+  - "Exempt: people who have married before; never-married people aged 45 and above; OKU (deaf or mute) or anyone the registrar judges suitable; mualaf who are orang asal / pribumi; Malaysian citizens living and holding their akad nikah overseas; foreign nationals."
+  - Malaysians who work or live overseas but marry in Selangor must attend.
+  - The certificate has no expiry date. Selangor accepts KPPI certificates from any state religious department's organisers.
+  - Online-course certificates for courses attended after 2 January 2023 are not accepted in Selangor.
+  - Fees are not refunded, but you can change the course date with the organiser, or transfer your place to someone else once.
+  - Attending the course is not permission to marry — you still need to apply for permission separately.
+sources:
+  - title: JAIS — Soalan Lazim (Kursus Praperkahwinan Islam)
+    url: https://www.jais.gov.my/en/soalan-lazim/
+  - title: JAIS — Tatacara pengurusan nikah, cerai dan pembatalan serta ruju' (section 3, KPPI)
+    url: https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf

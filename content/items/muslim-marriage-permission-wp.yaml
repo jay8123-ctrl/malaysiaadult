@@ -1,0 +1,48 @@
+id: muslim-marriage-permission-wp
+title: Apply for permission to marry (Muslims, Federal Territories)
+stage: life-events
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A Muslim couple plans to marry where the bride lives in the Federal Territories and the akad nikah is held there
+  deadline: >-
+    None stated — apply before the akad nikah. JAWI's client charter says permission is issued on the same day the
+    application is received.
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga
+where_how: >-
+  You must have lived in the Federal Territories for at least 90 days. Apply online at www.sppim.gov.my. The
+  bride fills in two copies of Borang 1 (Permohonan Untuk Kebenaran Berkahwin) and goes with her wali to the
+  assistant marriage registrar (jurunikah) of the kariah where she lives to have Borang 1 confirmed, then submits
+  it with the documents and the groom's permission to JAWI's marriage division. A groom from another state gets
+  permission to marry from the religious department of the state where he lives.
+documents:
+  - Borang 1, two copies, confirmed by the kariah jurunikah
+  - "Bride: two copies of MyKad (non-citizen: two copies of a valid passport or visa)"
+  - "Wali: two copies of MyKad (non-citizen: two copies of another identity document)"
+  - Pre-marriage course certificate (original and copy), unless exempt
+  - HIV screening confirmation from a Malaysian government hospital or clinic — private clinics are not accepted
+  - "Parents' marriage certificate, or their divorce certificate showing the marriage date, or a statutory declaration on the parents' marriage date sworn before a Muslim Commissioner for Oaths"
+  - "If relevant: proof of residence in the Federal Territories (if the MyKad address is elsewhere); conversion card or letter (mualaf); Syariah judge's permission (under-age, or marrying with a wali hakim); the groom's permission letter if he lives in a different Federal Territory; original divorce certificate; former wife's death certificate and the marriage certificate with her; embassy no-impediment letter and Immigration pass confirmation (non-citizens); KAGAT form BAT D 193 (armed forces) or PDRM permission (police)"
+fees:
+  - label: Permission to marry, within the kariah
+    amount: RM5
+  - label: Permission to marry outside the kariah
+    amount: RM5
+  - label: Marriage certificate (Surat Perakuan Nikah)
+    amount: RM20
+notes:
+  - The marriage certificate (Surat Perakuan Nikah) is ready at JAWI 14 working days after the akad nikah.
+  - "Fees are from the SPPIM online-application guide published by JAIS, which lists the rates for each state using SPPIM; JAWI's own pages do not state them."
+sources:
+  - title: JAWI — Permohonan Kebenaran Berkahwin (pemohon perempuan di Wilayah Persekutuan)
+    url: https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/permohonan-kebenaran-berkahwin-bagi-permohonan-lelaki-luar-wilayah-persekutuan-dan-permohonan-perempuan-di-wilayah-persekutuan-serta-akad-nikah-di-wilayah-persekutuan
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk
+  - title: JAWI — Bahagian Pengurusan Keluarga Islam (piagam pelanggan)
+    url: https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga
+  - title: JAIS — Panduan permohonan kebenaran berkahwin online (SPPIM), fee table
+    url: https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf

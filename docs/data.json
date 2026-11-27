@@ -1011,6 +1011,274 @@
    "where_how": "Only at a temple, church or association where JPN has appointed an Assistant Registrar of Marriages (check the list at semakanppp.jpn.gov.my/carianppp). One partner must follow the religion/custom of that place. Only couples who are BOTH Malaysian citizens can use this route. Both must first go to JPN together to verify marital status, and pay at the JPN marriage counter (receipt issued in the groom's name)."
   },
   {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
+   "applies_to": {
+    "region": [
+     "overseas",
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "wp"
+    ]
+   },
+   "documents": [
+    "With JAWI's permission: MyKad of husband and wife (copy)",
+    "Passport front page of both, with the exit and entry dates for the trip to marry (copy)",
+    "Mualaf: declaration letter or card of conversion to Islam (copy)",
+    "JAWI's permission-to-marry letter (copy)",
+    "Marriage certificate in the local language, endorsed by the Malaysian embassy in that country or that country's embassy in Malaysia, and by the Consular Division, Wisma Putra, Putrajaya (original and copy)",
+    "Marriage notification letter from the Malaysian embassy or consulate in the country of the nikah",
+    "Translation of the marriage certificate by a recognised body if it is not in Malay or English (copy)",
+    "Married in Indonesia: Akta Nikah Model N (copy)",
+    "Widow or widower: death certificate of the former spouse (copy); divorcee: divorce certificate (copy)",
+    "Married with a wali hakim: the permission letter to marry using a wali hakim (copy)",
+    "One printed photo of the akad nikah clearly showing the couple, wali, witnesses and the person who conducted the nikah",
+    "Without JAWI's permission: MyKad or passport of both (original and copy), the Syariah Court's registration order, copy of the foreign marriage certificate, original divorce certificate if previously divorced, and the Enforcement Officer's information (Borang 5) from JAWI's Enforcement Division"
+   ],
+   "fees": [
+    {
+     "amount": "Not stated on JAWI's pages — ask JAWI",
+     "label": "Registration"
+    }
+   ],
+   "id": "muslim-marriage-overseas-wp",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAWI — Daftar nikah di luar negara dengan kebenaran JAWI",
+     "url": "https://www.jawi.gov.my/index.php/prkahwinan/senarai-prosedur/pernikahan/daftar-nikah-yang-dilangsungkan-di-luar-negara-dengan-kebenaran-jawi"
+    },
+    {
+     "title": "JAWI — Daftar nikah di luar negara tanpa kebenaran JAWI",
+     "url": "https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/pendaftaran-nikah-yang-dilangsungkan-di-luar-negara-tanpa-kebenaran-jawi"
+    },
+    {
+     "title": "JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "url": "https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Register a Muslim marriage done overseas (Federal Territories)",
+   "when": {
+    "deadline": "With JAWI's prior permission to marry, register within 6 months of the nikah date.",
+    "if_late": "A nikah done overseas without JAWI's permission goes through the Syariah Court first: JAWI's marriage division sends a report to the Syariah Court and to JAWI's Enforcement Division, you give a statement to Enforcement about a marriage contrary to Act 303, the Syariah Court confirms the marriage, and you then bring the court's order to JAWI to register it.",
+    "trigger": "A couple under JAWI's jurisdiction had their nikah outside Malaysia"
+   },
+   "when_needed": false,
+   "where_how": "Go to JAWI's Bahagian Perkahwinan dan Pembangunan Keluarga (Kompleks Pusat Islam, Jalan Perdana, Kuala Lumpur) and fill in the overseas marriage registration form (Borang Permohonan Pendaftaran Nikah Luar Negara). Both spouses then attend together on the date given for questioning, reading of the ta'liq and registration. Without prior permission, start with form 4P (Perintah Pengesahan Pendaftaran Perkahwinan) at JAWI."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Selangor (JAIS), through the district religious office (Pejabat Agama Islam Daerah, PAID)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "selangor"
+    ]
+   },
+   "documents": [
+    "Permohonan Kebenaran Berkahwin form (2 copies)",
+    "Your MyKad (original and 2 copies) and your partner's MyKad or passport (2 copies)",
+    "Birth certificate if you have no MyKad — Malaysian citizens only (original and 2 copies)",
+    "Pre-marriage HIV screening application form, Ministry of Health (2 originals) — test at a government clinic or hospital",
+    "Pre-marriage course (KPPI, MBKPI module) certificate (original and 1 copy), unless exempt",
+    "Bride: wali's MyKad (2 copies); parents' marriage certificate or divorce certificate showing the marriage date (1 copy); wali forms (wakalah wali if relevant, tertib susunan wali); if relevant, death certificate of the father or grandfather, or of the wali mujbir (1 copy)",
+    "If relevant: conversion letter or card, and registration with a state religious council if converted overseas (original and 1 copy); employer's permission (police or armed forces); residence confirmation if your MyKad address is outside the district or state; Syariah Court permission for an under-age applicant",
+    "Passport-size photo with a white background (1)"
+   ],
+   "fees": [
+    {
+     "amount": "RM20",
+     "label": "Permission to marry, within the kariah (citizen, or one partner a citizen)"
+    },
+    {
+     "amount": "RM40",
+     "label": "Permission to marry, within the kariah (non-citizen)"
+    },
+    {
+     "amount": "RM40 (citizen, or one partner a citizen); RM80 (non-citizen)",
+     "label": "Marriage certificate (Surat Perakuan Nikah)"
+    },
+    {
+     "amount": "RM20 (citizen, or one partner a citizen); RM40 (non-citizen)",
+     "label": "Permission to marry outside the kariah"
+    }
+   ],
+   "id": "muslim-marriage-permission-selangor",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "HIV screening must be done at a government clinic or hospital, in Malaysia or abroad. A result from a private clinic abroad is accepted only if there is no government facility there doing the test.",
+    "No HIV screening needed if you are remarrying the same partner within 6 months after the iddah ends, or within 6 months after the court dissolved the marriage.",
+    "Under-age applicants attend a family counselling session at the PAID after getting the court's permission.",
+    "Polygamy: go to the PAID first for a registrar's covering letter, apply to the Syariah Court, then return to the PAID for permission to marry."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAIS — Panduan permohonan kebenaran berkahwin online (SPPIM)",
+     "url": "https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf"
+    },
+    {
+     "title": "JAIS — Tatacara pengurusan nikah, cerai dan pembatalan serta ruju'",
+     "url": "https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Apply for permission to marry (Muslims, Selangor)",
+   "when": {
+    "deadline": "None stated — apply before the akad nikah. The HIV screening result is valid for 6 months from the test date up to the date of the akad nikah; redo the test if it has expired.",
+    "trigger": "A Muslim couple plans to marry in Selangor"
+   },
+   "when_needed": false,
+   "where_how": "Fill in the application online at sppim.gov.my, then print the forms: Permohonan Kebenaran Berkahwin (2 copies), the HIV screening forms, residence confirmation (Akuan Pengesahan Permastautinan, if relevant — Selangor applicants need at least 6 months' residence), Pengesahan Tempat Tinggal, wali forms for a female applicant, and the checklist. Have the forms confirmed by the marriage registrar (PPP / PNCR / PPNCR) at your mosque kariah, then get approval from the PAID. Bring the original documents to the PAID. Only complete applications are processed."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "wp"
+    ]
+   },
+   "documents": [
+    "Borang 1, two copies, confirmed by the kariah jurunikah",
+    "Bride: two copies of MyKad (non-citizen: two copies of a valid passport or visa)",
+    "Wali: two copies of MyKad (non-citizen: two copies of another identity document)",
+    "Pre-marriage course certificate (original and copy), unless exempt",
+    "HIV screening confirmation from a Malaysian government hospital or clinic — private clinics are not accepted",
+    "Parents' marriage certificate, or their divorce certificate showing the marriage date, or a statutory declaration on the parents' marriage date sworn before a Muslim Commissioner for Oaths",
+    "If relevant: proof of residence in the Federal Territories (if the MyKad address is elsewhere); conversion card or letter (mualaf); Syariah judge's permission (under-age, or marrying with a wali hakim); the groom's permission letter if he lives in a different Federal Territory; original divorce certificate; former wife's death certificate and the marriage certificate with her; embassy no-impediment letter and Immigration pass confirmation (non-citizens); KAGAT form BAT D 193 (armed forces) or PDRM permission (police)"
+   ],
+   "fees": [
+    {
+     "amount": "RM5",
+     "label": "Permission to marry, within the kariah"
+    },
+    {
+     "amount": "RM5",
+     "label": "Permission to marry outside the kariah"
+    },
+    {
+     "amount": "RM20",
+     "label": "Marriage certificate (Surat Perakuan Nikah)"
+    }
+   ],
+   "id": "muslim-marriage-permission-wp",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "The marriage certificate (Surat Perakuan Nikah) is ready at JAWI 14 working days after the akad nikah.",
+    "Fees are from the SPPIM online-application guide published by JAIS, which lists the rates for each state using SPPIM; JAWI's own pages do not state them."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAWI — Permohonan Kebenaran Berkahwin (pemohon perempuan di Wilayah Persekutuan)",
+     "url": "https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/permohonan-kebenaran-berkahwin-bagi-permohonan-lelaki-luar-wilayah-persekutuan-dan-permohonan-perempuan-di-wilayah-persekutuan-serta-akad-nikah-di-wilayah-persekutuan"
+    },
+    {
+     "title": "JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "url": "https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk"
+    },
+    {
+     "title": "JAWI — Bahagian Pengurusan Keluarga Islam (piagam pelanggan)",
+     "url": "https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga"
+    },
+    {
+     "title": "JAIS — Panduan permohonan kebenaran berkahwin online (SPPIM), fee table",
+     "url": "https://www.jais.gov.my/wp-content/uploads/2023/12/PANDUANPANGGUNAAWAM-BENARNIKAHONLINE.pdf"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Apply for permission to marry (Muslims, Federal Territories)",
+   "when": {
+    "deadline": "None stated — apply before the akad nikah. JAWI's client charter says permission is issued on the same day the application is received.",
+    "trigger": "A Muslim couple plans to marry where the bride lives in the Federal Territories and the akad nikah is held there"
+   },
+   "when_needed": false,
+   "where_how": "You must have lived in the Federal Territories for at least 90 days. Apply online at www.sppim.gov.my. The bride fills in two copies of Borang 1 (Permohonan Untuk Kebenaran Berkahwin) and goes with her wali to the assistant marriage registrar (jurunikah) of the kariah where she lives to have Borang 1 confirmed, then submits it with the documents and the groom's permission to JAWI's marriage division. A groom from another state gets permission to marry from the religious department of the state where he lives."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Selangor (JAIS)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "selangor"
+    ]
+   },
+   "documents": [
+    "None listed by JAIS for registering — contact the organiser you choose"
+   ],
+   "fees": [
+    {
+     "amount": "RM100",
+     "label": "Course fee (includes meals and stationery)"
+    },
+    {
+     "amount": "RM10",
+     "label": "Copy of a lost KPPI certificate (from JAIS or the PAID)"
+    }
+   ],
+   "id": "muslim-premarriage-course-selangor",
+   "in_checklist": true,
+   "last_verified": "2026-11-28",
+   "notes": [
+    "Exempt: people who have married before; never-married people aged 45 and above; OKU (deaf or mute) or anyone the registrar judges suitable; mualaf who are orang asal / pribumi; Malaysian citizens living and holding their akad nikah overseas; foreign nationals.",
+    "Malaysians who work or live overseas but marry in Selangor must attend.",
+    "The certificate has no expiry date. Selangor accepts KPPI certificates from any state religious department's organisers.",
+    "Online-course certificates for courses attended after 2 January 2023 are not accepted in Selangor.",
+    "Fees are not refunded, but you can change the course date with the organiser, or transfer your place to someone else once.",
+    "Attending the course is not permission to marry — you still need to apply for permission separately."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAIS — Soalan Lazim (Kursus Praperkahwinan Islam)",
+     "url": "https://www.jais.gov.my/en/soalan-lazim/"
+    },
+    {
+     "title": "JAIS — Tatacara pengurusan nikah, cerai dan pembatalan serta ruju' (section 3, KPPI)",
+     "url": "https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Attend the pre-marriage course (Muslims, Selangor)",
+   "when": {
+    "deadline": "Before applying for permission to marry — the KPPI certificate must be submitted with the application, and you cannot marry first and attend the course later.",
+    "trigger": "A Muslim who has never married plans to marry in Selangor"
+   },
+   "when_needed": false,
+   "where_how": "Register and pay online with one of the 10 KPPI organisers in Selangor: JAIS's Bahagian Undang-Undang Keluarga in Shah Alam, or the district religious office (PAID) of Petaling, Klang, Hulu Langat, Sepang, Gombak, Kuala Langat, Kuala Selangor, Hulu Selangor or Sabak Bernam. JAIS does not authorise private companies to run KPPI. You must attend every module to get the certificate."
+  },
+  {
    "age_window": {
     "from": 4383,
     "to": 5844
@@ -1329,7 +1597,7 @@
    ]
   }
  ],
- "last_verified": "2026-11-27",
+ "last_verified": "2026-11-28",
  "stages": [
   {
    "ages": "Before birth",

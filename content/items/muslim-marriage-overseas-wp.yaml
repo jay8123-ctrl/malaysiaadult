@@ -1,0 +1,46 @@
+id: muslim-marriage-overseas-wp
+title: Register a Muslim marriage done overseas (Federal Territories)
+stage: life-events
+status: verified
+last_verified: 2026-11-28
+applies_to:
+  region: [overseas, peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A couple under JAWI's jurisdiction had their nikah outside Malaysia
+  deadline: With JAWI's prior permission to marry, register within 6 months of the nikah date.
+  if_late: >-
+    A nikah done overseas without JAWI's permission goes through the Syariah Court first: JAWI's marriage division
+    sends a report to the Syariah Court and to JAWI's Enforcement Division, you give a statement to Enforcement
+    about a marriage contrary to Act 303, the Syariah Court confirms the marriage, and you then bring the court's
+    order to JAWI to register it.
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga
+where_how: >-
+  Go to JAWI's Bahagian Perkahwinan dan Pembangunan Keluarga (Kompleks Pusat Islam, Jalan Perdana, Kuala Lumpur)
+  and fill in the overseas marriage registration form (Borang Permohonan Pendaftaran Nikah Luar Negara). Both
+  spouses then attend together on the date given for questioning, reading of the ta'liq and registration.
+  Without prior permission, start with form 4P (Perintah Pengesahan Pendaftaran Perkahwinan) at JAWI.
+documents:
+  - "With JAWI's permission: MyKad of husband and wife (copy)"
+  - Passport front page of both, with the exit and entry dates for the trip to marry (copy)
+  - "Mualaf: declaration letter or card of conversion to Islam (copy)"
+  - JAWI's permission-to-marry letter (copy)
+  - "Marriage certificate in the local language, endorsed by the Malaysian embassy in that country or that country's embassy in Malaysia, and by the Consular Division, Wisma Putra, Putrajaya (original and copy)"
+  - Marriage notification letter from the Malaysian embassy or consulate in the country of the nikah
+  - "Translation of the marriage certificate by a recognised body if it is not in Malay or English (copy)"
+  - "Married in Indonesia: Akta Nikah Model N (copy)"
+  - "Widow or widower: death certificate of the former spouse (copy); divorcee: divorce certificate (copy)"
+  - "Married with a wali hakim: the permission letter to marry using a wali hakim (copy)"
+  - One printed photo of the akad nikah clearly showing the couple, wali, witnesses and the person who conducted the nikah
+  - "Without JAWI's permission: MyKad or passport of both (original and copy), the Syariah Court's registration order, copy of the foreign marriage certificate, original divorce certificate if previously divorced, and the Enforcement Officer's information (Borang 5) from JAWI's Enforcement Division"
+fees:
+  - label: Registration
+    amount: Not stated on JAWI's pages — ask JAWI
+sources:
+  - title: JAWI — Daftar nikah di luar negara dengan kebenaran JAWI
+    url: https://www.jawi.gov.my/index.php/prkahwinan/senarai-prosedur/pernikahan/daftar-nikah-yang-dilangsungkan-di-luar-negara-dengan-kebenaran-jawi
+  - title: JAWI — Daftar nikah di luar negara tanpa kebenaran JAWI
+    url: https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/pendaftaran-nikah-yang-dilangsungkan-di-luar-negara-tanpa-kebenaran-jawi
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk
