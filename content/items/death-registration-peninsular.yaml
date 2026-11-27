@@ -1,0 +1,36 @@
+id: death-registration-peninsular
+title: Register a death and get the death certificate (Peninsular Malaysia)
+stage: death
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular]
+  religion: [all]
+when:
+  trigger: A person dies in Peninsular Malaysia
+  deadline: >-
+    Report the death to a death-confirming agency (hospital, police/PDRM, or DBKL) first — you need the burial
+    permit before burial. JPN's page does not state a day limit for collecting the death certificate.
+  if_late: >-
+    JPN's late death registration (RM50, two sponsors, statutory declaration JPN.LM28) applies to deaths registered
+    after the 7th day — but JPN states this only for deaths that happened before 1 December 2011.
+agency: Hospital / PDRM / DBKL (confirming agency), then Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  1) Report the death to the hospital, police or DBKL. They issue the Death Register / Burial Permit JPN.LM02
+  (Pin.1/11) — you get the BLUE copy. 2) Give a copy to the cemetery keeper for burial. 3) The agency sends the
+  grey copy to JPN within 7 working days. 4) Go to the JPN office to collect the death certificate.
+who_can_apply:
+  - "Who can collect the death certificate: the deceased's mother or father, husband or wife, children, full siblings, or the informant named on JPN.LM02"
+documents:
+  - Blue copy of the Death Register / Burial Permit JPN.LM02 (Pin.1/11)
+  - Deceased's original MyKad or identity document
+  - Informant's MyKad or identity document (original and copy)
+  - Doctor's certificate of cause of death, form JPN.LM09 or JPN.LM10 (post-mortem), if the death was in hospital (original)
+fees:
+  - label: Registration and death certificate
+    amount: Free
+sources:
+  - title: JPN — Pendaftaran Biasa Kematian (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-semenanjung/
+  - title: JPN — Pendaftaran Lewat Kematian (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-semenanjung/

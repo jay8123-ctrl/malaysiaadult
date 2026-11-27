@@ -1,0 +1,40 @@
+id: death-registration-sabah
+title: Register a death (Sabah)
+stage: death
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [sabah]
+  religion: [all]
+when:
+  trigger: A person dies in Sabah
+  deadline: Within 24 hours of the death (free)
+  if_late: >-
+    Day 2 to day 10: RM5 processing fee ("lambat"). After day 10: late registration ("lewat"), RM10, and only the
+    deceased's mother, father, child, sibling, spouse (or the investigating police officer if there are no heirs)
+    can apply, with a statement from the Native Chief or Village Head and a witness declaration.
+agency: Jabatan Pendaftaran Negara (JPN) — Sabah
+where_how: In person at a JPN counter.
+who_can_apply:
+  - An heir of the deceased
+  - A person who knows about the death
+documents:
+  - Form B (death registration) and Form N2 (extract), fully completed
+  - Police report if the death happened at home (original and copy)
+  - Death confirmation or certificate if the death happened in hospital (original and copy)
+  - MyKad, entry permit or passport of the heir/informant (original and copy)
+  - Deceased's original MyKad or identity document — if missing, a police report
+fees:
+  - label: Within 24 hours
+    amount: Free
+  - label: Day 2–10
+    amount: RM5
+  - label: After day 10
+    amount: RM10
+sources:
+  - title: JPN — Pendaftaran Biasa Kematian (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-sabah/
+  - title: JPN — Pendaftaran Lambat Kematian (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lambat-kematian-sabah/
+  - title: JPN — Pendaftaran Lewat Kematian (Sabah)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-sabah/

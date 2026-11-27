@@ -1,0 +1,25 @@
+id: mykad-late-registration
+title: Late MyKad registration (16 or older, never had one)
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You are 16 or older, never had an identity card, and stayed in Malaysia between ages 12 and 16
+  deadline: Apply as soon as possible
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: Go to a JPN counter with a sponsor (mother, father, or a guardian over 21 such as grandparent, aunt, uncle, older sibling).
+documents:
+  - "Forms (from the JPN counter): JPN.KP01, DL-1 declaration, DL-2 statement by parent/guardian, DL-3 school register extract, DL-4 declaration if never schooled, BMK.81 and BMK.81A family forms, RK-JPN-KP-PU-06-03 (only if the sponsor is someone else)"
+  - "Applicant (original and copy): birth/adoption/citizenship certificate or entry permit; a postcard-size full photo; passport (compulsory for entry-permit holders)"
+  - "Sponsor (original and copy): MyKad and birth certificate (or passport/citizenship certificate); parents' marriage or divorce certificate (for parents married on or after 1 March 1982)"
+  - "Family (original and copy): siblings' and spouse/children's identity documents if relevant; photo of the applicant with parents and siblings; death certificates if relevant; passport photos of applicant, parents and siblings pasted into BMK-81A"
+  - Proof of address
+fees:
+  - label: Citizen
+    amount: RM10
+sources:
+  - title: JPN — Daftar lewat kad pengenalan
+    url: https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-daftar-lewat-kad-pengenalan-mykad-atau-mypr/

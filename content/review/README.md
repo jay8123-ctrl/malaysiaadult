@@ -5,3 +5,9 @@ Facts below were seen only in search results or secondary sources, so they are l
 
 To publish an item: confirm every fact against the official page, fill in the item YAML in the same
 format as `content/items/`, set `status: verified`, and move it to `content/items/`.
+
+## Not started yet (no research done)
+- Muslim marriage, divorce and rujuk — handled by each state's Islamic religious department / Syariah courts, not JPN.
+- Muslim estate (faraid) and non-Muslim estate (probate / small estates via JKPTG / Amanah Raya).
+- Voter registration at 18 (automatic since Undi18 — to verify with SPR).
+- EPF, SOCSO, income tax, PTPTN, STR/SARA, driving licence.

@@ -1,0 +1,32 @@
+id: mykad-lost
+title: Replace a lost MyKad
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: Your MyKad is lost (Regulation 13 — you must apply for a replacement immediately)
+  deadline: Immediately
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  At any JPN counter, or online via the "Sistem Gantian MyKad" on the JPN portal (citizens only, and only if
+  your photo and details do not change; online payment is by credit card only).
+documents:
+  - "Police report: needed if the card was lost through crime (every time), and compulsory for the second and later losses through carelessness. It must describe the incident and the lost card's details."
+  - "For fee relief as poor/destitute or OKU: confirmation letter or welfare card from JKM, or a letter from JAKOA, Penghulu, Ketua Kampung, District Office or JKKK"
+  - "For natural disaster victims: confirmation letter from JKM, Fire and Rescue Department, Penghulu, Ketua Kampung, District Office or JKKK"
+  - Proof of address, if you are changing address at the same time
+fees:
+  - label: First loss
+    amount: RM110 (RM10 application + RM100 processing)
+  - label: Second loss
+    amount: RM310 (RM10 + RM300)
+  - label: Third and later losses
+    amount: RM1,010 (RM10 + RM1,000)
+notes:
+  - No refund once the replacement is processed, even if the old card is found.
+sources:
+  - title: JPN — Gantian hilang kad pengenalan
+    url: https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-hilang-kad-pengenalan-mykad-atau-mypr/

@@ -1,0 +1,33 @@
+id: marriage-overseas-reregister
+title: Re-register a marriage done overseas (non-Muslims)
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [overseas, peninsular, sabah, sarawak]
+  religion: [non-muslim]
+when:
+  trigger: A Malaysian citizen married under a foreign country's law (compulsory under section 31, Act 164)
+  deadline: Within 6 months of the overseas marriage (or, per JPN's FAQ, within 6 months of arriving in Malaysia)
+  if_late: "Penalty: RM100 for the first year late, plus RM50 for each following year or part of a year."
+agency: JPN, or a Malaysian mission (embassy/consulate) abroad
+where_how: In person at a JPN office or a Malaysian mission overseas.
+documents:
+  - Form JPN.KC06 (original only)
+  - MyKad (original and copy)
+  - Valid passport showing arrival dates in Malaysia and overseas (original and copy)
+  - Foreign marriage certificate (original and copy) — must be verified by that country's embassy in Malaysia, then re-verified by Wisma Putra (Putrajaya, Kuching or Kota Kinabalu)
+  - Birth certificate (original and copy)
+  - One passport-size photo per person (blue or white background)
+  - "If relevant: Immigration travel-movement record, divorce or death certificate, name confirmation letter, religion confirmation letter"
+  - Documents not in Malay or English need a certified translation
+fees:
+  - label: Re-registration
+    amount: RM20
+  - label: Late penalty
+    amount: RM100 (first year) + RM50 per year after
+sources:
+  - title: JPN — Pendaftaran semula perkahwinan luar negara (Akta 164)
+    url: https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-semula-perkahwinan-luar-negara-di-bawah-akta-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164-bagi-pasangan-bukan-islam-yang-telah-didaftarkan-sebelum-atau-selepas-1-3/
+  - title: JPN — Soalan Lazim Perkahwinan dan Perceraian
+    url: https://www.jpn.gov.my/soalan-lazim/slperkahwinan/

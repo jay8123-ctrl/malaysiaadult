@@ -1,0 +1,24 @@
+id: mykad-change-address
+title: Update the address on your MyKad
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You move to a home where you will live for 90 days or more (Regulation 15)
+  deadline: After moving (no specific number of days stated)
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  In person at any JPN counter. Must be a permanent home address in Malaysia — workplace, office,
+  organisation or P.O. Box addresses are not allowed. Under 18: come with a parent or guardian.
+documents:
+  - MyKad (original)
+  - Proof of address (utility bill, assessment tax, tenancy agreement or rent receipt, sale and purchase agreement, letter from Penghulu/Ketua Kampung/ADUN/MP/employer, etc.)
+fees:
+  - label: Citizen, if a new card is issued
+    amount: RM10
+sources:
+  - title: JPN — Gantian tukar alamat kad pengenalan
+    url: https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-tukar-alamat-kad-pengenalan/

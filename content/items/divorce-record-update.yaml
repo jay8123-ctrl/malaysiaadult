@@ -1,0 +1,34 @@
+id: divorce-record-update
+title: Update your JPN record after a civil divorce or annulment (non-Muslims)
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak, overseas]
+  religion: [non-muslim]
+when:
+  trigger: The court has granted a Decree Nisi Absolute (divorce/annulment), or a Malaysian High Court declaration for a foreign divorce
+  deadline: None stated
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Decrees in the court e-filing system: JPN Putrajaya HQ or a state JPN HQ. Decrees without e-filing: Putrajaya
+  HQ only, and only the original decree is accepted (a photocopy must be certified by the issuing court).
+  A divorce obtained overseas first needs a declaration order from the Malaysian High Court. Check status at
+  semakceraisivil.jpn.gov.my.
+documents:
+  - MyKad or official identity document (original)
+  - Valid passport and visa (original and copy)
+  - Decree Nisi Absolute / annulment / High Court order (original)
+  - "If relevant: foreign divorce certificate, copy of the marriage register, letter of authority if a lawyer acts for you"
+fees:
+  - label: Record update
+    amount: Free
+  - label: Replacement record-update letter (JPN.KC32)
+    amount: RM5
+notes:
+  - If you lost your Decree Nisi Absolute, get the original from your lawyer or a certified copy from the High Court.
+sources:
+  - title: JPN — Pengemaskinian rekod perkahwinan (perceraian/pembatalan)
+    url: https://www.jpn.gov.my/perkhidmatan/perkahwinan/perceraian/pengemaskinian-rekod-perkahwinan-perceraian-pembatalan/
+  - title: JPN — Soalan Lazim Perkahwinan dan Perceraian
+    url: https://www.jpn.gov.my/soalan-lazim/slperkahwinan/

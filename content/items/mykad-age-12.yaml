@@ -1,0 +1,33 @@
+id: mykad-age-12
+title: Apply for MyKad when your child turns 12
+stage: school-age
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak, overseas]
+  religion: [all]
+when:
+  trigger: Child reaches age 12 (compulsory for citizens under Regulation 3, National Registration Regulations 1990)
+  deadline: Within 30 days of the 12th birthday (free)
+  if_late: >-
+    From 12 years 30 days up to 16 years: RM10 processing fee. If the child reaches 16 without ever
+    having a MyKad, the separate "late identity card registration" process applies, with many more forms.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: The child goes to a JPN counter together with a sponsor (penganjur), bringing original documents.
+who_can_apply:
+  - "Child aged 12 to under 16, accompanied by a sponsor: mother or father, or a guardian (grandparent, aunt, uncle, older sister or brother aged over 21)"
+  - Any other sponsor needs a statutory declaration plus a custody confirmation letter from JKM
+documents:
+  - Form JPN.KP01 (get it at the JPN counter), fully completed
+  - "Child (original): birth certificate, or adoption certificate, citizenship certificate, citizenship status confirmation, citizenship form or Lampiran A (JAKOA)"
+  - Child's passport, if the child lives overseas
+  - "Sponsor (original): MyKad of the mother, father or guardian; foreign passport if the sponsor is not a citizen"
+  - "If the child's address differs from the sponsor's: proof of address (utility bill, assessment tax, tenancy agreement, letter from Penghulu/Ketua Kampung/ADUN/MP/employer, etc.)"
+fees:
+  - label: Within 30 days of turning 12
+    amount: Free
+  - label: 12 years 30 days to 16 years
+    amount: RM10
+sources:
+  - title: JPN — Permohonan MyKad bagi kanak-kanak 12 tahun
+    url: https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-mykad-bagi-kanak-kanak-12-tahun/

@@ -1,0 +1,12 @@
+# Display order of life stages. Item files reference these ids in their `stage` field.
+- {id: pregnancy, title: Pregnancy, ages: "Before birth"}
+- {id: birth, title: Birth, ages: "0–60 days"}
+- {id: early-childhood, title: Early childhood, ages: "0–6"}
+- {id: school-age, title: School age, ages: "6–12"}
+- {id: teen, title: Teenage years, ages: "13–17"}
+- {id: age-18, title: Turning 18, ages: "18"}
+- {id: young-adult, title: Young adult, ages: "18–25"}
+- {id: life-events, title: Life events (any age), ages: "Any age"}
+- {id: pre-retirement, title: Pre-retirement, ages: "55–60"}
+- {id: senior, title: Senior, ages: "60+"}
+- {id: death, title: Death and after, ages: "After death"}

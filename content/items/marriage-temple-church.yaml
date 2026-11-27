@@ -1,0 +1,30 @@
+id: marriage-temple-church
+title: Register your marriage at a temple, church or religious association
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [non-muslim]
+when:
+  trigger: Non-Muslim couple wants a religious ceremony that is also a legal registration
+  deadline: Application valid for 6 months from the date received
+agency: Jabatan Pendaftaran Negara (JPN) + an appointed Assistant Registrar of Marriages (PPP)
+where_how: >-
+  Only at a temple, church or association where JPN has appointed an Assistant Registrar of Marriages
+  (check the list at semakanppp.jpn.gov.my/carianppp). One partner must follow the religion/custom of that
+  place. Only couples who are BOTH Malaysian citizens can use this route. Both must first go to JPN together
+  to verify marital status, and pay at the JPN marriage counter (receipt issued in the groom's name).
+documents:
+  - Form JPN.KC01F with the statutory declaration made before a Commissioner for Oaths / JP / magistrate (original only)
+  - MyKad of each partner (original)
+  - One passport-size colour photo per person (blue or white background)
+  - "If relevant: divorce or death certificate (original and copy); police/armed forces permission-to-marry letter"
+fees:
+  - label: Registration
+    amount: RM20
+sources:
+  - title: JPN — Perkahwinan di Penolong Pendaftar Perkahwinan (kuil/gereja/persatuan)
+    url: https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-perkahwinan-di-penolong-pendaftaran-perkahwinan-kuil-gereja-persatuan-agama-di-bawah-aktar-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164/
+  - title: JPN — Soalan Lazim Perkahwinan dan Perceraian
+    url: https://www.jpn.gov.my/soalan-lazim/slperkahwinan/

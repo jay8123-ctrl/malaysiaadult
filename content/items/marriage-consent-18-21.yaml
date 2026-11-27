@@ -1,0 +1,30 @@
+id: marriage-consent-18-21
+title: Parental consent to marry (aged 18 to under 21, non-Muslims)
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [non-muslim]
+when:
+  trigger: A non-Muslim aged 18 but not yet 21 wants a civil marriage
+  deadline: Consent is valid for 6 months from approval
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  At the JPN office receiving your marriage application. The applicant and the person giving consent must both
+  appear before the marriage registrar (or a Malaysian mission if overseas). All normal civil-marriage
+  requirements also apply.
+who_can_apply:
+  - "Consent must come from: the father or mother; the mother only, if the person is illegitimate; the adoptive parent, if adopted; a guardian if both parents died before the person turned 21"
+  - In any other situation, permission from the High Court of Malaysia is needed
+documents:
+  - Form JPN.KC01B (original, from any JPN office)
+  - "Applicant: MyKad (original and copy), birth certificate, one passport-size colour photo (blue or white background)"
+  - "Person giving consent: MyKad or valid identity document (original and copy)"
+  - "If relevant: divorce, death, name-change or citizenship documents"
+fees:
+  - label: Consent application
+    amount: Free
+sources:
+  - title: JPN — Persetujuan perkahwinan 18 hingga bawah 21 tahun (JPN.KC01B)
+    url: https://www.jpn.gov.my/perkhidmatan/perkahwinan/persetujuan-perkawinan-bagi-seseorang-yang-telah-genap-18-tahun-tetapi-belum-genap-21-tahun-jpn-kc01b/

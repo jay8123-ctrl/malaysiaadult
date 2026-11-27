@@ -1,0 +1,45 @@
+id: marriage-civil-non-muslim
+title: Register a civil marriage at JPN (non-Muslims)
+stage: life-events
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [non-muslim]
+when:
+  trigger: Non-Muslim couple wants to marry
+  deadline: >-
+    Not a deadline but a waiting period — the marriage notice is displayed for 21+1 days, then the ceremony
+    is held on an available date. The application is valid for 6 months from the date JPN receives it.
+  if_late: >-
+    All non-Muslim marriages after 1 March 1982 must be registered under the Law Reform (Marriage and Divorce)
+    Act 1976 (Act 164). A marriage not done under the Act is invalid. Marriages are monogamous; marrying again
+    while a marriage subsists is an offence under section 494 of the Penal Code.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Submit at the JPN office matching the address on your MyKad (or online at oskc.jpn.gov.my; check approval at
+  semakoskc.jpn.gov.my). The ceremony can be held at any JPN office the couple chooses. Both partners must be
+  21 or older and single, divorced or widowed. To skip the 21-day notice for a ceremony at a JPN office, you can
+  apply for a special licence (form JPN.KC01C) — RM100 if approved.
+documents:
+  - Form JPN.KC02 (Notice of Marriage and Written Declaration) — original only, from any JPN office
+  - "Malaysian citizen: MyKad (original and copy); latest birth certificate if no identity card (original and copy); one passport-size colour photo, blue or white background, per person"
+  - "If relevant: divorce certificate, death certificate (of former spouse), name-change certificate, citizenship confirmation (original and copy)"
+  - "Police / armed forces members: permission-to-marry letter (or HRMIS Lampiran A signed by a superior officer for police)"
+  - "Foreign partner: MyPR/MyKAS, or valid passport and visa showing arrival date; marital status confirmation letter from their government; birth certificate; photo. Partners from Muslim-majority countries need a religion confirmation letter from their country."
+  - Documents not in Malay or English must be translated by a certified translator
+fees:
+  - label: Marriage certificate
+    amount: RM10
+  - label: Marriage registration (on the ceremony day)
+    amount: RM20
+  - label: Special licence to waive the 21-day notice (if approved)
+    amount: RM100
+notes:
+  - "Mixed couple with a non-citizen: if you apply at a JPN office other than Putrajaya HQ or a state JPN HQ, you need a 'Surat Pengesahan Taraf Perkahwinan Dalam Negara' first."
+  - "A non-citizen must have stayed in Malaysia for 7 consecutive days and can only apply on the 8th day."
+sources:
+  - title: JPN — Pendaftaran perkahwinan bukan Islam tanpa lesen (Akta 164)
+    url: https://www.jpn.gov.my/perkhidmatan/perkahwinan/pendaftaran-perkahwinan-di-malaysia-bagi-pemohon-bukan-beragama-islam-dengan-permohonan-tanpa-lesen-di-bawah-akta-membaharui-undang-undang-perkahwinan-dan-perceraian-1976-akta-164/
+  - title: JPN — Soalan Lazim Perkahwinan dan Perceraian
+    url: https://www.jpn.gov.my/soalan-lazim/slperkahwinan/

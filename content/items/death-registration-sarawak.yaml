@@ -1,0 +1,41 @@
+id: death-registration-sarawak
+title: Register a death (Sarawak)
+stage: death
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [sarawak]
+  religion: [all]
+when:
+  trigger: A person dies in Sarawak
+  deadline: Within 24 hours of the time of death (free)
+  if_late: >-
+    Day 2 to day 7: RM5 processing fee ("lambat"). After 7 days: late registration ("lewat"), RM10, and only the
+    deceased's mother, father, child, sibling, spouse (or the investigating police officer if there are no heirs)
+    can apply.
+agency: Jabatan Pendaftaran Negara (JPN) — Sarawak
+where_how: In person at a JPN counter.
+who_can_apply:
+  - An heir of the deceased
+  - A person who knows about the death
+documents:
+  - Form III and Form XI, fully completed
+  - Confirmation from the deceased's Community Leader or Ketua Kaum
+  - Police report if the death happened at home (original and copy)
+  - Medical Certificate of the Cause of Death (Form VIII) / After Post-Mortem (Form IX)
+  - MyKad, entry permit or passport of the informant (original and copy)
+  - Deceased's MyKad or identity document — if missing, a police report
+fees:
+  - label: Within 24 hours
+    amount: Free
+  - label: Day 2–7
+    amount: RM5
+  - label: After 7 days
+    amount: RM10
+sources:
+  - title: JPN — Pendaftaran Biasa Kematian (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-biasa-kematian-sarawak/
+  - title: JPN — Pendaftaran Lambat Kematian (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lambat-kematian-sarawak/
+  - title: JPN — Pendaftaran Lewat Kematian (Sarawak)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/pendaftaran-lewat-kematian-sarawak/

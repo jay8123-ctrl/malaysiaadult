@@ -1,0 +1,32 @@
+id: death-overseas-report
+title: Report a Malaysian's death that happened overseas
+stage: death
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [overseas, peninsular]
+  religion: [all]
+when:
+  trigger: A Malaysian dies outside Malaysia (every such death must be reported to JPN)
+  deadline: None stated
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  At any JPN office in Peninsular Malaysia. JPN updates its records and issues a Death Confirmation Letter
+  (Perakuan Pengesahan Kematian). This is the Peninsular procedure; Sabah has its own page on JPN's site.
+who_can_apply:
+  - Husband or wife
+  - Child aged 18 or above
+  - Mother or father
+  - Full sibling aged 18 or above
+  - A person who knows about the death and can provide evidence
+documents:
+  - Form JPN.LK01 (overseas death update)
+  - Deceased's original MyKad or identity document
+  - Applicant's MyKad or identity document (original and copy)
+  - "Proof of death: foreign death certificate (original and one copy), hospital death confirmation letter (original and copy), and death confirmation letter from the Malaysian embassy in that country (original and copy)"
+fees:
+  - label: Report
+    amount: Free
+sources:
+  - title: JPN — Laporan Kematian Luar Negara (Semenanjung)
+    url: https://www.jpn.gov.my/perkhidmatan/kematian/laporan-kematian-luar-negara-semenanjung/

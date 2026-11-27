@@ -1,0 +1,22 @@
+id: mykad-replace-age-18
+title: Replace your MyKad after turning 18 (by age 25)
+stage: age-18
+status: verified
+last_verified: 2026-11-27
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [all]
+when:
+  trigger: You turn 18 (Regulation 18, National Registration Regulations 1990)
+  deadline: Any time from age 18, at the latest when you reach age 25
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: In person at any JPN counter.
+documents:
+  - Your current MyKad (original)
+  - If you are also changing address, proof of address (utility bill, assessment tax, tenancy agreement, etc.)
+fees:
+  - label: Citizen
+    amount: RM10
+sources:
+  - title: JPN — Gantian kad pengenalan 18 tahun
+    url: https://www.jpn.gov.my/perkhidmatan/kad-pengenalan/permohonan-gantian-kad-pengenalan-mykad-atau-mypr-18-tahun-warganegara-atau-bukan-warganegara/
