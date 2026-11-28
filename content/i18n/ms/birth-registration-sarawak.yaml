@@ -1,0 +1,38 @@
+translated_from: '2026-11-27'
+title: Daftar kelahiran (Sarawak)
+when:
+  trigger: Bayi dilahirkan di Sarawak
+  deadline: Dalam tempoh 14 hari dari tarikh lahir (percuma)
+  if_late: >-
+    Hari ke-15 hingga ke-42 dikira sebagai "Pendaftaran Kelahiran Lambat", dengan fi RM5. Selepas 42 hari ia menjadi
+    "Pendaftaran Lewat Kelahiran" di pejabat JPN Sarawak, dengan senarai dokumen yang jauh lebih panjang (borang
+    pengesahan Tuai Rumah/Ketua Kampung dan bidan, gambar, dokumen adik-beradik, BMK-81/81A, akuan berkanun SA-81
+    oleh dua penjamin). Halaman JPN tidak menyatakan fi pendaftaran lewat — tanya di kaunter.
+agency: Jabatan Pendaftaran Negara (JPN) — Sarawak
+where_how: Hadir sendiri ke kaunter JPN di Sarawak dengan dokumen-dokumen berikut.
+who_can_apply:
+- Ibu atau bapa kanak-kanak
+- Penjaga sah kanak-kanak
+- Orang yang mengetahui tentang kelahiran
+- Ibu dan bapa bersama-sama (bagi anak yang lahir di luar perkahwinan)
+documents:
+- Borang I (pendaftaran kelahiran) dan Borang X (cabutan) yang lengkap diisi
+- >-
+  Borang pengesahan kelahiran dari hospital, atau akuan bidan atau doktor bagi kelahiran di rumah (asal)
+- Buku Rawatan Mengandung (asal dan salinan)
+- MyKad, permit masuk atau pasport ibu, bapa dan orang yang melaporkan kelahiran (asal dan salinan)
+- Sijil perkahwinan atau perceraian ibu bapa (asal dan salinan)
+- Sijil kematian ibu atau bapa, jika berkaitan (asal dan salinan)
+- Bil utiliti, jika alamat rumah anda berbeza daripada alamat dalam dokumen pengenalan anda
+fees:
+- label: Dalam tempoh 14 hari
+  amount: Percuma
+- label: Hari ke-15–42 (Lambat)
+  amount: RM5
+- label: Selepas 42 hari (Lewat)
+  amount: Tidak dinyatakan oleh JPN — tanya di kaunter
+notes:
+- Tarikh akhir 14 hari di Sarawak jauh lebih pendek berbanding 60 hari di Semenanjung Malaysia.
+- >-
+  Bagi pendaftaran lewat, kedua-dua penjamin mesti berumur 21 tahun ke atas dan sekurang-kurangnya 15 tahun lebih
+  tua daripada kanak-kanak itu.

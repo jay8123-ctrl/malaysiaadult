@@ -1,0 +1,36 @@
+translated_from: '2026-11-27'
+title: Tukar atau tambah nama bayi anda dalam sijil kelahiran
+when:
+  trigger: >-
+    Anda mahu menukar nama yang didaftarkan, atau bayi didaftarkan tanpa nama ("Tanpa Nama" / "Tiada Bernama")
+  deadline: >-
+    Menukar nama yang didaftarkan: hanya dalam tempoh 1 tahun dari tarikh lahir (Semenanjung dan Sarawak). Menambah
+    nama pada pendaftaran "tanpa nama": Sarawak — bawah 1 tahun; Semenanjung — laluan RM5 adalah untuk pertukaran
+    nama bawah 1 tahun, manakala menambah nama bagi kanak-kanak berumur 1 hingga 21 tahun berharga RM50.
+  if_late: >-
+    JPN menyatakan pertukaran nama dalam sijil kelahiran hanya boleh dibuat dalam tahun pertama. Rancang nama dengan
+    teliti sebelum mendaftar.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Hadir sendiri ke pejabat JPN di wilayah yang sama (pejabat Semenanjung bagi kelahiran di Semenanjung; kaunter
+  JPN Sarawak bagi kelahiran di Sarawak).
+who_can_apply:
+- Ibu atau bapa kandung
+- Penjaga yang sah (dengan surat pemeliharaan dan jagaan daripada JKM, Jabatan Kebajikan Masyarakat)
+documents:
+- >-
+  Semenanjung: borang JPN.LM21 (asal), sijil kelahiran anak (asal), MyKad ibu bapa (asal dan salinan), akuan AM80
+  oleh kedua-dua ibu bapa (asal), borang maklumat keluarga BMK81 (asal), dokumen perkahwinan ibu bapa jika ada
+- >-
+  Sarawak: Borang VII dan Borang X, akuan bersumpah, BMK81 dan BMK81A, sijil kelahiran anak, MyKad pemohon, pasport/insurans/buku
+  bank anak jika ada, gambar anak (saiz 3R dan saiz pasport), surat sekolah jika bersekolah, akuan Penghulu, MyKad
+  ibu bapa, serta surat jagaan JKM dan surat persetujuan ibu bapa jika penjaga memohon
+fees:
+- label: Semenanjung — tukar nama, anak bawah 1 tahun
+  amount: RM5
+- label: Semenanjung — tambah nama pada pendaftaran 'tanpa nama', anak berumur 1 hingga 21 tahun
+  amount: RM50
+- label: Sarawak — tukar atau tambah nama, anak bawah 1 tahun
+  amount: RM2 permohonan + RM5 kelulusan + RM5 cabutan sijil kelahiran baharu
+notes:
+- Laman web JPN tiada halaman setara untuk Sabah semasa kami menyemak. Tanya di pejabat JPN Sabah.

@@ -1,0 +1,13 @@
+translated_from: '2026-11-28'
+title: MyKid（12 岁以下儿童的芯片身份卡）
+when:
+  trigger: 你的孩子是未满 12 岁的马来西亚公民，并已有出生证明书
+  deadline: 未列明
+agency: 国民登记局（JPN）
+where_how: 携带文件前往任何国民登记局分局办理。MyKid 是智能芯片卡，载有孩子的姓名、出生登记号码、出生日期及地址；芯片储存出生（国民登记局）、健康及教育资料。在诊所、医院、学校及政府机构使用。
+documents:
+- 孩子的出生证明书正本（或 Borang W；海外出生则为 Borang H）
+- 父母双方的身份证（正本及副本）
+fees:
+- label: 首次申请
+  amount: 免费

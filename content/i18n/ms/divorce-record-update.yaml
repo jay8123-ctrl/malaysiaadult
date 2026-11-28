@@ -1,0 +1,29 @@
+translated_from: '2026-11-27'
+title: Kemas kini rekod JPN selepas perceraian atau pembatalan perkahwinan sivil (bukan Islam)
+when:
+  trigger: >-
+    Mahkamah telah memberikan Dekri Nisi Mutlak (perceraian/pembatalan), atau deklarasi Mahkamah Tinggi Malaysia
+    bagi perceraian di luar negara
+  deadline: Tidak dinyatakan
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Dekri dalam sistem e-filing mahkamah: Ibu Pejabat JPN Putrajaya atau Ibu Pejabat JPN negeri. Dekri tanpa e-filing:
+  Ibu Pejabat Putrajaya sahaja, dan hanya dekri asal diterima (salinan fotokopi mesti diperakui oleh mahkamah yang
+  mengeluarkannya). Perceraian yang diperoleh di luar negara memerlukan perintah deklarasi daripada Mahkamah Tinggi
+  Malaysia terlebih dahulu. Semak status di semakceraisivil.jpn.gov.my.
+documents:
+- MyKad atau dokumen pengenalan rasmi (asal)
+- Pasport dan visa yang sah (asal dan salinan)
+- Dekri Nisi Mutlak / pembatalan / perintah Mahkamah Tinggi (asal)
+- >-
+  Jika berkaitan: sijil perceraian luar negara, salinan daftar perkahwinan, surat kuasa jika peguam bertindak bagi
+  pihak anda
+fees:
+- label: Kemas kini rekod
+  amount: Percuma
+- label: Surat kemas kini rekod gantian (JPN.KC32)
+  amount: RM5
+notes:
+- >-
+  Jika anda kehilangan Dekri Nisi Mutlak, dapatkan yang asal daripada peguam anda atau salinan diperakui daripada
+  Mahkamah Tinggi.

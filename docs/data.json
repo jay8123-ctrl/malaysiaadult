@@ -46,6 +46,90 @@
      "label": "OKU card holder aged 18 and above (10-year)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Imigresen Malaysia",
+     "documents": [
+      "MyKad atau dokumen pengenalan sementara (KPPK 09)",
+      "Pasport lama (untuk pembaharuan)",
+      "Sabah/Sarawak: dokumen lain mungkin diperlukan di bawah bidang kuasa negeri",
+      "Pasport hilang: laporan polis dan MyKad"
+     ],
+     "fees": [
+      {
+       "amount": "RM200",
+       "label": "Umur 18–59, pasport 5 tahun"
+      },
+      {
+       "amount": "RM350",
+       "label": "Umur 18–59, pasport 10 tahun"
+      },
+      {
+       "amount": "RM100 / RM175",
+       "label": "Umur 60 tahun ke atas, 5 tahun / 10 tahun"
+      },
+      {
+       "amount": "RM100",
+       "label": "Pelajar bawah 21 tahun dalam program ijazah sarjana muda di luar negara (5 tahun)"
+      },
+      {
+       "amount": "RM100",
+       "label": "Jemaah haji dengan surat tawaran Tabung Haji (5 tahun)"
+      },
+      {
+       "amount": "Percuma",
+       "label": "Pemegang kad OKU berumur 18 tahun ke atas (10 tahun)"
+      }
+     ],
+     "title": "Mohon atau perbaharui pasport Malaysia anda (dewasa)",
+     "when": {
+      "deadline": "Tiada tarikh akhir",
+      "trigger": "Anda perlu ke luar negara"
+     },
+     "where_how": "Di pejabat pasport Imigresen (gambar diambil di kaunter dengan kamera langsung — tiada topi, rambut tidak boleh menutup muka atau dahi bagi pemakai tudung, tiada cermin mata atau kanta lekap). Rakyat Malaysia di luar negara memohon melalui perwakilan Malaysia (kedutaan/konsulat)."
+    },
+    "zh": {
+     "agency": "马来西亚移民局（Jabatan Imigresen Malaysia）",
+     "documents": [
+      "MyKad 或临时身份证明文件（KPPK 09）",
+      "旧护照（更新时）",
+      "沙巴/砂拉越：根据州属管辖权，可能需要其他文件",
+      "护照遗失：警方报案书及 MyKad"
+     ],
+     "fees": [
+      {
+       "amount": "RM200",
+       "label": "18–59 岁，5 年期护照"
+      },
+      {
+       "amount": "RM350",
+       "label": "18–59 岁，10 年期护照"
+      },
+      {
+       "amount": "RM100 / RM175",
+       "label": "60 岁及以上，5 年 / 10 年"
+      },
+      {
+       "amount": "RM100",
+       "label": "在海外就读学士学位课程、21 岁以下的学生（5 年）"
+      },
+      {
+       "amount": "RM100",
+       "label": "持有朝圣基金局（Tabung Haji）录取信的朝觐者（5 年）"
+      },
+      {
+       "amount": "免费",
+       "label": "18 岁及以上的 OKU（残障人士）卡持有人（10 年）"
+      }
+     ],
+     "title": "申请或更新马来西亚护照（成人）",
+     "when": {
+      "deadline": "无截止日期",
+      "trigger": "你需要出国"
+     },
+     "where_how": "前往移民局护照办事处办理（照片在柜台以实时相机拍摄：不可戴帽；戴头巾者头发不可遮住脸部或额头；不可戴眼镜或隐形眼镜）。 身在海外的马来西亚人可通过马来西亚驻外使领馆申请。"
+    }
+   },
    "id": "adult-passport",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -95,6 +179,72 @@
      "label": "Birth register search result (Keputusan Carian)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang JPN.LM12 (kelahiran Semenanjung) / N1 (kelahiran Sabah) / X (kelahiran Sarawak) yang lengkap diisi (asal)",
+      "MyKad atau dokumen pengenalan pemohon (asal dan salinan)"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "Cabutan sijil kelahiran"
+      },
+      {
+       "amount": "RM10",
+       "label": "Keputusan carian daftar kelahiran"
+      }
+     ],
+     "title": "Dapatkan salinan (cabutan) sijil kelahiran",
+     "when": {
+      "deadline": "Tiada tarikh akhir",
+      "trigger": "Sijil kelahiran hilang, rosak atau musnah, atau anda memerlukan salinan rasmi"
+     },
+     "where_how": "Hadir sendiri ke pejabat JPN berhampiran. Di pejabat Semenanjung, anda boleh memohon bagi kelahiran yang didaftarkan di Semenanjung (borang JPN.LM12), Sabah (borang N1) atau Sarawak (borang X).",
+     "who_can_apply": [
+      "Pemilik sijil (yang sudah mempunyai MyKad atau pasport)",
+      "Ibu atau bapa (termasuk ibu bapa angkat yang sah)",
+      "Suami atau isteri yang sah",
+      "Anak (termasuk anak angkat atau anak tiri)",
+      "Adik-beradik, datuk dan nenek, cucu kandung",
+      "Penjaga yang sah (dengan Borang 13 JKM atau perintah mahkamah)",
+      "Firma guaman, badan berkanun dan agensi kerajaan, dengan surat rasmi"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "填妥的表格 JPN.LM12（半岛出生）/ N1（沙巴出生）/ X（砂拉越出生）（正本）",
+      "申请人的 MyKad 或身份证明文件（正本及副本）"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "出生证明书摘录本（Cabutan）"
+      },
+      {
+       "amount": "RM10",
+       "label": "出生登记查询结果（Keputusan Carian）"
+      }
+     ],
+     "title": "申请出生证明书副本（摘录本）",
+     "when": {
+      "deadline": "无截止日期",
+      "trigger": "出生证明书遗失、损坏或毁坏，或你需要正式副本"
+     },
+     "where_how": "亲自前往附近的国民登记局办事处。在半岛的办事处，可申请在半岛（表格 JPN.LM12）、沙巴（表格 N1）或砂拉越（表格 X）登记的出生记录。",
+     "who_can_apply": [
+      "证书持有人本人（已持有 MyKad 或护照）",
+      "母亲或父亲（包括合法养父母）",
+      "合法配偶",
+      "子女（包括养子女或继子女）",
+      "兄弟姐妹、祖父母/外祖父母、亲生孙子女",
+      "合法监护人（持社会福利局 JKM 第 13 号表格或法庭命令）",
+      "律师事务所、法定机构及政府机构（须附正式公函）"
+     ]
+    }
+   },
    "id": "birth-certificate-copy",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -164,6 +314,92 @@
      "label": "Late registration (after 60 days)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang pendaftaran kelahiran JPN.LM01 yang lengkap diisi (asal)",
+      "Borang pengesahan kelahiran dari hospital, atau surat pengesahan doktor bagi kelahiran di rumah (asal)",
+      "Laporan polis dan akuan AM80 (asal dan salinan) — disenaraikan oleh JPN; tanya kaunter sama ada ia terpakai untuk kes anda",
+      "Buku Rawatan Mengandung atau kad rawatan kehamilan (asal dan salinan)",
+      "MyKad atau dokumen pengenalan ibu dan bapa (asal dan salinan)",
+      "MyKad atau dokumen pengenalan pemberi maklumat, jika bukan ibu atau bapa (asal dan salinan)",
+      "Sijil kematian ibu atau bapa, jika berkaitan (asal dan salinan)",
+      "Dokumen perkahwinan atau perceraian ibu bapa (asal dan salinan)",
+      "Akuan AM80 jika ibu tidak mendapat rawatan antenatal",
+      "Bil utiliti (air, elektrik, Astro atau telefon), jika alamat rumah anda berbeza daripada alamat dalam MyKad ibu atau bapa"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Pendaftaran dalam tempoh 60 hari"
+      },
+      {
+       "amount": "RM50",
+       "label": "Pendaftaran lewat (selepas 60 hari)"
+      }
+     ],
+     "notes": [
+      "Bukan Islam, anak lahir di luar perkahwinan: butiran bapa tidak direkodkan dalam daftar kelahiran kecuali ibu dan lelaki yang mengaku sebagai bapa memohon bersama-sama dan kedua-duanya menandatangani daftar.",
+      "Borang di laman web JPN adalah untuk rujukan sahaja; gunakan borang asal di kaunter."
+     ],
+     "title": "Daftar kelahiran (Semenanjung Malaysia)",
+     "when": {
+      "deadline": "Dalam tempoh 60 hari dari tarikh lahir",
+      "if_late": "Selepas 60 hari ia menjadi \"Pendaftaran Lewat Kelahiran\": fi RM50 dan senarai dokumen yang jauh lebih panjang (gambar anak, dokumen adik-beradik, borang maklumat keluarga, akuan penjamin, rekod sekolah jika anak berumur 7 tahun ke atas).",
+      "trigger": "Bayi dilahirkan di Semenanjung Malaysia"
+     },
+     "where_how": "Hadir sendiri ke pejabat JPN berhampiran dengan dokumen-dokumen berikut.",
+     "who_can_apply": [
+      "Ibu atau bapa kanak-kanak",
+      "Penjaga kanak-kanak",
+      "Orang yang mengetahui atau menyaksikan kelahiran",
+      "Ibu dan bapa bersama-sama (bagi anak yang lahir di luar perkahwinan)"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（Jabatan Pendaftaran Negara，JPN）",
+     "documents": [
+      "填妥的出生登记表格 JPN.LM01（正本）",
+      "医院的出生确认表格；在家分娩则需医生的确认信（正本）",
+      "警方报案书及 AM80 声明书（正本及副本）——国民登记局有列出；请向柜台询问是否适用于你的情况",
+      "孕妇保健手册（Buku Rawatan Mengandung）或产检卡（正本及副本）",
+      "母亲和父亲的 MyKad 或身份证明文件（正本及副本）",
+      "报告人的 MyKad 或身份证明文件（如报告人不是母亲或父亲）（正本及副本）",
+      "母亲或父亲的死亡证明书（如适用）（正本及副本）",
+      "父母的结婚或离婚文件（正本及副本）",
+      "如母亲没有接受产前检查，需 AM80 声明书",
+      "水电费、Astro 或电话账单（如你的住址与父母 MyKad 上的地址不同）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "60 天内登记"
+      },
+      {
+       "amount": "RM50",
+       "label": "迟报登记（超过 60 天）"
+      }
+     ],
+     "notes": [
+      "非穆斯林的非婚生子女：除非母亲与承认是孩子父亲的男子一同申请，并两人都在登记簿上签名，否则父亲的资料不会记录在出生登记簿中。",
+      "国民登记局网站上的表格仅供参考；请在柜台使用正本表格。"
+     ],
+     "title": "登记出生（马来西亚半岛）",
+     "when": {
+      "deadline": "出生日期起 60 天内",
+      "if_late": "超过 60 天即成为\"迟报出生登记\"（Pendaftaran Lewat Kelahiran）：费用 RM50，所需文件也多得多（孩子照片、兄弟姐妹的文件、家庭资料表格、担保人声明书；孩子满 7 岁或以上还需学校记录）。",
+      "trigger": "婴儿在马来西亚半岛出生"
+     },
+     "where_how": "携带文件亲自前往附近的国民登记局办事处。",
+     "who_can_apply": [
+      "孩子的母亲或父亲",
+      "孩子的监护人",
+      "知悉或目睹出生的人",
+      "母亲与父亲一同前往（适用于非婚生子女）"
+     ]
+    }
+   },
    "id": "birth-registration-peninsular",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -240,6 +476,90 @@
      "label": "After 42 days (Lewat)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN) — Sabah",
+     "documents": [
+      "Borang A (pendaftaran kelahiran) dan Borang N1 (cabutan) yang lengkap diisi",
+      "Borang pengesahan kelahiran dari hospital, atau akuan bidan atau doktor bagi kelahiran di rumah (asal)",
+      "Buku Rawatan Mengandung (asal dan salinan)",
+      "Kad kesihatan dan imunisasi kanak-kanak (asal dan salinan)",
+      "MyKad, permit masuk atau pasport ibu, bapa dan orang yang melaporkan kelahiran (asal dan salinan)",
+      "Sijil perkahwinan atau perceraian ibu bapa, atau sijil kematian (asal dan salinan)",
+      "Bil utiliti, jika alamat rumah anda berbeza daripada alamat dalam dokumen pengenalan anda"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Dalam tempoh 14 hari"
+      },
+      {
+       "amount": "RM5",
+       "label": "Hari ke-15–42 (Lambat)"
+      },
+      {
+       "amount": "RM10",
+       "label": "Selepas 42 hari (Lewat)"
+      }
+     ],
+     "notes": [
+      "Tarikh akhir 14 hari di Sabah jauh lebih pendek berbanding 60 hari di Semenanjung Malaysia."
+     ],
+     "title": "Daftar kelahiran (Sabah)",
+     "when": {
+      "deadline": "Dalam tempoh 14 hari dari tarikh lahir (percuma)",
+      "if_late": "Hari ke-15 hingga ke-42 dikira sebagai \"Pendaftaran Kelahiran Lambat\", dengan fi RM5. Selepas 42 hari ia menjadi \"Pendaftaran Lewat Kelahiran\": fi RM10, dibuat di pejabat JPN Sabah, dengan senarai dokumen yang jauh lebih panjang (gambar, akuan dua saksi, dokumen adik-beradik, borang maklumat keluarga BMK-81/81A, akuan berkanun JPN.LM27 oleh dua penjamin).",
+      "trigger": "Bayi dilahirkan di Sabah"
+     },
+     "where_how": "Hadir sendiri ke mana-mana kaunter JPN dengan dokumen-dokumen berikut.",
+     "who_can_apply": [
+      "Ibu atau bapa kanak-kanak",
+      "Penjaga sah kanak-kanak",
+      "Orang yang mengetahui tentang kelahiran"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）— 沙巴",
+     "documents": [
+      "填妥的 Borang A（出生登记）及 Borang N1（摘录本）",
+      "医院的出生确认表格；在家分娩则需助产士或医生的声明书（正本）",
+      "孕妇保健手册（Buku Rawatan Mengandung）（正本及副本）",
+      "儿童健康及免疫接种卡（正本及副本）",
+      "母亲、父亲及报告出生者的 MyKad、入境准证或护照（正本及副本）",
+      "父母的结婚或离婚证书，或死亡证明书（正本及副本）",
+      "水电费等账单（如你的住址与身份证明文件上的地址不同）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "14 天内"
+      },
+      {
+       "amount": "RM5",
+       "label": "第 15–42 天（Lambat，慢报）"
+      },
+      {
+       "amount": "RM10",
+       "label": "超过 42 天（Lewat，迟报）"
+      }
+     ],
+     "notes": [
+      "沙巴的 14 天期限比马来西亚半岛的 60 天短得多。"
+     ],
+     "title": "登记出生（沙巴）",
+     "when": {
+      "deadline": "出生日期起 14 天内（免费）",
+      "if_late": "第 15 至第 42 天属于\"慢报出生登记\"（Pendaftaran Kelahiran Lambat），费用 RM5。超过 42 天即成为\"迟报出生登记\"（Pendaftaran Lewat Kelahiran）：费用 RM10，须在沙巴国民登记局办事处办理，所需文件多得多（照片、两名证人的声明书、兄弟姐妹的文件、家庭资料表格 BMK-81/81A、两名担保人签署的法定声明书 JPN.LM27）。",
+      "trigger": "婴儿在沙巴出生"
+     },
+     "where_how": "携带文件亲自前往任何国民登记局柜台。",
+     "who_can_apply": [
+      "孩子的母亲或父亲",
+      "孩子的合法监护人",
+      "知悉出生的人"
+     ]
+    }
+   },
    "id": "birth-registration-sabah",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -314,6 +634,94 @@
      "label": "After 42 days (Lewat)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN) — Sarawak",
+     "documents": [
+      "Borang I (pendaftaran kelahiran) dan Borang X (cabutan) yang lengkap diisi",
+      "Borang pengesahan kelahiran dari hospital, atau akuan bidan atau doktor bagi kelahiran di rumah (asal)",
+      "Buku Rawatan Mengandung (asal dan salinan)",
+      "MyKad, permit masuk atau pasport ibu, bapa dan orang yang melaporkan kelahiran (asal dan salinan)",
+      "Sijil perkahwinan atau perceraian ibu bapa (asal dan salinan)",
+      "Sijil kematian ibu atau bapa, jika berkaitan (asal dan salinan)",
+      "Bil utiliti, jika alamat rumah anda berbeza daripada alamat dalam dokumen pengenalan anda"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Dalam tempoh 14 hari"
+      },
+      {
+       "amount": "RM5",
+       "label": "Hari ke-15–42 (Lambat)"
+      },
+      {
+       "amount": "Tidak dinyatakan oleh JPN — tanya di kaunter",
+       "label": "Selepas 42 hari (Lewat)"
+      }
+     ],
+     "notes": [
+      "Tarikh akhir 14 hari di Sarawak jauh lebih pendek berbanding 60 hari di Semenanjung Malaysia.",
+      "Bagi pendaftaran lewat, kedua-dua penjamin mesti berumur 21 tahun ke atas dan sekurang-kurangnya 15 tahun lebih tua daripada kanak-kanak itu."
+     ],
+     "title": "Daftar kelahiran (Sarawak)",
+     "when": {
+      "deadline": "Dalam tempoh 14 hari dari tarikh lahir (percuma)",
+      "if_late": "Hari ke-15 hingga ke-42 dikira sebagai \"Pendaftaran Kelahiran Lambat\", dengan fi RM5. Selepas 42 hari ia menjadi \"Pendaftaran Lewat Kelahiran\" di pejabat JPN Sarawak, dengan senarai dokumen yang jauh lebih panjang (borang pengesahan Tuai Rumah/Ketua Kampung dan bidan, gambar, dokumen adik-beradik, BMK-81/81A, akuan berkanun SA-81 oleh dua penjamin). Halaman JPN tidak menyatakan fi pendaftaran lewat — tanya di kaunter.",
+      "trigger": "Bayi dilahirkan di Sarawak"
+     },
+     "where_how": "Hadir sendiri ke kaunter JPN di Sarawak dengan dokumen-dokumen berikut.",
+     "who_can_apply": [
+      "Ibu atau bapa kanak-kanak",
+      "Penjaga sah kanak-kanak",
+      "Orang yang mengetahui tentang kelahiran",
+      "Ibu dan bapa bersama-sama (bagi anak yang lahir di luar perkahwinan)"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）— 砂拉越",
+     "documents": [
+      "填妥的 Borang I（出生登记）及 Borang X（摘录本）",
+      "医院的出生确认表格；在家分娩则需助产士或医生的声明书（正本）",
+      "孕妇保健手册（Buku Rawatan Mengandung）（正本及副本）",
+      "母亲、父亲及报告出生者的 MyKad、入境准证或护照（正本及副本）",
+      "父母的结婚或离婚证书（正本及副本）",
+      "父母的死亡证明书（如适用）（正本及副本）",
+      "水电费等账单（如你的住址与身份证明文件上的地址不同）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "14 天内"
+      },
+      {
+       "amount": "RM5",
+       "label": "第 15–42 天（Lambat，慢报）"
+      },
+      {
+       "amount": "国民登记局未列明——请向柜台询问",
+       "label": "超过 42 天（Lewat，迟报）"
+      }
+     ],
+     "notes": [
+      "砂拉越的 14 天期限比马来西亚半岛的 60 天短得多。",
+      "迟报登记时，两名担保人必须年满 21 岁，且比孩子年长至少 15 岁。"
+     ],
+     "title": "登记出生（砂拉越）",
+     "when": {
+      "deadline": "出生日期起 14 天内（免费）",
+      "if_late": "第 15 至第 42 天属于\"慢报出生登记\"（Pendaftaran Kelahiran Lambat），费用 RM5。超过 42 天即成为\"迟报出生登记\"（Pendaftaran Lewat Kelahiran），须在砂拉越国民登记局办事处办理，所需文件多得多（长屋屋长/村长及助产士的确认表格、照片、兄弟姐妹的文件、BMK-81/81A、两名担保人签署的法定声明书 SA-81）。国民登记局的网页没有列明迟报登记的费用——请向柜台询问。",
+      "trigger": "婴儿在砂拉越出生"
+     },
+     "where_how": "携带文件亲自前往砂拉越的国民登记局柜台。",
+     "who_can_apply": [
+      "孩子的母亲或父亲",
+      "孩子的合法监护人",
+      "知悉出生的人",
+      "母亲与父亲一同前往（适用于非婚生子女）"
+     ]
+    }
+   },
    "id": "birth-registration-sarawak",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -383,6 +791,78 @@
      "label": "Sarawak — change or add name, child under 1 year"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Semenanjung: borang JPN.LM21 (asal), sijil kelahiran anak (asal), MyKad ibu bapa (asal dan salinan), akuan AM80 oleh kedua-dua ibu bapa (asal), borang maklumat keluarga BMK81 (asal), dokumen perkahwinan ibu bapa jika ada",
+      "Sarawak: Borang VII dan Borang X, akuan bersumpah, BMK81 dan BMK81A, sijil kelahiran anak, MyKad pemohon, pasport/insurans/buku bank anak jika ada, gambar anak (saiz 3R dan saiz pasport), surat sekolah jika bersekolah, akuan Penghulu, MyKad ibu bapa, serta surat jagaan JKM dan surat persetujuan ibu bapa jika penjaga memohon"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "Semenanjung — tukar nama, anak bawah 1 tahun"
+      },
+      {
+       "amount": "RM50",
+       "label": "Semenanjung — tambah nama pada pendaftaran 'tanpa nama', anak berumur 1 hingga 21 tahun"
+      },
+      {
+       "amount": "RM2 permohonan + RM5 kelulusan + RM5 cabutan sijil kelahiran baharu",
+       "label": "Sarawak — tukar atau tambah nama, anak bawah 1 tahun"
+      }
+     ],
+     "notes": [
+      "Laman web JPN tiada halaman setara untuk Sabah semasa kami menyemak. Tanya di pejabat JPN Sabah."
+     ],
+     "title": "Tukar atau tambah nama bayi anda dalam sijil kelahiran",
+     "when": {
+      "deadline": "Menukar nama yang didaftarkan: hanya dalam tempoh 1 tahun dari tarikh lahir (Semenanjung dan Sarawak). Menambah nama pada pendaftaran \"tanpa nama\": Sarawak — bawah 1 tahun; Semenanjung — laluan RM5 adalah untuk pertukaran nama bawah 1 tahun, manakala menambah nama bagi kanak-kanak berumur 1 hingga 21 tahun berharga RM50.",
+      "if_late": "JPN menyatakan pertukaran nama dalam sijil kelahiran hanya boleh dibuat dalam tahun pertama. Rancang nama dengan teliti sebelum mendaftar.",
+      "trigger": "Anda mahu menukar nama yang didaftarkan, atau bayi didaftarkan tanpa nama (\"Tanpa Nama\" / \"Tiada Bernama\")"
+     },
+     "where_how": "Hadir sendiri ke pejabat JPN di wilayah yang sama (pejabat Semenanjung bagi kelahiran di Semenanjung; kaunter JPN Sarawak bagi kelahiran di Sarawak).",
+     "who_can_apply": [
+      "Ibu atau bapa kandung",
+      "Penjaga yang sah (dengan surat pemeliharaan dan jagaan daripada JKM, Jabatan Kebajikan Masyarakat)"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "半岛：表格 JPN.LM21（正本）、孩子的出生证明书（正本）、父母的 MyKad（正本及副本）、父母双方签署的 AM80 声明书（正本）、家庭资料表格 BMK81（正本）、父母的结婚文件（如有）",
+      "砂拉越：Borang VII 及 Borang X、宣誓声明书、BMK81 及 BMK81A、孩子的出生证明书、申请人的 MyKad、孩子的护照/保险/银行存折（如有）、孩子照片（3R 及护照尺寸）、在学则需学校信函、Penghulu（乡长）声明书、父母的 MyKad；若由监护人申请，还需 JKM 监护信及父母同意书"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "半岛——改名，孩子未满 1 岁"
+      },
+      {
+       "amount": "RM50",
+       "label": "半岛——为'无名'登记补加名字，孩子 1 至 21 岁"
+      },
+      {
+       "amount": "申请费 RM2 + 批准费 RM5 + 新出生证明书摘录本 RM5",
+       "label": "砂拉越——改名或补加名字，孩子未满 1 岁"
+      }
+     ],
+     "notes": [
+      "我们查核时，国民登记局网站没有沙巴的相应页面。请向沙巴国民登记局办事处询问。"
+     ],
+     "title": "更改或补加出生证明书上婴儿的名字",
+     "when": {
+      "deadline": "更改已登记的名字：只能在出生日期起 1 年内办理（半岛及砂拉越）。为\"无名\"登记补加名字：砂拉越——未满 1 岁；半岛——RM5 的途径适用于未满 1 岁的改名，而为 1 至 21 岁的孩子补加名字则需 RM50。",
+      "if_late": "国民登记局表明出生证明书上的改名只能在第一年内办理。登记前请仔细考虑名字。",
+      "trigger": "你想更改已登记的名字，或婴儿登记时没有名字（\"Tanpa Nama\" / \"Tiada Bernama\"）"
+     },
+     "where_how": "亲自前往同一地区的国民登记局办事处（半岛出生者到半岛办事处；砂拉越出生者到砂拉越国民登记局柜台）。",
+     "who_can_apply": [
+      "亲生母亲或父亲",
+      "合法监护人（须持社会福利局 JKM 发出的照顾与监护信）"
+     ]
+    }
+   },
    "id": "child-name-change-first-year",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -462,6 +942,82 @@
      "label": "10-year passport"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Imigresen Malaysia",
+     "documents": [
+      "Lahir di Malaysia: sijil kelahiran anak; MyKad atau dokumen pengenalan sementara (KPPK 09) — seperti yang disenaraikan oleh Imigresen; pasport lama (untuk pembaharuan); MyKad ibu/bapa/penjaga yang sah (ibu atau bapa mesti hadir)",
+      "Lahir di luar negara: Borang W / Borang H / sijil pengesahan taraf kewarganegaraan; pasport lama (untuk pembaharuan); MyKad ibu atau bapa (ibu atau bapa mesti hadir); cabutan sijil kelahiran yang diperoleh selepas tiba di Malaysia",
+      "Sabah/Sarawak: Imigresen mungkin meminta dokumen lain di bawah bidang kuasa negeri",
+      "Kes khas (salah seorang atau kedua-dua ibu bapa meninggal dunia, ibu bapa bercerai dengan sekatan perjalanan, anak angkat, anak OKU): lihat halaman Imigresen untuk dokumen tambahan"
+     ],
+     "fees": [
+      {
+       "amount": "RM100",
+       "label": "Bawah 12 tahun (pasport 5 tahun)"
+      },
+      {
+       "amount": "RM200",
+       "label": "Bawah 18 tahun (pasport 5 tahun)"
+      },
+      {
+       "amount": "Percuma",
+       "label": "Anak OKU bawah 18 tahun dengan kad OKU (pasport 5 tahun)"
+      },
+      {
+       "amount": "Tidak ditawarkan kepada pemohon bawah 18 tahun",
+       "label": "Pasport 10 tahun"
+      }
+     ],
+     "notes": [
+      "Syarat gambar bagi kanak-kanak bawah 4 tahun: satu gambar 35mm x 50mm berlatar belakang PUTIH kosong tanpa bayang.",
+      "Penggantian pasport hilang memerlukan laporan polis dan dokumen yang sama seperti permohonan pertama."
+     ],
+     "title": "Mohon pasport Malaysia untuk anak anda",
+     "when": {
+      "deadline": "Tiada tarikh akhir — mohon sebelum anda menempah perjalanan",
+      "trigger": "Anak anda perlu ke luar negara (sebarang umur, termasuk bayi baru lahir)"
+     },
+     "where_how": "Di pejabat pasport Imigresen. Gambar anak diambil di kaunter dengan kamera langsung. Bagi pemohon bawah 18 tahun, ibu atau bapa mesti hadir."
+    },
+    "zh": {
+     "agency": "马来西亚移民局（Jabatan Imigresen Malaysia）",
+     "documents": [
+      "在马来西亚出生：孩子的出生证明书；MyKad 或临时身份证明文件（KPPK 09）——依移民局所列；旧护照（更新时）；母亲/父亲/合法监护人的 MyKad（母亲或父亲必须到场）",
+      "在海外出生：Borang W / Borang H / 公民身份确认证书；旧护照（更新时）；父母的 MyKad（母亲或父亲必须到场）；抵达马来西亚后取得的出生证明书摘录本",
+      "沙巴/砂拉越：根据州属管辖权，移民局可能要求其他文件",
+      "特殊情况（父母一方或双方已故、父母离婚且有出行限制、领养子女、OKU 残障儿童）：请查看移民局网页了解额外文件"
+     ],
+     "fees": [
+      {
+       "amount": "RM100",
+       "label": "未满 12 岁（5 年期护照）"
+      },
+      {
+       "amount": "RM200",
+       "label": "未满 18 岁（5 年期护照）"
+      },
+      {
+       "amount": "免费",
+       "label": "持 OKU 卡、未满 18 岁的残障儿童（5 年期护照）"
+      },
+      {
+       "amount": "不适用于未满 18 岁的申请人",
+       "label": "10 年期护照"
+      }
+     ],
+     "notes": [
+      "未满 4 岁儿童的照片规定：一张 35mm x 50mm 的照片，纯白色背景，无阴影。",
+      "补办遗失的护照需要警方报案书，以及与首次申请相同的文件。"
+     ],
+     "title": "为孩子申请马来西亚护照",
+     "when": {
+      "deadline": "无截止日期——请在预订行程前申请",
+      "trigger": "你的孩子需要出国（任何年龄，包括新生儿）"
+     },
+     "where_how": "前往移民局护照办事处办理。孩子的照片在柜台以实时相机拍摄。未满 18 岁的申请人，母亲或父亲必须到场。"
+    }
+   },
    "id": "child-passport",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -512,6 +1068,64 @@
      "label": "Report"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang JPN.LK01 (kemas kini kematian di luar negara)",
+      "MyKad atau dokumen pengenalan asal si mati",
+      "MyKad atau dokumen pengenalan pemohon (asal dan salinan)",
+      "Bukti kematian: sijil kematian luar negara (asal dan satu salinan), surat pengesahan kematian hospital (asal dan salinan), dan surat pengesahan kematian daripada kedutaan Malaysia di negara tersebut (asal dan salinan)"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Laporan"
+      }
+     ],
+     "title": "Laporkan kematian rakyat Malaysia yang berlaku di luar negara",
+     "when": {
+      "deadline": "Tidak dinyatakan",
+      "trigger": "Rakyat Malaysia meninggal dunia di luar Malaysia (setiap kematian sebegini mesti dilaporkan kepada JPN)"
+     },
+     "where_how": "Di mana-mana pejabat JPN di Semenanjung Malaysia. JPN mengemas kini rekodnya dan mengeluarkan Perakuan Pengesahan Kematian. Ini ialah prosedur Semenanjung; Sabah mempunyai halamannya sendiri di laman web JPN.",
+     "who_can_apply": [
+      "Suami atau isteri",
+      "Anak berumur 18 tahun ke atas",
+      "Ibu atau bapa",
+      "Adik-beradik kandung berumur 18 tahun ke atas",
+      "Orang yang mengetahui tentang kematian dan boleh memberikan bukti"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "表格 JPN.LK01（海外死亡资料更新）",
+      "死者的 MyKad 或身份证明文件正本",
+      "申请人的 MyKad 或身份证明文件（正本及副本）",
+      "死亡证明：外国死亡证明书（正本及一份副本）、医院的死亡确认信（正本及副本），以及该国马来西亚大使馆的死亡确认信（正本及副本）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "报告"
+      }
+     ],
+     "title": "报告马来西亚人在海外死亡",
+     "when": {
+      "deadline": "未列明",
+      "trigger": "马来西亚人在国外去世（所有此类死亡都必须向国民登记局报告）"
+     },
+     "where_how": "在马来西亚半岛任何国民登记局办事处办理。国民登记局会更新记录，并发出死亡确认信（Perakuan Pengesahan Kematian）。此为半岛的程序；沙巴在国民登记局网站上另有专页。",
+     "who_can_apply": [
+      "丈夫或妻子",
+      "年满 18 岁的子女",
+      "母亲或父亲",
+      "年满 18 岁的同胞兄弟姐妹",
+      "知悉死亡并能提供证据的人"
+     ]
+    }
+   },
    "id": "death-overseas-report",
    "in_checklist": false,
    "last_verified": "2026-11-27",
@@ -562,6 +1176,58 @@
      "label": "Registration and death certificate"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Hospital / PDRM / DBKL (agensi pengesah), kemudian Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Salinan biru Daftar Kematian / Permit Pengebumian JPN.LM02 (Pin.1/11)",
+      "MyKad atau dokumen pengenalan asal si mati",
+      "MyKad atau dokumen pengenalan pemberi maklumat (asal dan salinan)",
+      "Sijil doktor tentang sebab kematian, borang JPN.LM09 atau JPN.LM10 (bedah siasat), jika kematian berlaku di hospital (asal)"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Pendaftaran dan sijil kematian"
+      }
+     ],
+     "title": "Daftar kematian dan dapatkan sijil kematian (Semenanjung Malaysia)",
+     "when": {
+      "deadline": "Laporkan kematian kepada agensi pengesah kematian (hospital, polis/PDRM, atau DBKL) terlebih dahulu — anda memerlukan permit pengebumian sebelum pengebumian. Halaman JPN tidak menyatakan had hari untuk mengambil sijil kematian.",
+      "if_late": "Pendaftaran lewat kematian JPN (RM50, dua penjamin, akuan berkanun JPN.LM28) terpakai bagi kematian yang didaftarkan selepas hari ke-7 — tetapi JPN menyatakan ini hanya untuk kematian yang berlaku sebelum 1 Disember 2011.",
+      "trigger": "Seseorang meninggal dunia di Semenanjung Malaysia"
+     },
+     "where_how": "1) Laporkan kematian kepada hospital, polis atau DBKL. Mereka mengeluarkan Daftar Kematian / Permit Pengebumian JPN.LM02 (Pin.1/11) — anda menerima salinan BIRU. 2) Berikan satu salinan kepada penjaga tanah perkuburan untuk pengebumian. 3) Agensi menghantar salinan kelabu kepada JPN dalam tempoh 7 hari bekerja. 4) Pergi ke pejabat JPN untuk mengambil sijil kematian.",
+     "who_can_apply": [
+      "Siapa boleh mengambil sijil kematian: ibu atau bapa si mati, suami atau isteri, anak-anak, adik-beradik kandung, atau pemberi maklumat yang dinamakan dalam JPN.LM02"
+     ]
+    },
+    "zh": {
+     "agency": "医院 / 警方（PDRM）/ 吉隆坡市政局（DBKL）（确认机构），然后到国民登记局（JPN）",
+     "documents": [
+      "死亡登记 / 埋葬准证 JPN.LM02（Pin.1/11）的蓝色副本",
+      "死者的 MyKad 或身份证明文件正本",
+      "报告人的 MyKad 或身份证明文件（正本及副本）",
+      "如在医院去世，需医生的死因证明书，表格 JPN.LM09 或 JPN.LM10（验尸）（正本）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "登记及死亡证明书"
+      }
+     ],
+     "title": "登记死亡并领取死亡证明书（马来西亚半岛）",
+     "when": {
+      "deadline": "首先向死亡确认机构（医院、警方/PDRM 或吉隆坡市政局 DBKL）报告死亡——下葬前你需要取得埋葬准证。国民登记局的网页没有列明领取死亡证明书的天数限制。",
+      "if_late": "国民登记局的迟报死亡登记（RM50、两名担保人、法定声明书 JPN.LM28）适用于第 7 天之后才登记的死亡——但国民登记局表明这只适用于 2011 年 12 月 1 日之前发生的死亡。",
+      "trigger": "有人在马来西亚半岛去世"
+     },
+     "where_how": "1）向医院、警方或吉隆坡市政局报告死亡。他们会发出死亡登记 / 埋葬准证 JPN.LM02（Pin.1/11）——你会收到蓝色副本。2）将一份副本交给坟场管理员以便下葬。3）该机构会在 7 个工作日内将灰色副本送交国民登记局。4）前往国民登记局办事处领取死亡证明书。",
+     "who_can_apply": [
+      "谁可以领取死亡证明书：死者的母亲或父亲、丈夫或妻子、子女、同胞兄弟姐妹，或 JPN.LM02 上所列的报告人"
+     ]
+    }
+   },
    "id": "death-registration-peninsular",
    "in_checklist": false,
    "last_verified": "2026-11-27",
@@ -622,6 +1288,78 @@
      "label": "After day 10"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN) — Sabah",
+     "documents": [
+      "Borang B (pendaftaran kematian) dan Borang N2 (cabutan) yang lengkap diisi",
+      "Laporan polis jika kematian berlaku di rumah (asal dan salinan)",
+      "Pengesahan atau sijil kematian jika kematian berlaku di hospital (asal dan salinan)",
+      "MyKad, permit masuk atau pasport waris/pemberi maklumat (asal dan salinan)",
+      "MyKad atau dokumen pengenalan asal si mati — jika hilang, laporan polis"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Dalam tempoh 24 jam"
+      },
+      {
+       "amount": "RM5",
+       "label": "Hari ke-2–10"
+      },
+      {
+       "amount": "RM10",
+       "label": "Selepas hari ke-10"
+      }
+     ],
+     "title": "Daftar kematian (Sabah)",
+     "when": {
+      "deadline": "Dalam tempoh 24 jam selepas kematian (percuma)",
+      "if_late": "Hari ke-2 hingga ke-10: fi pemprosesan RM5 (\"lambat\"). Selepas hari ke-10: pendaftaran lewat (\"lewat\"), RM10, dan hanya ibu, bapa, anak, adik-beradik, pasangan si mati (atau pegawai polis penyiasat jika tiada waris) boleh memohon, dengan kenyataan daripada Ketua Anak Negeri atau Ketua Kampung dan akuan saksi.",
+      "trigger": "Seseorang meninggal dunia di Sabah"
+     },
+     "where_how": "Hadir sendiri ke kaunter JPN.",
+     "who_can_apply": [
+      "Waris si mati",
+      "Orang yang mengetahui tentang kematian"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）— 沙巴",
+     "documents": [
+      "填妥的 Borang B（死亡登记）及 Borang N2（摘录本）",
+      "如在家中去世，需警方报案书（正本及副本）",
+      "如在医院去世，需死亡确认书或证明书（正本及副本）",
+      "继承人/报告人的 MyKad、入境准证或护照（正本及副本）",
+      "死者的 MyKad 或身份证明文件正本——如遗失，需警方报案书"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "24 小时内"
+      },
+      {
+       "amount": "RM5",
+       "label": "第 2–10 天"
+      },
+      {
+       "amount": "RM10",
+       "label": "第 10 天之后"
+      }
+     ],
+     "title": "登记死亡（沙巴）",
+     "when": {
+      "deadline": "死亡后 24 小时内（免费）",
+      "if_late": "第 2 至第 10 天：处理费 RM5（\"lambat\"，慢报）。第 10 天之后：迟报登记（\"lewat\"），RM10，且只有死者的母亲、父亲、子女、兄弟姐妹、配偶（若没有继承人，则为负责调查的警官）可以申请，并须附上土著酋长或村长的陈述书及证人声明书。",
+      "trigger": "有人在沙巴去世"
+     },
+     "where_how": "亲自前往国民登记局柜台办理。",
+     "who_can_apply": [
+      "死者的继承人",
+      "知悉死亡的人"
+     ]
+    }
+   },
    "id": "death-registration-sabah",
    "in_checklist": false,
    "last_verified": "2026-11-27",
@@ -688,6 +1426,80 @@
      "label": "After 7 days"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN) — Sarawak",
+     "documents": [
+      "Borang III dan Borang XI yang lengkap diisi",
+      "Pengesahan daripada Ketua Masyarakat atau Ketua Kaum si mati",
+      "Laporan polis jika kematian berlaku di rumah (asal dan salinan)",
+      "Sijil Perubatan Sebab Kematian (Borang VIII) / Selepas Bedah Siasat (Borang IX)",
+      "MyKad, permit masuk atau pasport pemberi maklumat (asal dan salinan)",
+      "MyKad atau dokumen pengenalan si mati — jika hilang, laporan polis"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Dalam tempoh 24 jam"
+      },
+      {
+       "amount": "RM5",
+       "label": "Hari ke-2–7"
+      },
+      {
+       "amount": "RM10",
+       "label": "Selepas 7 hari"
+      }
+     ],
+     "title": "Daftar kematian (Sarawak)",
+     "when": {
+      "deadline": "Dalam tempoh 24 jam dari waktu kematian (percuma)",
+      "if_late": "Hari ke-2 hingga ke-7: fi pemprosesan RM5 (\"lambat\"). Selepas 7 hari: pendaftaran lewat (\"lewat\"), RM10, dan hanya ibu, bapa, anak, adik-beradik, pasangan si mati (atau pegawai polis penyiasat jika tiada waris) boleh memohon.",
+      "trigger": "Seseorang meninggal dunia di Sarawak"
+     },
+     "where_how": "Hadir sendiri ke kaunter JPN.",
+     "who_can_apply": [
+      "Waris si mati",
+      "Orang yang mengetahui tentang kematian"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）— 砂拉越",
+     "documents": [
+      "填妥的 Borang III 及 Borang XI",
+      "死者所属社区领袖或族长（Ketua Kaum）的确认",
+      "如在家中去世，需警方报案书（正本及副本）",
+      "死因医疗证明书（Borang VIII）/ 验尸后证明书（Borang IX）",
+      "报告人的 MyKad、入境准证或护照（正本及副本）",
+      "死者的 MyKad 或身份证明文件——如遗失，需警方报案书"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "24 小时内"
+      },
+      {
+       "amount": "RM5",
+       "label": "第 2–7 天"
+      },
+      {
+       "amount": "RM10",
+       "label": "7 天之后"
+      }
+     ],
+     "title": "登记死亡（砂拉越）",
+     "when": {
+      "deadline": "死亡时间起 24 小时内（免费）",
+      "if_late": "第 2 至第 7 天：处理费 RM5（\"lambat\"，慢报）。7 天之后：迟报登记（\"lewat\"），RM10，且只有死者的母亲、父亲、子女、兄弟姐妹、配偶（若没有继承人，则为负责调查的警官）可以申请。",
+      "trigger": "有人在砂拉越去世"
+     },
+     "where_how": "亲自前往国民登记局柜台办理。",
+     "who_can_apply": [
+      "死者的继承人",
+      "知悉死亡的人"
+     ]
+    }
+   },
    "id": "death-registration-sarawak",
    "in_checklist": false,
    "last_verified": "2026-11-27",
@@ -751,6 +1563,64 @@
      "label": "Replacement record-update letter (JPN.KC32)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "MyKad atau dokumen pengenalan rasmi (asal)",
+      "Pasport dan visa yang sah (asal dan salinan)",
+      "Dekri Nisi Mutlak / pembatalan / perintah Mahkamah Tinggi (asal)",
+      "Jika berkaitan: sijil perceraian luar negara, salinan daftar perkahwinan, surat kuasa jika peguam bertindak bagi pihak anda"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Kemas kini rekod"
+      },
+      {
+       "amount": "RM5",
+       "label": "Surat kemas kini rekod gantian (JPN.KC32)"
+      }
+     ],
+     "notes": [
+      "Jika anda kehilangan Dekri Nisi Mutlak, dapatkan yang asal daripada peguam anda atau salinan diperakui daripada Mahkamah Tinggi."
+     ],
+     "title": "Kemas kini rekod JPN selepas perceraian atau pembatalan perkahwinan sivil (bukan Islam)",
+     "when": {
+      "deadline": "Tidak dinyatakan",
+      "trigger": "Mahkamah telah memberikan Dekri Nisi Mutlak (perceraian/pembatalan), atau deklarasi Mahkamah Tinggi Malaysia bagi perceraian di luar negara"
+     },
+     "where_how": "Dekri dalam sistem e-filing mahkamah: Ibu Pejabat JPN Putrajaya atau Ibu Pejabat JPN negeri. Dekri tanpa e-filing: Ibu Pejabat Putrajaya sahaja, dan hanya dekri asal diterima (salinan fotokopi mesti diperakui oleh mahkamah yang mengeluarkannya). Perceraian yang diperoleh di luar negara memerlukan perintah deklarasi daripada Mahkamah Tinggi Malaysia terlebih dahulu. Semak status di semakceraisivil.jpn.gov.my."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "MyKad 或正式身份证明文件（正本）",
+      "有效护照及签证（正本及副本）",
+      "绝对离婚令 / 婚姻无效令 / 高等法院命令（正本）",
+      "如适用：外国离婚证书、结婚登记副本、由律师代办时的授权书"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "更新记录"
+      },
+      {
+       "amount": "RM5",
+       "label": "补发记录更新信（JPN.KC32）"
+      }
+     ],
+     "notes": [
+      "如果你遗失了绝对离婚令，可向你的律师索取正本，或向高等法院申请核证副本。"
+     ],
+     "title": "民事离婚或婚姻无效后更新国民登记局记录（非穆斯林）",
+     "when": {
+      "deadline": "未列明",
+      "trigger": "法庭已发出绝对离婚令（Decree Nisi Absolute，离婚/婚姻无效），或马来西亚高等法院就海外离婚发出宣告令"
+     },
+     "where_how": "已在法庭电子存档（e-filing）系统中的判令：可到布城国民登记局总部或州国民登记局总部办理。不在电子存档系统中的判令：只限布城总部，且只接受判令正本（复印件必须由发出判令的法庭核证）。在海外取得的离婚，须先向马来西亚高等法院取得宣告令。可在 semakceraisivil.jpn.gov.my 查询办理状态。"
+    }
+   },
    "id": "divorce-record-update",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -812,6 +1682,64 @@
      "label": "Class D and above (citizen)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pengangkutan Jalan (JPJ)",
+     "documents": [
+      "MyKad (asal), atau salinan jika wakil pergi bagi pihak anda, serta pengenalan wakil",
+      "Pembaharuan: lesen memandu anda (asal atau salinan)",
+      "1 gambar berwarna, latar belakang putih, 25mm x 32mm (pilihan untuk penukaran; disenaraikan untuk pembaharuan)"
+     ],
+     "fees": [
+      {
+       "amount": "RM20 setahun",
+       "label": "Kelas B2, B dan C (warganegara)"
+      },
+      {
+       "amount": "RM2",
+       "label": "Kelas A/A1 (warganegara)"
+      },
+      {
+       "amount": "RM30 setahun",
+       "label": "Kelas D dan ke atas (warganegara)"
+      }
+     ],
+     "title": "Tukar PDL anda kepada lesen memandu kompeten (CDL) dan perbaharuinya",
+     "when": {
+      "deadline": "Mohon mulai 7 hari sebelum tempoh percubaan tamat. Anda masih boleh memohon sehingga 1 tahun selepas tempoh sah PDL tamat.",
+      "trigger": "Lesen percubaan (PDL) 2 tahun anda akan tamat"
+     },
+     "where_how": "Sejak 17 Februari 2025 anda boleh menukar melalui aplikasi MyJPJ (menu \"Permohonan CDL\", pilih tempoh pembaharuan dan bayar dalam talian), atau di mana-mana pejabat JPJ negeri atau cawangan. CDL dikeluarkan untuk 1 hingga 5 tahun. Perbaharuinya di pejabat JPJ, UTC, kaunter 1JPJ, kiosk eKhidmat atau pejabat Pos Malaysia, untuk 1 hingga 5 tahun. Anda tidak boleh disenarai hitam."
+    },
+    "zh": {
+     "agency": "陆路交通局（Jabatan Pengangkutan Jalan，JPJ）",
+     "documents": [
+      "MyKad（正本）；如由代表代办，则为副本，另加代表的身份证件",
+      "更新：你的驾驶执照（正本或副本）",
+      "1 张彩色照片，白色背景，25mm x 32mm（转换时可选；更新时列为所需）"
+     ],
+     "fees": [
+      {
+       "amount": "每年 RM20",
+       "label": "B2、B 及 C 级（公民）"
+      },
+      {
+       "amount": "RM2",
+       "label": "A/A1 级（公民）"
+      },
+      {
+       "amount": "每年 RM30",
+       "label": "D 级及以上（公民）"
+      }
+     ],
+     "title": "将 PDL 转为正式驾驶执照（CDL）及更新",
+     "when": {
+      "deadline": "可在试用期届满前 7 天起申请。PDL 有效期届满后 1 年内仍可申请。",
+      "trigger": "你 2 年的试用驾驶执照（PDL）即将届满"
+     },
+     "where_how": "自 2025 年 2 月 17 日起，你可通过 MyJPJ 应用程序转换（选单\"Permohonan CDL\"，选择更新期限并网上付款），或到任何州或分局陆路交通局办事处办理。CDL 有效期为 1 至 5 年。可在陆路交通局办事处、UTC、1JPJ 柜台、eKhidmat 自助机或马来西亚邮政局更新，期限 1 至 5 年。你不可被列入黑名单。"
+    }
+   },
    "id": "driving-competent-licence-cdl",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -871,6 +1799,62 @@
      "label": "Class D and above (citizen)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pengangkutan Jalan (JPJ)",
+     "documents": [
+      "MyKad (asal), atau salinan jika wakil pergi bagi pihak anda, serta pengenalan wakil",
+      "1 gambar berwarna, latar belakang putih, 25mm x 32mm (pilihan)"
+     ],
+     "fees": [
+      {
+       "amount": "RM40",
+       "label": "Kelas B dan C (warganegara)"
+      },
+      {
+       "amount": "RM2",
+       "label": "Kelas A/A1, atau B2 sahaja (warganegara)"
+      },
+      {
+       "amount": "RM60",
+       "label": "Kelas D dan ke atas (warganegara)"
+      }
+     ],
+     "title": "Lesen memandu percubaan (PDL)",
+     "when": {
+      "deadline": "Mohon semasa keputusan ujian masih sah — dalam tempoh 1 tahun",
+      "trigger": "Anda lulus ujian memandu praktikal (bahagian 2 dan 3)"
+     },
+     "where_how": "Di pejabat JPJ negeri atau cawangan sahaja. Anda tidak boleh disenarai hitam. Tempoh percubaan ialah 2 tahun, dikira dari kelas lesen anda yang terawal."
+    },
+    "zh": {
+     "agency": "陆路交通局（Jabatan Pengangkutan Jalan，JPJ）",
+     "documents": [
+      "MyKad（正本）；如由代表代办，则为副本，另加代表的身份证件",
+      "1 张彩色照片，白色背景，25mm x 32mm（可选）"
+     ],
+     "fees": [
+      {
+       "amount": "RM40",
+       "label": "B 级及 C 级（公民）"
+      },
+      {
+       "amount": "RM2",
+       "label": "A/A1 级，或只有 B2 级（公民）"
+      },
+      {
+       "amount": "RM60",
+       "label": "D 级及以上（公民）"
+      }
+     ],
+     "title": "试用驾驶执照（PDL）",
+     "when": {
+      "deadline": "在考试成绩仍有效时申请——1 年内",
+      "trigger": "你通过驾驶实践考试（第 2 及第 3 部分）"
+     },
+     "where_how": "只能在州或分局的陆路交通局办事处办理。你不可被列入黑名单。试用期为 2 年，从你最早取得的执照级别起计算。"
+    }
+   },
    "id": "driving-probationary-licence-pdl",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -914,6 +1898,54 @@
      "label": "Withdrawal"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+     "documents": [
+      "Ahli warganegara Malaysia: tiada — pastikan sahaja akaun bank anda aktif",
+      "Ahli bukan warganegara Malaysia yang memohon di pejabat KWSP: dokumen bank yang mengesahkan butiran pemegang akaun"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma (pengeluaran minimum RM50)",
+       "label": "Pengeluaran"
+      }
+     ],
+     "notes": [
+      "Sejak 11 Mei 2024, ahli bawah 55 tahun mempunyai tiga akaun: Akaun Persaraan (dahulu Akaun 1, untuk persaraan), Akaun Sejahtera (dahulu Akaun 2 — perumahan, pendidikan, kesihatan, insurans/takaful, haji dan pengeluaran Umur 50) dan Akaun Fleksibel (keluarkan bila-bila masa).",
+      "Akaun Fleksibel bermula dengan RM0 dan bertambah daripada caruman baharu. Pilihan memindahkan jumlah permulaan daripada Akaun Sejahtera telah tamat pada 1 September 2024."
+     ],
+     "title": "Akaun KWSP dan pengeluaran Akaun Fleksibel (bawah 55 tahun)",
+     "when": {
+      "deadline": "Bila-bila masa selagi anda berumur bawah 55 tahun",
+      "trigger": "Anda memerlukan wang jangka pendek atau kecemasan daripada simpanan KWSP anda"
+     },
+     "where_how": "Mohon melalui aplikasi KWSP i-Akaun, portal web i-Akaun (Ahli), atau di mana-mana pejabat KWSP. Bayaran terus masuk ke akaun simpanan atau akaun semasa anda sendiri yang aktif (bukan akaun bersama atau akaun syarikat)."
+    },
+    "zh": {
+     "agency": "雇员公积金局（KWSP / EPF）",
+     "documents": [
+      "马来西亚会员：无需文件——只需确保你的银行户口是活跃的",
+      "在公积金局办事处申请的非马来西亚会员：确认户口持有人资料的银行文件"
+     ],
+     "fees": [
+      {
+       "amount": "免费（最低提款额 RM50）",
+       "label": "提款"
+      }
+     ],
+     "notes": [
+      "自 2024 年 5 月 11 日起，55 岁以下会员有三个户口：退休户口（Akaun Persaraan，原第一户口，用于退休）、福利户口（Akaun Sejahtera，原第二户口——用于住屋、教育、医疗、保险/伊斯兰保险、朝觐及 50 岁提款）和灵活户口（Akaun Fleksibel，可随时提款）。",
+      "灵活户口从 RM0 开始，由新的缴款累积。从福利户口转入初始金额的选项已于 2024 年 9 月 1 日结束。"
+     ],
+     "title": "公积金户口及灵活户口（Akaun Fleksibel）提款（55 岁以下）",
+     "when": {
+      "deadline": "55 岁以下任何时候",
+      "trigger": "你需要从公积金储蓄中提取短期或紧急用款"
+     },
+     "where_how": "通过 KWSP i-Akaun 应用程序、i-Akaun（会员）网站，或在任何公积金局办事处申请。款项会直接存入你本人的活跃储蓄或往来户口（不可是联名户口或公司户口）。"
+    }
+   },
    "id": "epf-accounts-flexible-withdrawal",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -971,6 +2003,52 @@
      "label": "Withdrawal"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+     "documents": [
+      "MyKad",
+      "Sijil kelahiran atau surat pengesahan identiti JPN, jika tarikh lahir dalam kad pengenalan anda berbeza daripada tarikh lahir sebenar",
+      "Nombor akaun bank, atau surat bank yang mengesahkan butiran pemegang akaun",
+      "Borang KWSP 3 (Pindaan) — hanya jika pengesahan cap ibu jari gagal",
+      "Tanpa MyKad: Borang KWSP 9B (AHL) bersama senarai semaknya, dokumen pengenalan (salinan serta asal), dan dokumen bank yang mengesahkan butiran pemegang akaun"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Pengeluaran"
+      }
+     ],
+     "title": "Pengeluaran Umur 50 KWSP",
+     "when": {
+      "deadline": "Pilihan — sekali sahaja, bila-bila masa dari umur 50 tahun sehingga anda mencapai umur 55 tahun",
+      "trigger": "Anda berumur 50 hingga 54 tahun dan mempunyai simpanan dalam Akaun Sejahtera"
+     },
+     "where_how": "Keluarkan semua atau sebahagian simpanan Akaun Sejahtera anda. Mohon melalui aplikasi KWSP i-Akaun, portal web i-Akaun (Ahli), Terminal Layan Diri (SST) atau pejabat KWSP. Pengeluaran keseluruhan baki Akaun Sejahtera hanya boleh dibuat di SST di pejabat KWSP. Bayaran dibuat ke akaun bank anda jika ia di bank panel dan pengenalan anda sepadan dengan rekod bank; jika tidak, anda menerima cek jurubank."
+    },
+    "zh": {
+     "agency": "雇员公积金局（KWSP / EPF）",
+     "documents": [
+      "MyKad",
+      "如身份证上的出生日期与实际出生日期不同，需出生证明书或国民登记局身份核实信",
+      "银行户口号码，或核实户口持有人资料的银行信函",
+      "表格 KWSP 3（Pindaan）——只在指纹核实失败时需要",
+      "没有 MyKad：表格 KWSP 9B（AHL）及其核对清单、身份证明文件（副本连正本），以及确认户口持有人资料的银行文件"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "提款"
+      }
+     ],
+     "title": "公积金 50 岁提款",
+     "when": {
+      "deadline": "自愿——只限一次，从 50 岁起至满 55 岁前任何时候",
+      "trigger": "你年龄在 50 至 54 岁之间，并在福利户口（Akaun Sejahtera）有储蓄"
+     },
+     "where_how": "提取福利户口的全部或部分储蓄。可通过 KWSP i-Akaun 应用程序、i-Akaun（会员）网站、自助服务机（SST）或公积金局办事处申请。提取福利户口全部余额，只能在公积金局办事处的 SST 办理。如你的户口属于指定银行，且身份资料与银行记录相符，款项会存入你的银行户口；否则你会收到银行本票。"
+    }
+   },
    "id": "epf-age-50-withdrawal",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1016,6 +2094,56 @@
      "label": "Withdrawal"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+     "documents": [
+      "MyKad",
+      "Sijil kelahiran atau surat pengesahan identiti JPN, jika tarikh lahir dalam kad pengenalan anda berbeza daripada tarikh lahir sebenar",
+      "Penyata akaun bank, atau surat bank yang mengesahkan butiran pemegang akaun",
+      "Borang KWSP 3 (Pindaan) — hanya jika pengesahan cap ibu jari gagal"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Pengeluaran"
+      }
+     ],
+     "notes": [
+      "Penjawat awam di bawah skim pencen kerajaan: pastikan syer kerajaan telah dikembalikan kepada KWAP terlebih dahulu, dengan memohon Pre-PEN (Pengiraan Awal Syer Kerajaan). Anda boleh memohon Pre-PEN dan pengeluaran pada masa yang sama, tetapi baki hanya boleh dikeluarkan selepas syer kerajaan dikembalikan."
+     ],
+     "title": "Pengeluaran Umur 55 dan Umur 60 KWSP",
+     "when": {
+      "deadline": "Tiada — pada umur 55 tahun, Akaun Persaraan, Akaun Sejahtera dan Akaun Fleksibel disatukan ke dalam Akaun 55, yang boleh anda keluarkan pada bila-bila masa. Caruman selepas umur 55 tahun dimasukkan ke dalam Akaun Emas, yang hanya boleh dikeluarkan mulai umur 60 tahun. Pada umur 60 tahun, Akaun 55 dan Akaun Emas disatukan untuk pengeluaran Umur 60.",
+      "trigger": "Anda mencapai umur 55 tahun"
+     },
+     "where_how": "Pilih cara mengambil simpanan anda: pengeluaran penuh; pengeluaran separa (tiada minimum); bayaran bulanan i-Emas (minimum RM100 sebulan atau RM1,200 setahun, sekurang-kurangnya 12 bulan atau sehingga umur 100 tahun, dibayar pada 25 haribulan); gabungan i-Emas dan separa; pengeluaran dividen tahunan; atau pengeluaran dividen bulanan (sekurang-kurangnya RM100 sebulan selama 6 hingga 12 bulan). Anda juga boleh memindahkan sekurang-kurangnya RM1,000 kepada pengurus dana yang dilantik melalui i-Akaun (Ahli), dengan mengekalkan sekurang-kurangnya RM1,000 dalam Akaun 55."
+    },
+    "zh": {
+     "agency": "雇员公积金局（KWSP / EPF）",
+     "documents": [
+      "MyKad",
+      "如身份证上的出生日期与实际出生日期不同，需出生证明书或国民登记局身份核实信",
+      "银行户口结单，或核实户口持有人资料的银行信函",
+      "表格 KWSP 3（Pindaan）——只在指纹核实失败时需要"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "提款"
+      }
+     ],
+     "notes": [
+      "参加政府退休金计划的公务员：请先申请 Pre-PEN（政府份额提前计算），确保政府份额已退回公务员退休基金局（KWAP）。你可同时申请 Pre-PEN 和提款，但余额只能在政府份额退回后才可提取。"
+     ],
+     "title": "公积金 55 岁及 60 岁提款",
+     "when": {
+      "deadline": "没有期限——55 岁时，退休户口、福利户口和灵活户口会合并为 55 岁户口（Akaun 55），你可随时提款。55 岁之后的缴款会存入黄金户口（Akaun Emas），只能从 60 岁起提取。60 岁时，55 岁户口与黄金户口合并，供 60 岁提款。",
+      "trigger": "你年满 55 岁"
+     },
+     "where_how": "选择提取储蓄的方式：全额提款；部分提款（无最低额）；i-Emas 每月付款（每月最少 RM100 或每年 RM1,200，至少 12 个月或至 100 岁，每月 25 日付款）；i-Emas 与部分提款组合；每年提取股息；或每月提取股息（每月最少 RM100，为期 6 至 12 个月）。你也可通过 i-Akaun（会员）将至少 RM1,000 转给指定的基金经理，但 55 岁户口须保留至少 RM1,000。"
+    }
+   },
    "id": "epf-age-55-60-withdrawal",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1069,6 +2197,70 @@
      "label": "Malaysian aged 60 and above (any salary)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+     "documents": [
+      "Tiada daripada anda — majikan anda menguruskan pendaftaran dan bayaran"
+     ],
+     "fees": [
+      {
+       "amount": "Pekerja 11%, majikan 13%",
+       "label": "Warganegara Malaysia bawah 60 tahun, gaji RM5,000 dan ke bawah"
+      },
+      {
+       "amount": "Pekerja 11%, majikan 12%",
+       "label": "Warganegara Malaysia bawah 60 tahun, gaji melebihi RM5,000"
+      },
+      {
+       "amount": "Pekerja 0%, majikan 4%",
+       "label": "Warganegara Malaysia berumur 60 tahun ke atas (sebarang gaji)"
+      }
+     ],
+     "notes": [
+      "Kadar berkuat kuasa mulai gaji Oktober 2025 (Jadual Ketiga, Akta KWSP 1991). Bagi gaji sehingga RM20,000, caruman mengikut jadual Jadual Ketiga, bukan peratusan tepat.",
+      "Pemastautin tetap dan bukan warganegara yang mencarum sebelum 1 Ogos 1998 membayar kadar berbeza mulai umur 60 tahun (pekerja 5.5%, majikan 6.5% atau 6%). Bukan warganegara yang mencarum mulai 1 Ogos 1998 membayar 2% + 2%."
+     ],
+     "title": "Caruman KWSP apabila anda mula bekerja",
+     "when": {
+      "deadline": "Majikan anda membayar kedua-dua bahagian kepada KWSP setiap bulan, pada atau sebelum 15 haribulan bulan berikutnya (contohnya, gaji Januari dibayar sebelum 15 Februari). Bahagian anda dipotong daripada gaji anda.",
+      "if_late": "Caruman yang tidak dibayar menjadi tunggakan dan KWSP boleh membuat taksiran. Majikan membayar caj bayaran lewat (kadar dividen yang lebih rendah antara Simpanan Konvensional dan Simpanan Shariah tahun tersebut ditambah 1%), sekurang-kurangnya RM10.",
+      "trigger": "Anda mula bekerja sebagai pekerja di bawah kontrak perkhidmatan atau perantisan (Akta KWSP 1991, seksyen 43(1))"
+     },
+     "where_how": "Majikan anda mendaftarkan anda dan meremitkan caruman. Umur minimum untuk mendaftar dan mencarum ialah 14 tahun; caruman boleh dibuat sehingga umur 75 tahun."
+    },
+    "zh": {
+     "agency": "雇员公积金局（Kumpulan Wang Simpanan Pekerja，KWSP / EPF）",
+     "documents": [
+      "你无需提供——由雇主处理注册与付款"
+     ],
+     "fees": [
+      {
+       "amount": "雇员 11%，雇主 13%",
+       "label": "60 岁以下马来西亚人，月薪 RM5,000 及以下"
+      },
+      {
+       "amount": "雇员 11%，雇主 12%",
+       "label": "60 岁以下马来西亚人，月薪超过 RM5,000"
+      },
+      {
+       "amount": "雇员 0%，雇主 4%",
+       "label": "60 岁及以上马来西亚人（任何薪金）"
+      }
+     ],
+     "notes": [
+      "费率自 2025 年 10 月份薪金起生效（《1991 年雇员公积金法令》第三附表）。薪金在 RM20,000 以下者，缴款按第三附表的表格计算，而不是精确的百分比。",
+      "1998 年 8 月 1 日之前加入的永久居民及非公民，从 60 岁起的费率不同（雇员 5.5%，雇主 6.5% 或 6%）。1998 年 8 月 1 日起加入的非公民为 2% + 2%。"
+     ],
+     "title": "开始工作时的公积金（EPF）缴款",
+     "when": {
+      "deadline": "雇主每月须在下个月 15 日或之前，将雇员与雇主双方的缴款交给公积金局（例如，1 月薪金须在 2 月 15 日前缴交）。你的部分会从薪金中扣除。",
+      "if_late": "未缴的缴款会成为拖欠款项，公积金局可作出评估。雇主须缴付迟缴费（当年传统储蓄与伊斯兰储蓄两者中较低的股息率加 1%），最少 RM10。",
+      "trigger": "你以服务合约或学徒身份开始受雇工作（《1991 年雇员公积金法令》第 43(1) 条）"
+     },
+     "where_how": "由雇主为你注册并汇缴缴款。注册及缴款的最低年龄为 14 岁；可缴款至 75 岁。"
+    }
+   },
    "id": "epf-contribution-rates",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1121,6 +2313,64 @@
      "label": "Government special incentive"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Kumpulan Wang Simpanan Pekerja (KWSP)",
+     "documents": [
+      "MyKad",
+      "Di pejabat KWSP: borang KWSP 16G (M), Permohonan Pendaftaran Caruman Sukarela i-Saraan/i-Suri"
+     ],
+     "fees": [
+      {
+       "amount": "Dari RM1; sehingga RM100,000 setahun bagi semua caruman sukarela",
+       "label": "Caruman"
+      },
+      {
+       "amount": "20% daripada caruman sukarela anda bagi tahun itu, sehingga RM500 setahun; had seumur hidup RM5,000 atau sehingga umur 60 tahun, yang mana lebih awal",
+       "label": "Insentif khas Kerajaan"
+      }
+     ],
+     "notes": [
+      "Layak: warganegara Malaysia, bekerja sendiri (memperoleh pendapatan daripada kerja sendiri, tidak diambil bekerja oleh orang lain), ahli KWSP, bawah 60 tahun.",
+      "Pemandu e-hailing dan p-hailing: i-Saraan Plus memberi 20% sehingga RM600 setahun (seumur hidup RM6,000 atau sehingga umur 60 tahun). Daftar i-Saraan dahulu; anda menyertai i-Saraan Plus secara automatik apabila penyedia platform anda mencarum untuk anda melalui i-Akaun (Majikan).",
+      "Insentif 20% tertakluk kepada terma dan syarat Kerajaan."
+     ],
+     "title": "i-Saraan (KWSP untuk orang yang bekerja sendiri)",
+     "when": {
+      "deadline": "Sukarela — tersedia selagi anda ahli KWSP berumur bawah 60 tahun",
+      "trigger": "Anda bekerja sendiri atau pekerja gig tanpa pendapatan tetap dan mahu menyimpan dalam KWSP"
+     },
+     "where_how": "Daftar melalui aplikasi KWSP i-Akaun, di mana-mana Terminal Layan Diri (SST) dengan MyKad anda, atau di pejabat KWSP dengan borang KWSP 16G (M). Kemudian mencarum melalui aplikasi i-Akaun, perbankan internet atau ejen bank berdaftar. Bayaran dikreditkan dalam tempoh 3 hari bekerja (elektronik) atau 7 hari bekerja (saluran lain)."
+    },
+    "zh": {
+     "agency": "雇员公积金局（KWSP / EPF）",
+     "documents": [
+      "MyKad",
+      "在公积金局办事处：表格 KWSP 16G (M)，Permohonan Pendaftaran Caruman Sukarela i-Saraan/i-Suri"
+     ],
+     "fees": [
+      {
+       "amount": "从 RM1 起；所有自愿缴款每年最高 RM100,000",
+       "label": "缴款"
+      },
+      {
+       "amount": "当年自愿缴款的 20%，每年最高 RM500；终身上限 RM5,000 或至 60 岁，以较早者为准",
+       "label": "政府特别奖励"
+      }
+     ],
+     "notes": [
+      "资格：马来西亚人、自雇（靠自己的工作赚取收入，不受雇于他人）、公积金会员、未满 60 岁。",
+      "e-hailing 及 p-hailing 司机：i-Saraan Plus 提供 20% 奖励，每年最高 RM600（终身 RM6,000 或至 60 岁）。请先注册 i-Saraan；当你的平台业者通过 i-Akaun（雇主）为你缴款时，你会自动加入 i-Saraan Plus。",
+      "20% 奖励须遵守政府的条款与条件。"
+     ],
+     "title": "i-Saraan（自雇人士的公积金）",
+     "when": {
+      "deadline": "自愿参加——只要你是 60 岁以下的公积金会员即可",
+      "trigger": "你是没有固定收入的自雇人士或零工工作者，想在公积金储蓄"
+     },
+     "where_how": "通过 KWSP i-Akaun 应用程序、带 MyKad 到任何自助服务机（SST），或带表格 KWSP 16G (M) 到公积金局办事处注册。之后可通过 i-Akaun 应用程序、网上银行或注册银行代理缴款。款项会在 3 个工作日（电子方式）或 7 个工作日（其他渠道）内存入。"
+    }
+   },
    "id": "epf-i-saraan",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1185,6 +2435,80 @@
      "label": "Special licence to waive the 21-day notice (if approved)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang JPN.KC02 (Notis Perkahwinan dan Akuan Bertulis) — asal sahaja, dari mana-mana pejabat JPN",
+      "Warganegara Malaysia: MyKad (asal dan salinan); sijil kelahiran terkini jika tiada kad pengenalan (asal dan salinan); satu gambar berwarna saiz pasport berlatar belakang biru atau putih, seorang satu",
+      "Jika berkaitan: sijil perceraian, sijil kematian (bekas pasangan), sijil tukar nama, pengesahan kewarganegaraan (asal dan salinan)",
+      "Anggota polis / angkatan tentera: surat kebenaran berkahwin (atau HRMIS Lampiran A yang ditandatangani pegawai atasan bagi polis)",
+      "Pasangan warga asing: MyPR/MyKAS, atau pasport dan visa sah yang menunjukkan tarikh ketibaan; surat pengesahan status perkahwinan daripada kerajaan mereka; sijil kelahiran; gambar. Pasangan dari negara majoriti Islam memerlukan surat pengesahan agama daripada negara mereka.",
+      "Dokumen yang bukan dalam bahasa Melayu atau Inggeris mesti diterjemahkan oleh penterjemah bertauliah"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "Sijil perkahwinan"
+      },
+      {
+       "amount": "RM20",
+       "label": "Pendaftaran perkahwinan (pada hari upacara)"
+      },
+      {
+       "amount": "RM100",
+       "label": "Lesen khas untuk mengetepikan notis 21 hari (jika diluluskan)"
+      }
+     ],
+     "notes": [
+      "Pasangan campuran dengan bukan warganegara: jika anda memohon di pejabat JPN selain Ibu Pejabat Putrajaya atau Ibu Pejabat JPN negeri, anda memerlukan 'Surat Pengesahan Taraf Perkahwinan Dalam Negara' terlebih dahulu.",
+      "Bukan warganegara mesti telah tinggal di Malaysia selama 7 hari berturut-turut dan hanya boleh memohon pada hari ke-8."
+     ],
+     "title": "Daftar perkahwinan sivil di JPN (bukan Islam)",
+     "when": {
+      "deadline": "Bukan tarikh akhir tetapi tempoh menunggu — notis perkahwinan dipamerkan selama 21+1 hari, kemudian upacara diadakan pada tarikh yang tersedia. Permohonan sah selama 6 bulan dari tarikh JPN menerimanya.",
+      "if_late": "Semua perkahwinan bukan Islam selepas 1 Mac 1982 mesti didaftarkan di bawah Akta Membaharui Undang-Undang (Perkahwinan dan Perceraian) 1976 (Akta 164). Perkahwinan yang tidak dibuat di bawah Akta ini tidak sah. Perkahwinan adalah monogami; berkahwin lagi semasa perkahwinan masih wujud ialah kesalahan di bawah seksyen 494 Kanun Keseksaan.",
+      "trigger": "Pasangan bukan Islam ingin berkahwin"
+     },
+     "where_how": "Hantar di pejabat JPN yang sepadan dengan alamat dalam MyKad anda (atau dalam talian di oskc.jpn.gov.my; semak kelulusan di semakoskc.jpn.gov.my). Upacara boleh diadakan di mana-mana pejabat JPN pilihan pasangan. Kedua-dua pasangan mesti berumur 21 tahun ke atas dan bujang, bercerai atau balu/duda. Untuk melangkau notis 21 hari bagi upacara di pejabat JPN, anda boleh memohon lesen khas (borang JPN.KC01C) — RM100 jika diluluskan."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "表格 JPN.KC02（结婚通知及书面声明）——只限正本，可在任何国民登记局办事处索取",
+      "马来西亚公民：MyKad（正本及副本）；如没有身份证，需最新出生证明书（正本及副本）；每人一张护照尺寸彩色照片，蓝色或白色背景",
+      "如适用：离婚证书、（前配偶的）死亡证明书、改名证书、公民身份确认书（正本及副本）",
+      "警察 / 武装部队人员：结婚批准信（警察可用由上级签署的 HRMIS Lampiran A）",
+      "外籍伴侣：MyPR/MyKAS，或显示入境日期的有效护照及签证；其本国政府发出的婚姻状况确认信；出生证明书；照片。来自穆斯林占多数国家的伴侣，需其本国发出的宗教确认信。",
+      "非马来文或英文的文件，必须由认证翻译员翻译"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "结婚证书"
+      },
+      {
+       "amount": "RM20",
+       "label": "结婚注册（仪式当天）"
+      },
+      {
+       "amount": "RM100",
+       "label": "免除 21 天公示期的特别准证（如获批）"
+      }
+     ],
+     "notes": [
+      "与非公民结婚的跨国伴侣：如果你在布城总部或州国民登记局总部以外的办事处申请，须先取得'国内婚姻状况确认信'（Surat Pengesahan Taraf Perkahwinan Dalam Negara）。",
+      "非公民必须已在马来西亚连续逗留 7 天，并只能在第 8 天提出申请。"
+     ],
+     "title": "在国民登记局办理民事结婚登记（非穆斯林）",
+     "when": {
+      "deadline": "这不是截止日期，而是等待期——结婚通知会公示 21+1 天，之后在可预约的日期举行仪式。申请自国民登记局收到之日起 6 个月内有效。",
+      "if_late": "1982 年 3 月 1 日之后的所有非穆斯林婚姻，都必须根据《1976 年法律改革（婚姻与离婚）法令》（第 164 号法令）注册。没有依据该法令缔结的婚姻无效。婚姻为一夫一妻制；在婚姻存续期间再婚，属于《刑事法典》第 494 条下的罪行。",
+      "trigger": "非穆斯林情侣想结婚"
+     },
+     "where_how": "向与你 MyKad 地址相符的国民登记局办事处提交申请（或在 oskc.jpn.gov.my 网上申请；在 semakoskc.jpn.gov.my 查询批准状态）。仪式可在双方选择的任何国民登记局办事处举行。双方必须年满 21 岁，且为单身、离婚或丧偶。如要在国民登记局办事处举行仪式而免去 21 天的公示期，可申请特别准证（表格 JPN.KC01C）——获批收费 RM100。"
+    }
+   },
    "id": "marriage-civil-non-muslim",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1241,6 +2565,58 @@
      "label": "Consent application"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang JPN.KC01B (asal, dari mana-mana pejabat JPN)",
+      "Pemohon: MyKad (asal dan salinan), sijil kelahiran, satu gambar berwarna saiz pasport (latar belakang biru atau putih)",
+      "Orang yang memberi persetujuan: MyKad atau dokumen pengenalan yang sah (asal dan salinan)",
+      "Jika berkaitan: dokumen perceraian, kematian, tukar nama atau kewarganegaraan"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Permohonan persetujuan"
+      }
+     ],
+     "title": "Persetujuan ibu bapa untuk berkahwin (umur 18 hingga bawah 21 tahun, bukan Islam)",
+     "when": {
+      "deadline": "Persetujuan sah selama 6 bulan dari tarikh kelulusan",
+      "trigger": "Orang bukan Islam berumur 18 tahun tetapi belum 21 tahun ingin berkahwin secara sivil"
+     },
+     "where_how": "Di pejabat JPN yang menerima permohonan perkahwinan anda. Pemohon dan orang yang memberi persetujuan mesti kedua-duanya hadir di hadapan pendaftar perkahwinan (atau perwakilan Malaysia jika di luar negara). Semua syarat biasa perkahwinan sivil juga terpakai.",
+     "who_can_apply": [
+      "Persetujuan mesti diberi oleh: bapa atau ibu; ibu sahaja, jika orang itu tidak sah taraf; ibu atau bapa angkat, jika diambil sebagai anak angkat; penjaga jika kedua-dua ibu bapa meninggal dunia sebelum orang itu berumur 21 tahun",
+      "Dalam apa-apa keadaan lain, kebenaran Mahkamah Tinggi Malaysia diperlukan"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "表格 JPN.KC01B（正本，可在任何国民登记局办事处索取）",
+      "申请人：MyKad（正本及副本）、出生证明书、一张护照尺寸彩色照片（蓝色或白色背景）",
+      "给予同意的人：MyKad 或有效身份证明文件（正本及副本）",
+      "如适用：离婚、死亡、改名或公民身份文件"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "同意申请"
+      }
+     ],
+     "title": "父母同意结婚（18 岁至未满 21 岁，非穆斯林）",
+     "when": {
+      "deadline": "同意书自批准日起 6 个月内有效",
+      "trigger": "年满 18 岁但未满 21 岁的非穆斯林想办理民事结婚"
+     },
+     "where_how": "在受理你结婚申请的国民登记局办事处办理。申请人与给予同意的人都必须亲自到婚姻注册官面前（如在海外，则到马来西亚驻外使领馆）。所有一般民事结婚的条件同样适用。",
+     "who_can_apply": [
+      "同意必须来自：父亲或母亲；若当事人为非婚生，则只需母亲；若为养子女，则由养父母；若父母双方在当事人满 21 岁前已去世，则由监护人",
+      "在其他任何情况下，须取得马来西亚高等法院的批准"
+     ]
+    }
+   },
    "id": "marriage-consent-18-21",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1302,6 +2678,68 @@
      "label": "Late penalty"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "JPN, atau perwakilan Malaysia (kedutaan/konsulat) di luar negara",
+     "documents": [
+      "Borang JPN.KC06 (asal sahaja)",
+      "MyKad (asal dan salinan)",
+      "Pasport sah yang menunjukkan tarikh ketibaan di Malaysia dan di luar negara (asal dan salinan)",
+      "Sijil perkahwinan luar negara (asal dan salinan) — mesti disahkan oleh kedutaan negara tersebut di Malaysia, kemudian disahkan semula oleh Wisma Putra (Putrajaya, Kuching atau Kota Kinabalu)",
+      "Sijil kelahiran (asal dan salinan)",
+      "Satu gambar saiz pasport seorang (latar belakang biru atau putih)",
+      "Jika berkaitan: rekod pergerakan keluar masuk Imigresen, sijil perceraian atau kematian, surat pengesahan nama, surat pengesahan agama",
+      "Dokumen yang bukan dalam bahasa Melayu atau Inggeris memerlukan terjemahan bertauliah"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "Pendaftaran semula"
+      },
+      {
+       "amount": "RM100 (tahun pertama) + RM50 setahun selepas itu",
+       "label": "Penalti lewat"
+      }
+     ],
+     "title": "Daftar semula perkahwinan yang dibuat di luar negara (bukan Islam)",
+     "when": {
+      "deadline": "Dalam tempoh 6 bulan dari tarikh perkahwinan di luar negara (atau, menurut Soalan Lazim JPN, dalam tempoh 6 bulan selepas tiba di Malaysia)",
+      "if_late": "Penalti: RM100 bagi tahun pertama lewat, ditambah RM50 bagi setiap tahun berikutnya atau sebahagian daripada tahun.",
+      "trigger": "Warganegara Malaysia berkahwin di bawah undang-undang negara asing (wajib di bawah seksyen 31, Akta 164)"
+     },
+     "where_how": "Hadir sendiri ke pejabat JPN atau perwakilan Malaysia di luar negara."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN），或马来西亚驻外使领馆",
+     "documents": [
+      "表格 JPN.KC06（只限正本）",
+      "MyKad（正本及副本）",
+      "显示在马来西亚及海外出入境日期的有效护照（正本及副本）",
+      "外国结婚证书（正本及副本）——须先由该国驻马来西亚大使馆认证，再由外交部 Wisma Putra（布城、古晋或亚庇）认证",
+      "出生证明书（正本及副本）",
+      "每人一张护照尺寸照片（蓝色或白色背景）",
+      "如适用：移民局出入境记录、离婚或死亡证明书、姓名确认信、宗教确认信",
+      "非马来文或英文的文件需经认证翻译"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "重新注册"
+      },
+      {
+       "amount": "RM100（第一年）+ 之后每年 RM50",
+       "label": "逾期罚款"
+      }
+     ],
+     "title": "重新注册在海外缔结的婚姻（非穆斯林）",
+     "when": {
+      "deadline": "在海外结婚后 6 个月内（或根据国民登记局常见问题，在抵达马来西亚后 6 个月内）",
+      "if_late": "罚款：逾期第一年 RM100，之后每年或不足一年加 RM50。",
+      "trigger": "马来西亚公民根据外国法律结婚（根据第 164 号法令第 31 条，必须重新注册）"
+     },
+     "where_how": "亲自前往国民登记局办事处或马来西亚驻外使领馆办理。"
+    }
+   },
    "id": "marriage-overseas-reregister",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1354,6 +2792,50 @@
      "label": "Registration"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN) + Penolong Pendaftar Perkahwinan (PPP) yang dilantik",
+     "documents": [
+      "Borang JPN.KC01F dengan akuan berkanun yang dibuat di hadapan Pesuruhjaya Sumpah / JP / majistret (asal sahaja)",
+      "MyKad setiap pasangan (asal)",
+      "Satu gambar berwarna saiz pasport seorang (latar belakang biru atau putih)",
+      "Jika berkaitan: sijil perceraian atau kematian (asal dan salinan); surat kebenaran berkahwin polis/angkatan tentera"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "Pendaftaran"
+      }
+     ],
+     "title": "Daftar perkahwinan anda di kuil, gereja atau persatuan keagamaan",
+     "when": {
+      "deadline": "Permohonan sah selama 6 bulan dari tarikh diterima",
+      "trigger": "Pasangan bukan Islam mahukan upacara keagamaan yang juga merupakan pendaftaran yang sah di sisi undang-undang"
+     },
+     "where_how": "Hanya di kuil, gereja atau persatuan yang mempunyai Penolong Pendaftar Perkahwinan yang dilantik oleh JPN (semak senarai di semakanppp.jpn.gov.my/carianppp). Salah seorang pasangan mesti menganut agama/adat tempat tersebut. Hanya pasangan yang KEDUA-DUANYA warganegara Malaysia boleh menggunakan cara ini. Kedua-duanya mesti pergi ke JPN bersama-sama terlebih dahulu untuk mengesahkan status perkahwinan, dan membayar di kaunter perkahwinan JPN (resit dikeluarkan atas nama pengantin lelaki)."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）+ 获委任的助理婚姻注册官（PPP）",
+     "documents": [
+      "表格 JPN.KC01F，连同在宣誓官 / 太平局绅 / 推事面前作出的法定声明（只限正本）",
+      "双方的 MyKad（正本）",
+      "每人一张护照尺寸彩色照片（蓝色或白色背景）",
+      "如适用：离婚或死亡证明书（正本及副本）；警察/武装部队的结婚批准信"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "注册"
+      }
+     ],
+     "title": "在寺庙、教堂或宗教团体注册结婚",
+     "when": {
+      "deadline": "申请自收件日起 6 个月内有效",
+      "trigger": "非穆斯林情侣想举行同时具有法律效力的宗教婚礼"
+     },
+     "where_how": "只能在国民登记局已委任助理婚姻注册官的寺庙、教堂或团体办理（可在 semakanppp.jpn.gov.my/carianppp 查询名单）。其中一方必须信奉该处的宗教/习俗。只有双方都是马来西亚公民的情侣才可使用此途径。双方须先一同到国民登记局核实婚姻状况，并在国民登记局结婚柜台付款（收据以新郎名义发出）。"
+    }
+   },
    "id": "marriage-temple-church",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1404,6 +2886,62 @@
      "label": "Maternity leave"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Perkhidmatan Awam (JPA) — Pekeliling Perkhidmatan Sumber Manusia, Ceraian SR.5.4.1 dan SR.5.7.1",
+     "documents": [
+      "Borang cuti bersalin, Lampiran SR.5.4.1(B)",
+      "Surat daripada pengamal perubatan berdaftar (kerajaan atau swasta, di Malaysia atau luar negara) yang mengesahkan jangkaan atau tarikh sebenar bersalin",
+      "Suami yang mengambil cuti isteri bersalin: salinan sijil bersalin isteri anda"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma (gaji penuh dalam kelayakan anda)",
+       "label": "Cuti bersalin"
+      }
+     ],
+     "notes": [
+      "Mulai 1 Januari 2027, kelayakan cuti bersalin bergaji penuh ialah 490 hari sepanjang perkhidmatan anda (menggantikan Pekeliling Perkhidmatan Bil. 5/2017, yang menetapkan 360 hari). Jika baki cuti bersalin bergaji penuh anda kurang daripada 60 hari, bakinya diambil daripada cuti rehat dan kemudian cuti bersalin tanpa gaji (guru dalam penggal: sehingga 14 hari separuh gaji dahulu).",
+      "Kelahiran selepas sekurang-kurangnya 22 minggu kehamilan, hidup atau mati, layak jika pengamal perubatan berdaftar mengeluarkan sijil bersalin.",
+      "Suami: cuti Isteri Bersalin adalah sebahagian daripada Cuti Tanpa Rekod Kelompok — 1 hingga 20 hari setahun kalendar yang dikongsi dengan tujuan CTR lain, bermula pada hari kelahiran, terhad kepada 5 kali sepanjang perkhidmatan (mulai 1 Disember 2024).",
+      "Cuti Menjaga Anak (tanpa gaji) boleh diambil selepas cuti bersalin — sehingga 5 tahun sepanjang perkhidmatan bagi wanita; sehingga 1 tahun, atau sehingga anak berumur 5 tahun, bagi lelaki dan wanita (SR.5.2.2, mulai 1 Disember 2024).",
+      "Perkhidmatan negeri, badan berkanun dan pihak berkuasa tempatan menggunakan peraturan ini hanya jika mereka menerima pakainya."
+     ],
+     "title": "Cuti bersalin dan cuti isteri bersalin (penjawat awam persekutuan)",
+     "when": {
+      "deadline": "Mohon kepada Ketua Jabatan anda dengan surat daripada pengamal perubatan berdaftar yang mengesahkan jangkaan tarikh bersalin. Cuti bersalin bermula pada hari anda bersalin, atau — jika anda pilih — pada bila-bila masa dalam tempoh 14 hari sebelum jangkaan tarikh bersalin.",
+      "trigger": "Anda penjawat awam persekutuan (tetap, sementara atau kontrak) dan anda atau isteri anda sedang hamil"
+     },
+     "where_how": "Hantar borang cuti bersalin (Lampiran SR.5.4.1(B)) kepada Ketua Jabatan anda. Anda memilih tempoh 60 hingga 98 hari bagi setiap kali bersalin (60 hari ialah minimum wajib). Untuk kembali sebelum 60 hari, anda boleh memendekkannya kepada tidak kurang daripada 42 hari dengan pengesahan pengamal perubatan berdaftar bahawa anda sihat. Setelah diluluskan, tempoh itu tidak boleh diubah selain itu. Cuti ini termasuk hujung minggu dan cuti umum."
+    },
+    "zh": {
+     "agency": "公共服务局（JPA）——人力资源服务通令（Pekeliling Perkhidmatan Sumber Manusia）第 SR.5.4.1 及 SR.5.7.1 节",
+     "documents": [
+      "产假表格 Lampiran SR.5.4.1(B)",
+      "注册医生（政府或私人，在马来西亚或海外）确认预产期或实际分娩日期的信函",
+      "丈夫申请妻子分娩假：妻子的分娩证明书副本"
+     ],
+     "fees": [
+      {
+       "amount": "免费（在你应享的假期内领全薪）",
+       "label": "产假"
+      }
+     ],
+     "notes": [
+      "自 2027 年 1 月 1 日起，全薪产假的应享天数为整个服务期 490 天（取代第 5/2017 号服务通令，该通令规定为 360 天）。如你剩余的全薪产假少于 60 天，不足部分先以年假补足，然后为无薪产假（学期中的教师：先有最多 14 天半薪）。",
+      "怀孕至少 22 周后分娩，不论活产或死产，只要注册医生发出分娩证明书即符合资格。",
+      "丈夫：妻子分娩假（Isteri Bersalin）属于集体无记录假（Cuti Tanpa Rekod Kelompok）的一部分——每历年 1 至 20 天，与其他 CTR 用途共用，从分娩当天开始，整个服务期限 5 次（自 2024 年 12 月 1 日起）。",
+      "育儿假（Cuti Menjaga Anak，无薪）可在产假后接着申请——女性整个服务期最多 5 年；男性和女性最多 1 年，或至孩子满 5 岁（SR.5.2.2，自 2024 年 12 月 1 日起）。",
+      "州政府部门、法定机构及地方政府只有在采纳这些规定时才适用。"
+     ],
+     "title": "产假及妻子分娩假（联邦公务员）",
+     "when": {
+      "deadline": "向部门主管申请，并附上注册医生确认预产期的信函。产假从你分娩当天开始，或——如你选择——在预产期前 14 天内任何时候开始。",
+      "trigger": "你是联邦公务员（长期、临时或合约），而你或你的妻子已怀孕"
+     },
+     "where_how": "向部门主管提交产假表格（Lampiran SR.5.4.1(B)）。每次分娩你可选择 60 至 98 天的假期（60 天为强制最低天数）。如要在 60 天前复工，可在注册医生确认你身体健康的情况下，缩短至不少于 42 天。一经批准，假期不可另作更改。假期包括周末及公共假期。"
+    }
+   },
    "id": "maternity-leave-civil-servant",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1464,6 +3002,58 @@
      "label": "Maternity leave"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Akta Kerja 1955 (Akta 265), seksyen 37 hingga 41A",
+     "documents": [
+      "Notis bertulis kepada majikan anda tentang jangkaan bersalin dan tarikh mula cuti anda",
+      "Untuk kembali awal: sijil layak bekerja daripada pengamal perubatan berdaftar"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma (cuti bergaji)",
+       "label": "Cuti bersalin"
+      }
+     ],
+     "notes": [
+      "Tiada elaun bersalin (tetapi masih ada cuti bersalin) jika anda sudah mempunyai 5 orang anak atau lebih yang masih hidup semasa bersalin.",
+      "Majikan melakukan kesalahan jika memberhentikan anda semasa anda hamil atau sakit akibat kehamilan, kecuali kerana pelanggaran kontrak dengan sengaja, salah laku atau penutupan perniagaan — atau memberhentikan anda semasa anda bercuti bersalin.",
+      "Akta Kerja meliputi Semenanjung Malaysia dan Labuan. Sabah dan Sarawak mempunyai Ordinan Buruh sendiri (tidak diliputi di sini)."
+     ],
+     "title": "Cuti bersalin (pekerja sektor swasta, Semenanjung Malaysia dan Labuan)",
+     "when": {
+      "deadline": "Beritahu majikan anda dalam tempoh 60 hari sebelum jangkaan bersalin, dengan tarikh anda merancang untuk memulakan cuti. Cuti boleh bermula tidak lebih awal daripada 30 hari sebelum bersalin dan tidak lewat daripada sehari selepasnya.",
+      "if_late": "Jika anda memulakan cuti tanpa memberitahu majikan, elaun bersalin anda mungkin digantung sehingga anda berbuat demikian. Jika anda berhenti kerja dengan mengetahui anda akan bersalin dalam tempoh 4 bulan, beritahu majikan sebelum anda pergi atau anda kehilangan elaun daripada majikan itu. Hari anda berhenti kerja lebih awal daripada 30 hari sebelum bersalin bukan cuti bersalin.",
+      "trigger": "Anda pekerja wanita dan sedang hamil (bersalin selepas sekurang-kurangnya 22 minggu kehamilan)"
+     },
+     "where_how": "Beritahu majikan anda secara bertulis. Anda berhak mendapat sekurang-kurangnya 98 hari cuti bersalin berturut-turut bagi setiap kali bersalin (mulai 1 Januari 2023). Anda mendapat elaun bersalin pada kadar gaji biasa anda (atau kadar yang ditetapkan oleh Menteri, yang mana lebih tinggi) jika anda bekerja dengan majikan sekurang-kurangnya 90 hari dalam tempoh 9 bulan sebelum bersalin dan pada bila-bila masa dalam tempoh 4 bulan sebelumnya. Pekerja bergaji bulanan terus menerima gaji. Anda boleh kembali bekerja lebih awal hanya jika anda memintanya, majikan bersetuju dan doktor berdaftar memperakui anda sihat — majikan tidak boleh mengarahkan anda kembali."
+    },
+    "zh": {
+     "agency": "马来西亚半岛劳工局（JTKSM）——《1955 年雇佣法令》（第 265 号法令）第 37 至 41A 条",
+     "documents": [
+      "书面通知雇主预产期及你开始休假的日期",
+      "提早复工：注册医生发出的适合工作证明"
+     ],
+     "fees": [
+      {
+       "amount": "免费（有薪假期）",
+       "label": "产假"
+      }
+     ],
+     "notes": [
+      "如分娩时你已有 5 名或以上在世子女，则没有产假津贴（但仍有产假）。",
+      "雇主在你怀孕期间或因怀孕生病期间解雇你，属于违法，除非是因故意违约、行为不检或业务结束——在你休产假期间解雇你同样违法。",
+      "《雇佣法令》适用于马来西亚半岛及纳闽。沙巴和砂拉越有各自的劳工条例（本网站未涵盖）。"
+     ],
+     "title": "产假（私人界雇员，马来西亚半岛及纳闽）",
+     "when": {
+      "deadline": "在预产期前 60 天内通知雇主，并告知你计划开始休假的日期。产假最早可在分娩前 30 天开始，最迟在分娩后一天开始。",
+      "if_late": "如果你在没有通知雇主的情况下开始休假，你的产假津贴可能会被暂停，直到你通知为止。如果你知道自己将在 4 个月内分娩而离职，须在离职前通知雇主，否则会失去该雇主的津贴。在分娩前超过 30 天就停止工作的日子，不算产假。",
+      "trigger": "你是女性雇员并已怀孕（怀孕至少 22 周后分娩）"
+     },
+     "where_how": "以书面通知雇主。每次分娩你可享有至少 98 天连续产假（自 2023 年 1 月 1 日起）。如果你在分娩前 9 个月内为雇主工作至少 90 天，并在分娩前 4 个月内任何时候受雇，你可按日常工资率（或部长规定的工资率，以较高者为准）获得产假津贴。月薪雇员照常领取薪金。只有在你提出要求、雇主同意，且注册医生证明你适合工作时，你才可以提早复工——雇主不能命令你回来上班。"
+    }
+   },
    "id": "maternity-leave-private",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1529,6 +3119,68 @@
      "label": "Registration"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "documents": [
+      "Dengan kebenaran JAWI: MyKad suami dan isteri (salinan)",
+      "Muka hadapan pasport kedua-duanya, dengan tarikh keluar dan masuk bagi perjalanan untuk bernikah (salinan)",
+      "Mualaf: surat akuan atau kad memeluk Islam (salinan)",
+      "Surat kebenaran berkahwin JAWI (salinan)",
+      "Sijil nikah dalam bahasa tempatan, disahkan oleh kedutaan Malaysia di negara tersebut atau kedutaan negara tersebut di Malaysia, dan oleh Bahagian Konsular, Wisma Putra, Putrajaya (asal dan salinan)",
+      "Surat pemberitahuan perkahwinan daripada kedutaan atau konsulat Malaysia di negara tempat nikah",
+      "Terjemahan sijil nikah oleh badan yang diiktiraf jika ia bukan dalam bahasa Melayu atau Inggeris (salinan)",
+      "Bernikah di Indonesia: Akta Nikah Model N (salinan)",
+      "Balu atau duda: sijil kematian bekas pasangan (salinan); janda/duda cerai: sijil cerai (salinan)",
+      "Bernikah dengan wali hakim: surat kebenaran bernikah menggunakan wali hakim (salinan)",
+      "Satu gambar bercetak semasa akad nikah yang jelas menunjukkan pasangan, wali, saksi dan orang yang menjalankan akad nikah",
+      "Tanpa kebenaran JAWI: MyKad atau pasport kedua-duanya (asal dan salinan), perintah pendaftaran Mahkamah Syariah, salinan sijil nikah luar negara, sijil cerai asal jika pernah bercerai, dan maklumat Pegawai Penguatkuasa (Borang 5) daripada Bahagian Penguatkuasaan JAWI"
+     ],
+     "fees": [
+      {
+       "amount": "Tidak dinyatakan dalam halaman JAWI — tanya JAWI",
+       "label": "Pendaftaran"
+      }
+     ],
+     "title": "Daftar perkahwinan orang Islam yang dibuat di luar negara (Wilayah Persekutuan)",
+     "when": {
+      "deadline": "Dengan kebenaran berkahwin JAWI terlebih dahulu, daftar dalam tempoh 6 bulan dari tarikh nikah.",
+      "if_late": "Nikah di luar negara tanpa kebenaran JAWI melalui Mahkamah Syariah terlebih dahulu: bahagian perkahwinan JAWI menghantar laporan kepada Mahkamah Syariah dan Bahagian Penguatkuasaan JAWI, anda memberi keterangan kepada Penguatkuasaan tentang perkahwinan yang bertentangan dengan Akta 303, Mahkamah Syariah mengesahkan perkahwinan, dan kemudian anda membawa perintah mahkamah ke JAWI untuk didaftarkan.",
+      "trigger": "Pasangan di bawah bidang kuasa JAWI bernikah di luar Malaysia"
+     },
+     "where_how": "Pergi ke Bahagian Perkahwinan dan Pembangunan Keluarga JAWI (Kompleks Pusat Islam, Jalan Perdana, Kuala Lumpur) dan isi Borang Permohonan Pendaftaran Nikah Luar Negara. Kedua-dua suami isteri kemudian hadir bersama pada tarikh yang diberikan untuk soal siasat, bacaan ta'liq dan pendaftaran. Tanpa kebenaran terlebih dahulu, mulakan dengan borang 4P (Perintah Pengesahan Pendaftaran Perkahwinan) di JAWI."
+    },
+    "zh": {
+     "agency": "联邦直辖区伊斯兰宗教局（Jabatan Agama Islam Wilayah Persekutuan，JAWI）婚姻与家庭发展组（Bahagian Perkahwinan dan Pembangunan Keluarga）",
+     "documents": [
+      "已获 JAWI 批准：丈夫和妻子的 MyKad（副本）",
+      "双方护照首页，以及为结婚出行的出入境日期（副本）",
+      "新教徒（Mualaf）：皈依伊斯兰教的声明信或卡（副本）",
+      "JAWI 结婚批准信（副本）",
+      "以当地语言发出的结婚证书，须经马来西亚驻该国大使馆或该国驻马来西亚大使馆认证，并经布城外交部 Wisma Putra 领事组认证（正本及副本）",
+      "婚礼举行国的马来西亚大使馆或领事馆发出的结婚通知信",
+      "如结婚证书非马来文或英文，需由认可机构翻译（副本）",
+      "在印度尼西亚结婚：Akta Nikah Model N（副本）",
+      "丧偶者：前配偶的死亡证明书（副本）；离婚者：离婚证书（副本）",
+      "以 wali hakim（官方监护人）证婚：使用 wali hakim 结婚的批准信（副本）",
+      "一张婚礼（akad nikah）的冲印照片，清楚显示新人、wali（女方监护人）、证人及证婚人",
+      "未获 JAWI 批准：双方的 MyKad 或护照（正本及副本）、伊斯兰法院的注册命令、外国结婚证书副本、曾离婚者的离婚证书正本，以及 JAWI 执法组执法官员的资料（Borang 5）"
+     ],
+     "fees": [
+      {
+       "amount": "JAWI 网页未列明——请向 JAWI 询问",
+       "label": "注册"
+      }
+     ],
+     "title": "注册在海外缔结的穆斯林婚姻（联邦直辖区）",
+     "when": {
+      "deadline": "如事先已获 JAWI 结婚批准，须在婚礼日期起 6 个月内注册。",
+      "if_late": "未经 JAWI 批准在海外举行的婚礼须先经伊斯兰法院处理：JAWI 婚姻组会向伊斯兰法院及 JAWI 执法组提交报告，你须就违反第 303 号法令的婚姻向执法组作出口供，伊斯兰法院确认婚姻后，你再将法院命令带到 JAWI 办理注册。",
+      "trigger": "受联邦直辖区宗教局（JAWI）管辖的情侣在马来西亚境外举行婚礼（nikah）"
+     },
+     "where_how": "前往 JAWI 婚姻与家庭发展组（吉隆坡 Jalan Perdana 的 Kompleks Pusat Islam），填写海外婚姻注册申请表格（Borang Permohonan Pendaftaran Nikah Luar Negara）。之后夫妻双方须在指定日期一同出席，接受询问、宣读 ta'liq 并完成注册。如事先没有获得批准，请先在 JAWI 填写表格 4P（Perintah Pengesahan Pendaftaran Perkahwinan）。"
+    }
+   },
    "id": "muslim-marriage-overseas-wp",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1600,6 +3252,94 @@
      "label": "Permission to marry outside the kariah"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Agama Islam Selangor (JAIS), melalui Pejabat Agama Islam Daerah (PAID)",
+     "documents": [
+      "Borang Permohonan Kebenaran Berkahwin (2 salinan)",
+      "MyKad anda (asal dan 2 salinan) dan MyKad atau pasport pasangan anda (2 salinan)",
+      "Sijil kelahiran jika anda tiada MyKad — warganegara Malaysia sahaja (asal dan 2 salinan)",
+      "Borang permohonan saringan HIV pra-perkahwinan, Kementerian Kesihatan (2 asal) — ujian di klinik atau hospital kerajaan",
+      "Sijil kursus pra-perkahwinan (KPPI, modul MBKPI) (asal dan 1 salinan), kecuali dikecualikan",
+      "Pengantin perempuan: MyKad wali (2 salinan); sijil nikah ibu bapa atau sijil cerai yang menunjukkan tarikh nikah (1 salinan); borang wali (wakalah wali jika berkaitan, tertib susunan wali); jika berkaitan, sijil kematian bapa atau datuk, atau wali mujbir (1 salinan)",
+      "Jika berkaitan: surat atau kad memeluk Islam, dan pendaftaran dengan majlis agama negeri jika memeluk Islam di luar negara (asal dan 1 salinan); kebenaran majikan (polis atau angkatan tentera); pengesahan permastautinan jika alamat MyKad anda di luar daerah atau negeri; kebenaran Mahkamah Syariah bagi pemohon bawah umur",
+      "Gambar saiz pasport berlatar belakang putih (1)"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "Kebenaran berkahwin, dalam kariah (warganegara, atau salah seorang pasangan warganegara)"
+      },
+      {
+       "amount": "RM40",
+       "label": "Kebenaran berkahwin, dalam kariah (bukan warganegara)"
+      },
+      {
+       "amount": "RM40 (warganegara, atau salah seorang pasangan warganegara); RM80 (bukan warganegara)",
+       "label": "Surat Perakuan Nikah"
+      },
+      {
+       "amount": "RM20 (warganegara, atau salah seorang pasangan warganegara); RM40 (bukan warganegara)",
+       "label": "Kebenaran berkahwin di luar kariah"
+      }
+     ],
+     "notes": [
+      "Saringan HIV mesti dibuat di klinik atau hospital kerajaan, di Malaysia atau di luar negara. Keputusan dari klinik swasta di luar negara hanya diterima jika tiada kemudahan kerajaan di sana yang menjalankan ujian itu.",
+      "Saringan HIV tidak diperlukan jika anda berkahwin semula dengan pasangan yang sama dalam tempoh 6 bulan selepas tamat iddah, atau dalam tempoh 6 bulan selepas mahkamah membubarkan perkahwinan.",
+      "Pemohon bawah umur menghadiri sesi kaunseling keluarga di PAID selepas mendapat kebenaran mahkamah.",
+      "Poligami: pergi ke PAID terlebih dahulu untuk mendapatkan surat iringan pendaftar, memohon ke Mahkamah Syariah, kemudian kembali ke PAID untuk kebenaran berkahwin."
+     ],
+     "title": "Mohon kebenaran berkahwin (orang Islam, Selangor)",
+     "when": {
+      "deadline": "Tidak dinyatakan — mohon sebelum akad nikah. Keputusan saringan HIV sah selama 6 bulan dari tarikh ujian hingga tarikh akad nikah; ulang ujian jika telah tamat tempoh.",
+      "trigger": "Pasangan Islam merancang untuk berkahwin di Selangor"
+     },
+     "where_how": "Isi permohonan dalam talian di sppim.gov.my, kemudian cetak borang: Permohonan Kebenaran Berkahwin (2 salinan), borang saringan HIV, Akuan Pengesahan Permastautinan (jika berkaitan — pemohon Selangor perlu bermastautin sekurang-kurangnya 6 bulan), Pengesahan Tempat Tinggal, borang wali bagi pemohon perempuan, dan senarai semak. Dapatkan pengesahan borang daripada pendaftar perkahwinan (PPP / PNCR / PPNCR) di kariah masjid anda, kemudian dapatkan kelulusan daripada PAID. Bawa dokumen asal ke PAID. Hanya permohonan yang lengkap akan diproses."
+    },
+    "zh": {
+     "agency": "雪兰莪伊斯兰宗教局（Jabatan Agama Islam Selangor，JAIS），经由县伊斯兰宗教办事处（Pejabat Agama Islam Daerah，PAID）",
+     "documents": [
+      "结婚许可申请表（Permohonan Kebenaran Berkahwin，2 份）",
+      "你的 MyKad（正本及 2 份副本），以及伴侣的 MyKad 或护照（2 份副本）",
+      "如没有 MyKad，需出生证明书——只限马来西亚公民（正本及 2 份副本）",
+      "卫生部婚前 HIV 筛检申请表（2 份正本）——须在政府诊所或医院检测",
+      "婚前课程（KPPI，MBKPI 单元）证书（正本及 1 份副本），获豁免者除外",
+      "新娘：wali 的 MyKad（2 份副本）；显示结婚日期的父母结婚证书或离婚证书（1 份副本）；wali 表格（如适用则包括 wakalah wali、tertib susunan wali）；如适用，父亲或祖父、或 wali mujbir 的死亡证明书（1 份副本）",
+      "如适用：皈依伊斯兰教的信函或卡，以及在海外皈依者向州宗教理事会的注册（正本及 1 份副本）；雇主批准（警察或武装部队）；如 MyKad 地址在本县或本州以外，需居住确认书；未成年申请人需伊斯兰法院的批准",
+      "白色背景护照尺寸照片（1 张）"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "结婚许可，教区内（公民，或其中一方为公民）"
+      },
+      {
+       "amount": "RM40",
+       "label": "结婚许可，教区内（非公民）"
+      },
+      {
+       "amount": "RM40（公民，或其中一方为公民）；RM80（非公民）",
+       "label": "结婚证书（Surat Perakuan Nikah）"
+      },
+      {
+       "amount": "RM20（公民，或其中一方为公民）；RM40（非公民）",
+       "label": "在教区外结婚的许可"
+      }
+     ],
+     "notes": [
+      "HIV 筛检必须在马来西亚或海外的政府诊所或医院进行。只有在当地没有政府机构提供该检测时，才接受海外私人诊所的结果。",
+      "如在 iddah（守制期）结束后 6 个月内，或法庭解除婚姻后 6 个月内，与同一伴侣复婚，则无需 HIV 筛检。",
+      "未成年申请人在取得法院批准后，须到 PAID 参加家庭辅导课程。",
+      "多妻：先到 PAID 取得注册官的附函，向伊斯兰法院申请，然后再回到 PAID 申请结婚许可。"
+     ],
+     "title": "申请结婚许可（穆斯林，雪兰莪）",
+     "when": {
+      "deadline": "未列明——请在婚礼（akad nikah）前申请。HIV 筛检结果自检测日起至婚礼日期 6 个月内有效；如已过期，须重新检测。",
+      "trigger": "穆斯林情侣计划在雪兰莪结婚"
+     },
+     "where_how": "在 sppim.gov.my 网上填写申请，然后打印表格：结婚许可申请表（Permohonan Kebenaran Berkahwin，2 份）、HIV 筛检表格、居住确认书（Akuan Pengesahan Permastautinan，如适用——雪兰莪申请人须居住至少 6 个月）、住址确认书（Pengesahan Tempat Tinggal）、女方申请人的 wali（监护人）表格，以及核对清单。请所属清真寺教区（kariah）的婚姻注册官（PPP / PNCR / PPNCR）确认表格，再向 PAID 取得批准。携带文件正本前往 PAID。只处理齐全的申请。"
+    }
+   },
    "id": "muslim-marriage-permission-selangor",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1667,6 +3407,80 @@
      "label": "Marriage certificate (Surat Perakuan Nikah)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "documents": [
+      "Borang 1, dua salinan, disahkan oleh jurunikah kariah",
+      "Pengantin perempuan: dua salinan MyKad (bukan warganegara: dua salinan pasport atau visa yang sah)",
+      "Wali: dua salinan MyKad (bukan warganegara: dua salinan dokumen pengenalan lain)",
+      "Sijil kursus pra-perkahwinan (asal dan salinan), kecuali dikecualikan",
+      "Pengesahan saringan HIV daripada hospital atau klinik kerajaan Malaysia — klinik swasta tidak diterima",
+      "Sijil nikah ibu bapa, atau sijil cerai mereka yang menunjukkan tarikh nikah, atau akuan berkanun tentang tarikh nikah ibu bapa yang diikrarkan di hadapan Pesuruhjaya Sumpah beragama Islam",
+      "Jika berkaitan: bukti bermastautin di Wilayah Persekutuan (jika alamat MyKad di tempat lain); kad atau surat memeluk Islam (mualaf); kebenaran hakim Syarie (bawah umur, atau berkahwin dengan wali hakim); surat kebenaran pengantin lelaki jika dia tinggal di Wilayah Persekutuan yang lain; sijil cerai asal; sijil kematian bekas isteri dan sijil nikah dengannya; surat tiada halangan daripada kedutaan dan pengesahan pas Imigresen (bukan warganegara); borang KAGAT BAT D 193 (angkatan tentera) atau kebenaran PDRM (polis)"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "Kebenaran berkahwin, dalam kariah"
+      },
+      {
+       "amount": "RM5",
+       "label": "Kebenaran berkahwin di luar kariah"
+      },
+      {
+       "amount": "RM20",
+       "label": "Surat Perakuan Nikah"
+      }
+     ],
+     "notes": [
+      "Surat Perakuan Nikah siap di JAWI 14 hari bekerja selepas akad nikah.",
+      "Fi diambil daripada panduan permohonan dalam talian SPPIM yang diterbitkan oleh JAIS, yang menyenaraikan kadar bagi setiap negeri yang menggunakan SPPIM; halaman JAWI sendiri tidak menyatakannya."
+     ],
+     "title": "Mohon kebenaran berkahwin (orang Islam, Wilayah Persekutuan)",
+     "when": {
+      "deadline": "Tidak dinyatakan — mohon sebelum akad nikah. Piagam pelanggan JAWI menyatakan kebenaran dikeluarkan pada hari yang sama permohonan diterima.",
+      "trigger": "Pasangan Islam merancang untuk berkahwin di mana pengantin perempuan tinggal di Wilayah Persekutuan dan akad nikah diadakan di sana"
+     },
+     "where_how": "Anda mesti telah tinggal di Wilayah Persekutuan sekurang-kurangnya 90 hari. Mohon dalam talian di www.sppim.gov.my. Pengantin perempuan mengisi dua salinan Borang 1 (Permohonan Untuk Kebenaran Berkahwin) dan pergi bersama walinya kepada penolong pendaftar perkahwinan (jurunikah) kariah tempat tinggalnya untuk mengesahkan Borang 1, kemudian menghantarnya bersama dokumen dan kebenaran pengantin lelaki ke bahagian perkahwinan JAWI. Pengantin lelaki dari negeri lain mendapatkan kebenaran berkahwin daripada jabatan agama negeri tempat dia tinggal."
+    },
+    "zh": {
+     "agency": "联邦直辖区伊斯兰宗教局（JAWI）婚姻与家庭发展组（Bahagian Perkahwinan dan Pembangunan Keluarga）",
+     "documents": [
+      "Borang 1 两份，经教区 jurunikah 确认",
+      "新娘：MyKad 副本两份（非公民：有效护照或签证副本两份）",
+      "Wali：MyKad 副本两份（非公民：其他身份证明文件副本两份）",
+      "婚前课程证书（正本及副本），获豁免者除外",
+      "马来西亚政府医院或诊所发出的 HIV 筛检确认——不接受私人诊所",
+      "父母的结婚证书，或显示结婚日期的父母离婚证书，或在穆斯林宣誓官面前就父母结婚日期作出的法定声明",
+      "如适用：在联邦直辖区居住的证明（如 MyKad 地址在别处）；皈依卡或信函（mualaf）；伊斯兰法官的批准（未成年，或以 wali hakim 结婚）；如新郎住在另一个联邦直辖区，需新郎的许可信；离婚证书正本；前妻的死亡证明书及与她的结婚证书；大使馆的无婚姻障碍信及移民局准证确认（非公民）；KAGAT 表格 BAT D 193（武装部队）或警方 PDRM 批准（警察）"
+     ],
+     "fees": [
+      {
+       "amount": "RM5",
+       "label": "结婚许可，教区内"
+      },
+      {
+       "amount": "RM5",
+       "label": "在教区外结婚的许可"
+      },
+      {
+       "amount": "RM20",
+       "label": "结婚证书（Surat Perakuan Nikah）"
+      }
+     ],
+     "notes": [
+      "结婚证书（Surat Perakuan Nikah）在婚礼后 14 个工作日可在 JAWI 领取。",
+      "费用取自 JAIS 发布的 SPPIM 网上申请指南，其中列出使用 SPPIM 的各州收费；JAWI 本身的网页没有列明。"
+     ],
+     "title": "申请结婚许可（穆斯林，联邦直辖区）",
+     "when": {
+      "deadline": "未列明——请在婚礼前申请。JAWI 的客户宪章表明，许可会在收到申请当天发出。",
+      "trigger": "穆斯林情侣计划结婚，新娘住在联邦直辖区，并在当地举行婚礼（akad nikah）"
+     },
+     "where_how": "你必须已在联邦直辖区居住至少 90 天。在 www.sppim.gov.my 网上申请。新娘填写两份 Borang 1（Permohonan Untuk Kebenaran Berkahwin），并与其 wali（监护人）一同前往居住地教区（kariah）的助理婚姻注册官（jurunikah）确认 Borang 1，然后连同文件及新郎的许可，提交给 JAWI 婚姻组。来自其他州的新郎，须向其居住州的宗教局取得结婚许可。"
+    }
+   },
    "id": "muslim-marriage-permission-wp",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1730,6 +3544,68 @@
      "label": "Copy of a lost KPPI certificate (from JAIS or the PAID)"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Agama Islam Selangor (JAIS)",
+     "documents": [
+      "Tiada disenaraikan oleh JAIS untuk pendaftaran — hubungi penganjur yang anda pilih"
+     ],
+     "fees": [
+      {
+       "amount": "RM100",
+       "label": "Yuran kursus (termasuk makan dan alat tulis)"
+      },
+      {
+       "amount": "RM10",
+       "label": "Salinan sijil KPPI yang hilang (daripada JAIS atau PAID)"
+      }
+     ],
+     "notes": [
+      "Dikecualikan: mereka yang pernah berkahwin; yang belum pernah berkahwin berumur 45 tahun ke atas; OKU (pekak atau bisu) atau sesiapa yang difikirkan sesuai oleh pendaftar; mualaf yang merupakan orang asal / pribumi; warganegara Malaysia yang tinggal dan melangsungkan akad nikah di luar negara; warga asing.",
+      "Rakyat Malaysia yang bekerja atau tinggal di luar negara tetapi berkahwin di Selangor mesti menghadiri kursus.",
+      "Sijil tiada tarikh luput. Selangor menerima sijil KPPI daripada penganjur mana-mana jabatan agama negeri.",
+      "Sijil kursus dalam talian bagi kursus yang dihadiri selepas 2 Januari 2023 tidak diterima di Selangor.",
+      "Yuran tidak dikembalikan, tetapi anda boleh menukar tarikh kursus dengan penganjur, atau memindahkan tempat anda kepada orang lain sekali.",
+      "Menghadiri kursus bukan kebenaran berkahwin — anda masih perlu memohon kebenaran secara berasingan."
+     ],
+     "title": "Hadiri kursus pra-perkahwinan (orang Islam, Selangor)",
+     "when": {
+      "deadline": "Sebelum memohon kebenaran berkahwin — sijil KPPI mesti dihantar bersama permohonan, dan anda tidak boleh berkahwin dahulu dan menghadiri kursus kemudian.",
+      "trigger": "Orang Islam yang belum pernah berkahwin merancang untuk berkahwin di Selangor"
+     },
+     "where_how": "Daftar dan bayar dalam talian dengan salah satu daripada 10 penganjur KPPI di Selangor: Bahagian Undang-Undang Keluarga JAIS di Shah Alam, atau Pejabat Agama Islam Daerah (PAID) Petaling, Klang, Hulu Langat, Sepang, Gombak, Kuala Langat, Kuala Selangor, Hulu Selangor atau Sabak Bernam. JAIS tidak memberi kuasa kepada syarikat swasta untuk menjalankan KPPI. Anda mesti menghadiri setiap modul untuk mendapat sijil."
+    },
+    "zh": {
+     "agency": "雪兰莪伊斯兰宗教局（JAIS）",
+     "documents": [
+      "JAIS 没有列出报名所需文件——请联系你所选的主办单位"
+     ],
+     "fees": [
+      {
+       "amount": "RM100",
+       "label": "课程费（包括膳食及文具）"
+      },
+      {
+       "amount": "RM10",
+       "label": "补发遗失的 KPPI 证书（向 JAIS 或 PAID 申请）"
+      }
+     ],
+     "notes": [
+      "获豁免者：曾结过婚的人；45 岁或以上从未结婚的人；OKU（聋哑）或注册官认为适合豁免的人；属原住民 / 土著的新教徒（mualaf）；在海外居住并在海外举行婚礼的马来西亚公民；外国公民。",
+      "在海外工作或居住、但在雪兰莪结婚的马来西亚人必须参加。",
+      "证书没有有效期限。雪兰莪接受任何州宗教局主办单位发出的 KPPI 证书。",
+      "2023 年 1 月 2 日之后参加的网上课程证书，雪兰莪不予接受。",
+      "课程费不退还，但你可以向主办单位更改课程日期，或将名额转让给他人一次。",
+      "参加课程不等于获得结婚许可——你仍须另外申请许可。"
+     ],
+     "title": "参加婚前课程（穆斯林，雪兰莪）",
+     "when": {
+      "deadline": "在申请结婚许可之前——KPPI 证书必须随申请一同提交，不能先结婚后补上课程。",
+      "trigger": "从未结婚的穆斯林计划在雪兰莪结婚"
+     },
+     "where_how": "在雪兰莪 10 个 KPPI 主办单位之一网上报名及付款：莎阿南的 JAIS 家庭法律组（Bahagian Undang-Undang Keluarga），或八打灵、巴生、乌鲁冷岳、雪邦、鹅唛、瓜拉冷岳、瓜拉雪兰莪、乌鲁雪兰莪或沙白安南的县伊斯兰宗教办事处（PAID）。JAIS 没有授权私人公司开办 KPPI。你必须出席所有单元才能获得证书。"
+    }
+   },
    "id": "muslim-premarriage-course-selangor",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -1796,6 +3672,70 @@
      "label": "12 years 30 days to 16 years"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang JPN.KP01 (dapatkan di kaunter JPN) yang lengkap diisi",
+      "Anak (asal): sijil kelahiran, atau sijil pengangkatan, sijil kewarganegaraan, pengesahan taraf kewarganegaraan, borang kewarganegaraan atau Lampiran A (JAKOA)",
+      "Pasport anak, jika anak tinggal di luar negara",
+      "Penganjur (asal): MyKad ibu, bapa atau penjaga; pasport asing jika penganjur bukan warganegara",
+      "Jika alamat anak berbeza daripada alamat penganjur: bukti alamat (bil utiliti, cukai taksiran, perjanjian sewa, surat daripada Penghulu/Ketua Kampung/ADUN/Ahli Parlimen/majikan, dsb.)"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Dalam tempoh 30 hari selepas berumur 12 tahun"
+      },
+      {
+       "amount": "RM10",
+       "label": "12 tahun 30 hari hingga 16 tahun"
+      }
+     ],
+     "title": "Mohon MyKad apabila anak anda berumur 12 tahun",
+     "when": {
+      "deadline": "Dalam tempoh 30 hari selepas hari lahir ke-12 (percuma)",
+      "if_late": "Dari umur 12 tahun 30 hari hingga 16 tahun: fi pemprosesan RM10. Jika anak mencapai 16 tahun tanpa pernah mempunyai MyKad, proses berasingan \"pendaftaran lewat kad pengenalan\" terpakai, dengan lebih banyak borang.",
+      "trigger": "Anak mencapai umur 12 tahun (wajib bagi warganegara di bawah Peraturan 3, Peraturan-Peraturan Pendaftaran Negara 1990)"
+     },
+     "where_how": "Anak pergi ke kaunter JPN bersama penganjur, membawa dokumen asal.",
+     "who_can_apply": [
+      "Anak berumur 12 hingga bawah 16 tahun, ditemani penganjur: ibu atau bapa, atau penjaga (datuk/nenek, ibu saudara, bapa saudara, kakak atau abang berumur lebih 21 tahun)",
+      "Penganjur lain memerlukan akuan berkanun serta surat pengesahan jagaan daripada JKM"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "填妥的表格 JPN.KP01（在国民登记局柜台索取）",
+      "孩子（正本）：出生证明书，或领养证书、公民证书、公民身份确认书、公民身份表格或 Lampiran A（JAKOA）",
+      "孩子的护照（如孩子住在海外）",
+      "担保人（正本）：母亲、父亲或监护人的 MyKad；如担保人不是公民，则需外国护照",
+      "如孩子的地址与担保人不同：地址证明（水电费账单、门牌税、租约，或 Penghulu/村长/州议员/国会议员/雇主的信函等）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "满 12 岁后 30 天内"
+      },
+      {
+       "amount": "RM10",
+       "label": "12 岁零 30 天至 16 岁"
+      }
+     ],
+     "title": "孩子满 12 岁时申请 MyKad",
+     "when": {
+      "deadline": "12 岁生日后 30 天内（免费）",
+      "if_late": "从 12 岁零 30 天至 16 岁：处理费 RM10。如果孩子到 16 岁仍从未拥有 MyKad，则须走另一项\"迟报身份证登记\"程序，所需表格多得多。",
+      "trigger": "孩子年满 12 岁（根据《1990 年国民登记条例》第 3 条，公民必须申请）"
+     },
+     "where_how": "孩子与一名担保人（penganjur）一同前往国民登记局柜台，携带文件正本。",
+     "who_can_apply": [
+      "12 岁至未满 16 岁的孩子，由担保人陪同：母亲或父亲，或监护人（祖父母/外祖父母、阿姨/姑姑、叔叔/舅舅、年满 21 岁的哥哥或姐姐）",
+      "其他担保人需要法定声明书，以及社会福利局（JKM）发出的监护确认信"
+     ]
+    }
+   },
    "id": "mykad-age-12",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1844,6 +3784,46 @@
      "label": "Citizen, if a new card is issued"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "MyKad (asal)",
+      "Bukti alamat (bil utiliti, cukai taksiran, perjanjian sewa atau resit sewa, perjanjian jual beli, surat daripada Penghulu/Ketua Kampung/ADUN/Ahli Parlimen/majikan, dsb.)"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "Warganegara, jika kad baharu dikeluarkan"
+      }
+     ],
+     "title": "Kemas kini alamat dalam MyKad anda",
+     "when": {
+      "deadline": "Selepas berpindah (tiada bilangan hari khusus dinyatakan)",
+      "trigger": "Anda berpindah ke rumah yang akan anda diami selama 90 hari atau lebih (Peraturan 15)"
+     },
+     "where_how": "Hadir sendiri ke mana-mana kaunter JPN. Mesti alamat rumah tetap di Malaysia — alamat tempat kerja, pejabat, organisasi atau Peti Surat tidak dibenarkan. Bawah 18 tahun: datang bersama ibu bapa atau penjaga."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "MyKad（正本）",
+      "地址证明（水电费账单、门牌税、租约或租金收据、买卖合约，或 Penghulu/村长/州议员/国会议员/雇主的信函等）"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "公民，如发出新卡"
+      }
+     ],
+     "title": "更新 MyKad 上的地址",
+     "when": {
+      "deadline": "搬家后（没有列明具体天数）",
+      "trigger": "你搬到一个将居住 90 天或以上的住所（第 15 条）"
+     },
+     "where_how": "亲自前往任何国民登记局柜台办理。必须是马来西亚的永久住家地址——不接受工作地点、办公室、机构或邮政信箱地址。未满 18 岁：须与父母或监护人一同前往。"
+    }
+   },
    "id": "mykad-change-address",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1892,6 +3872,52 @@
      "label": "Citizen"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Borang (dari kaunter JPN): JPN.KP01, akuan DL-1, pernyataan DL-2 oleh ibu bapa/penjaga, cabutan daftar sekolah DL-3, akuan DL-4 jika tidak pernah bersekolah, borang keluarga BMK.81 dan BMK.81A, RK-JPN-KP-PU-06-03 (hanya jika penganjur orang lain)",
+      "Pemohon (asal dan salinan): sijil kelahiran/pengangkatan/kewarganegaraan atau permit masuk; gambar penuh saiz poskad; pasport (wajib bagi pemegang permit masuk)",
+      "Penganjur (asal dan salinan): MyKad dan sijil kelahiran (atau pasport/sijil kewarganegaraan); sijil perkahwinan atau perceraian ibu bapa (bagi ibu bapa yang berkahwin pada atau selepas 1 Mac 1982)",
+      "Keluarga (asal dan salinan): dokumen pengenalan adik-beradik dan pasangan/anak-anak jika berkaitan; gambar pemohon bersama ibu bapa dan adik-beradik; sijil kematian jika berkaitan; gambar saiz pasport pemohon, ibu bapa dan adik-beradik ditampal pada BMK-81A",
+      "Bukti alamat"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "Warganegara"
+      }
+     ],
+     "title": "Pendaftaran lewat MyKad (16 tahun ke atas, tidak pernah memilikinya)",
+     "when": {
+      "deadline": "Mohon secepat mungkin",
+      "trigger": "Anda berumur 16 tahun ke atas, tidak pernah mempunyai kad pengenalan, dan tinggal di Malaysia antara umur 12 hingga 16 tahun"
+     },
+     "where_how": "Pergi ke kaunter JPN bersama penganjur (ibu, bapa, atau penjaga berumur lebih 21 tahun seperti datuk/nenek, ibu saudara, bapa saudara, adik-beradik yang lebih tua)."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "表格（在国民登记局柜台索取）：JPN.KP01、DL-1 声明书、父母/监护人的 DL-2 陈述书、DL-3 学校注册摘录、从未上学则需 DL-4 声明书、家庭表格 BMK.81 及 BMK.81A、RK-JPN-KP-PU-06-03（只在担保人为其他人时）",
+      "申请人（正本及副本）：出生/领养/公民证书或入境准证；一张明信片尺寸全身照；护照（入境准证持有人必须提供）",
+      "担保人（正本及副本）：MyKad 及出生证明书（或护照/公民证书）；父母的结婚或离婚证书（适用于 1982 年 3 月 1 日或之后结婚的父母）",
+      "家人（正本及副本）：兄弟姐妹及配偶/子女的身份证明文件（如适用）；申请人与父母及兄弟姐妹的合照；死亡证明书（如适用）；申请人、父母及兄弟姐妹的护照尺寸照片，贴在 BMK-81A 上",
+      "地址证明"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "公民"
+      }
+     ],
+     "title": "迟报 MyKad 登记（16 岁或以上，从未拥有）",
+     "when": {
+      "deadline": "请尽快申请",
+      "trigger": "你已满 16 岁、从未拥有身份证，并在 12 至 16 岁期间居住在马来西亚"
+     },
+     "where_how": "与一名担保人（母亲、父亲，或年满 21 岁的监护人，如祖父母、阿姨、叔叔、兄姐）一同前往国民登记局柜台。"
+    }
+   },
    "id": "mykad-late-registration",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1947,6 +3973,72 @@
      "label": "Third and later losses"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Laporan polis: diperlukan jika kad hilang akibat jenayah (setiap kali), dan wajib bagi kehilangan kali kedua dan seterusnya akibat kecuaian. Ia mesti menerangkan kejadian dan butiran kad yang hilang.",
+      "Untuk pengurangan fi sebagai miskin/papa kedana atau OKU: surat pengesahan atau kad kebajikan daripada JKM, atau surat daripada JAKOA, Penghulu, Ketua Kampung, Pejabat Daerah atau JKKK",
+      "Untuk mangsa bencana alam: surat pengesahan daripada JKM, Jabatan Bomba dan Penyelamat, Penghulu, Ketua Kampung, Pejabat Daerah atau JKKK",
+      "Bukti alamat, jika anda menukar alamat pada masa yang sama"
+     ],
+     "fees": [
+      {
+       "amount": "RM110 (RM10 permohonan + RM100 pemprosesan)",
+       "label": "Kehilangan pertama"
+      },
+      {
+       "amount": "RM310 (RM10 + RM300)",
+       "label": "Kehilangan kedua"
+      },
+      {
+       "amount": "RM1,010 (RM10 + RM1,000)",
+       "label": "Kehilangan ketiga dan seterusnya"
+      }
+     ],
+     "notes": [
+      "Tiada bayaran balik selepas penggantian diproses, walaupun kad lama dijumpai."
+     ],
+     "title": "Ganti MyKad yang hilang",
+     "when": {
+      "deadline": "Dengan segera",
+      "trigger": "MyKad anda hilang (Peraturan 13 — anda mesti memohon penggantian dengan segera)"
+     },
+     "where_how": "Di mana-mana kaunter JPN, atau dalam talian melalui \"Sistem Gantian MyKad\" di portal JPN (warganegara sahaja, dan hanya jika gambar dan butiran anda tidak berubah; bayaran dalam talian melalui kad kredit sahaja)."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "警方报案书：如因犯罪事件遗失（每次都需要），以及因疏忽而第二次及之后遗失时，都必须提供。报案书须说明事件经过及遗失卡的资料。",
+      "如以贫困/赤贫或 OKU（残障人士）身份申请费用减免：社会福利局（JKM）的确认信或福利卡，或 JAKOA、Penghulu、村长、县署或 JKKK 的信函",
+      "天灾灾民：JKM、消防与拯救局、Penghulu、村长、县署或 JKKK 的确认信",
+      "地址证明（如同时更改地址）"
+     ],
+     "fees": [
+      {
+       "amount": "RM110（申请费 RM10 + 处理费 RM100）",
+       "label": "第一次遗失"
+      },
+      {
+       "amount": "RM310（RM10 + RM300）",
+       "label": "第二次遗失"
+      },
+      {
+       "amount": "RM1,010（RM10 + RM1,000）",
+       "label": "第三次及之后遗失"
+      }
+     ],
+     "notes": [
+      "补发程序一经处理即不退款，即使找回旧卡也一样。"
+     ],
+     "title": "补办遗失的 MyKad",
+     "when": {
+      "deadline": "立即",
+      "trigger": "你的 MyKad 遗失了（第 13 条——你必须立即申请补发）"
+     },
+     "where_how": "在任何国民登记局柜台办理，或通过国民登记局网站的\"Sistem Gantian MyKad\"网上申请（只限公民，且你的照片与资料没有更改；网上付款只接受信用卡）。"
+    }
+   },
    "id": "mykad-lost",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -1998,6 +4090,46 @@
      "label": "Citizen"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "MyKad semasa anda (asal)",
+      "Jika anda juga menukar alamat, bukti alamat (bil utiliti, cukai taksiran, perjanjian sewa, dsb.)"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "Warganegara"
+      }
+     ],
+     "title": "Ganti MyKad anda selepas berumur 18 tahun (sebelum umur 25)",
+     "when": {
+      "deadline": "Bila-bila masa dari umur 18 tahun, selewat-lewatnya apabila anda mencapai umur 25 tahun",
+      "trigger": "Anda mencapai umur 18 tahun (Peraturan 18, Peraturan-Peraturan Pendaftaran Negara 1990)"
+     },
+     "where_how": "Hadir sendiri ke mana-mana kaunter JPN."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "你目前的 MyKad（正本）",
+      "如同时更改地址，需地址证明（水电费账单、门牌税、租约等）"
+     ],
+     "fees": [
+      {
+       "amount": "RM10",
+       "label": "公民"
+      }
+     ],
+     "title": "满 18 岁后更换 MyKad（25 岁前）",
+     "when": {
+      "deadline": "18 岁起随时可办，最迟在你满 25 岁时",
+      "trigger": "你年满 18 岁（《1990 年国民登记条例》第 18 条）"
+     },
+     "where_how": "亲自前往任何国民登记局柜台办理。"
+    }
+   },
    "id": "mykad-replace-age-18",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -2045,6 +4177,46 @@
      "label": "First application"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Pendaftaran Negara (JPN)",
+     "documents": [
+      "Sijil kelahiran asal anak (atau Borang W, atau Borang H bagi kelahiran di luar negara)",
+      "Kad pengenalan kedua-dua ibu bapa (asal dan salinan)"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma",
+       "label": "Permohonan pertama"
+      }
+     ],
+     "title": "MyKid (kad pengenalan cip untuk kanak-kanak bawah 12 tahun)",
+     "when": {
+      "deadline": "Tidak dinyatakan",
+      "trigger": "Anak anda warganegara Malaysia berumur bawah 12 tahun dan mempunyai sijil kelahiran"
+     },
+     "where_how": "Pergi ke mana-mana cawangan JPN dengan dokumen-dokumen berikut. MyKid ialah kad cip pintar yang memuatkan nama, nombor pendaftaran kelahiran, tarikh lahir dan alamat kanak-kanak; cip menyimpan data kelahiran (JPN), kesihatan dan pendidikan. Ia digunakan di klinik, hospital, sekolah dan agensi kerajaan."
+    },
+    "zh": {
+     "agency": "国民登记局（JPN）",
+     "documents": [
+      "孩子的出生证明书正本（或 Borang W；海外出生则为 Borang H）",
+      "父母双方的身份证（正本及副本）"
+     ],
+     "fees": [
+      {
+       "amount": "免费",
+       "label": "首次申请"
+      }
+     ],
+     "title": "MyKid（12 岁以下儿童的芯片身份卡）",
+     "when": {
+      "deadline": "未列明",
+      "trigger": "你的孩子是未满 12 岁的马来西亚公民，并已有出生证明书"
+     },
+     "where_how": "携带文件前往任何国民登记局分局办理。MyKid 是智能芯片卡，载有孩子的姓名、出生登记号码、出生日期及地址；芯片储存出生（国民登记局）、健康及教育资料。在诊所、医院、学校及政府机构使用。"
+    }
+   },
    "id": "mykid",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -2098,6 +4270,82 @@
      "label": "Certificate issued by the Registrar-General with Home Minister approval"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Bahagian Kewarganegaraan JPN, atau kedutaan/konsulat Malaysia di luar negara",
+     "documents": [
+      "Anak: sijil kelahiran atau cabutan terkini, diterjemahkan ke bahasa Melayu atau Inggeris oleh mahkamah, konsulat atau penterjemah awam; permit masuk, pasport atau dokumen perjalanan lain; 3 gambar saiz pasport terkini berlatar belakang biru; akuan berkanun jika berkaitan",
+      "Ibu bapa: sijil kelahiran atau cabutan terkini; MyKad (jika ada); pasport; sijil kewarganegaraan; dokumen perkahwinan",
+      "Semua salinan pada kertas A4"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "Fi pendaftaran permohonan"
+      },
+      {
+       "amount": "RM10",
+       "label": "Sijil yang dikeluarkan oleh kedutaan (jika diluluskan)"
+      },
+      {
+       "amount": "RM30",
+       "label": "Sijil yang dikeluarkan oleh Ketua Pengarah Pendaftaran dengan kelulusan Menteri Dalam Negeri"
+      }
+     ],
+     "notes": [
+      "PENTING: Halaman JPN menerangkan ini sebagai pengesahan kewarganegaraan berdasarkan kewarganegaraan BAPA. Anak yang lahir sebelum perkahwinan ibu bapa didaftarkan mengikut taraf ibu (Seksyen 17, Bahagian III, Jadual Kedua Perlembagaan Persekutuan).",
+      "Pindaan perlembagaan 2024 yang membenarkan IBU warganegara Malaysia menurunkan kewarganegaraan kepada anak yang lahir di luar negara dilaporkan akan berkuat kuasa sekitar pertengahan 2026. Kami tidak dapat mengesahkan bahawa ia telah bermula, dan halaman JPN belum menyebutnya. Jika anda ibu warganegara Malaysia dengan suami bukan warganegara Malaysia, hubungi JPN atau konsulat terdekat sebelum memohon.",
+      "Selepas anak mendapat taraf kewarganegaraan, gunakan Borang W / Borang H untuk memohon pasport anak."
+     ],
+     "title": "Daftar anak yang lahir di luar negara sebagai warganegara Malaysia",
+     "when": {
+      "deadline": "Tidak dinyatakan dalam halaman JPN — mohon secepat mungkin",
+      "trigger": "Anak anda dilahirkan di luar Malaysia"
+     },
+     "where_how": "Pemohon DAN anak mesti hadir sendiri di hadapan Pendaftar Kewarganegaraan atau pegawai konsular — di kaunter Kewarganegaraan JPN di Putrajaya, mana-mana ibu pejabat JPN negeri, atau konsulat Malaysia di luar negara. Gunakan Borang D asal (boleh didapati di kaunter JPN dan konsulat).",
+     "who_can_apply": [
+      "Bapa atau ibu",
+      "Penjaga atau saudara terdekat"
+     ]
+    },
+    "zh": {
+     "agency": "国民登记局公民事务组，或马来西亚驻外大使馆/领事馆",
+     "documents": [
+      "孩子：出生证明书或最新摘录本，并由法庭、领事馆或公共翻译员译成马来文或英文；入境准证、护照或其他旅行证件；3 张近期蓝色背景护照尺寸照片；法定声明书（如适用）",
+      "父母：出生证明书或最新摘录本；MyKad（如有）；护照；公民证书；结婚文件",
+      "所有副本须使用 A4 纸"
+     ],
+     "fees": [
+      {
+       "amount": "RM20",
+       "label": "申请注册费"
+      },
+      {
+       "amount": "RM10",
+       "label": "由大使馆发出的证书（如获批）"
+      },
+      {
+       "amount": "RM30",
+       "label": "经内政部长批准、由登记总监发出的证书"
+      }
+     ],
+     "notes": [
+      "重要：国民登记局网页说明，这是根据父亲的公民身份来确认孩子的公民身份。在父母婚姻注册之前出生的孩子，则跟随母亲的身份（《联邦宪法》第二附表第三部分第 17 条）。",
+      "据报道，2024 年允许马来西亚籍母亲将公民身份传给海外所生子女的宪法修正案，将于 2026 年年中左右生效。我们无法确认它已经开始实施，国民登记局网页也尚未提及。如果你是马来西亚籍母亲，而丈夫不是马来西亚人，请在申请前联系国民登记局或最近的领事馆。",
+      "孩子取得公民身份后，可用 Borang W / Borang H 为孩子申请护照。"
+     ],
+     "title": "为在海外出生的孩子登记为马来西亚公民",
+     "when": {
+      "deadline": "国民登记局网页未列明——请尽快申请",
+      "trigger": "你的孩子在马来西亚境外出生"
+     },
+     "where_how": "申请人与孩子都必须亲自到公民注册官或领事官员面前——地点为布城国民登记局公民柜台、任何州国民登记局总部，或马来西亚驻外领事馆。请使用 Borang D 正本（可在国民登记局柜台及领事馆索取）。",
+     "who_can_apply": [
+      "父亲或母亲",
+      "监护人或最近亲属"
+     ]
+    }
+   },
    "id": "overseas-birth-registration",
    "in_checklist": true,
    "last_verified": "2026-11-27",
@@ -2147,6 +4395,54 @@
      "label": "Paternity leave"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM) — Akta Kerja 1955 (Akta 265), seksyen 60FA",
+     "documents": [
+      "Notis kepada majikan anda tentang kehamilan isteri atau kelahiran"
+     ],
+     "fees": [
+      {
+       "amount": "Percuma (cuti bergaji)",
+       "label": "Cuti paterniti"
+      }
+     ],
+     "notes": [
+      "Terhad kepada 5 kelahiran secara keseluruhan, tanpa mengira bilangan isteri — bukan bagi setiap majikan. Kembar atau kelahiran berganda dikira sebagai satu kelahiran.",
+      "Cuti paterniti yang diberikan sebelum 1 Januari 2023 tidak dikira dalam 5 kelahiran itu.",
+      "Akta Kerja meliputi Semenanjung Malaysia dan Labuan. Sabah dan Sarawak mempunyai Ordinan Buruh sendiri (tidak diliputi di sini)."
+     ],
+     "title": "Cuti paterniti (pekerja sektor swasta, Semenanjung Malaysia dan Labuan)",
+     "when": {
+      "deadline": "Beritahu majikan anda tentang kehamilan sekurang-kurangnya 30 hari sebelum jangkaan kelahiran, atau secepat mungkin selepas kelahiran. Cuti bermula pada hari isteri anda bersalin dan berterusan selama 7 hari berturut-turut, termasuk hari rehat dan cuti umum.",
+      "trigger": "Isteri anda bersalin (termasuk kelahiran mati selepas sekurang-kurangnya 22 minggu kehamilan)"
+     },
+     "where_how": "Beritahu majikan anda. Anda mendapat 7 hari berturut-turut cuti paterniti bergaji pada kadar gaji biasa anda bagi setiap kelahiran jika anda berkahwin dan telah bekerja dengan majikan yang sama sekurang-kurangnya 12 bulan sebelum cuti bermula."
+    },
+    "zh": {
+     "agency": "马来西亚半岛劳工局（JTKSM）——《1955 年雇佣法令》（第 265 号法令）第 60FA 条",
+     "documents": [
+      "就妻子怀孕或分娩给雇主的通知"
+     ],
+     "fees": [
+      {
+       "amount": "免费（有薪假期）",
+       "label": "陪产假"
+      }
+     ],
+     "notes": [
+      "总共限 5 次分娩，不论你有多少位妻子——不是按每个雇主计算。双胞胎或多胞胎算一次分娩。",
+      "2023 年 1 月 1 日之前获得的陪产假不计入这 5 次。",
+      "《雇佣法令》适用于马来西亚半岛及纳闽。沙巴和砂拉越有各自的劳工条例（本网站未涵盖）。"
+     ],
+     "title": "陪产假（私人界雇员，马来西亚半岛及纳闽）",
+     "when": {
+      "deadline": "在预产期前至少 30 天通知雇主妻子怀孕，或在分娩后尽快通知。假期从妻子分娩当天开始，连续 7 天，包括休息日及公共假期。",
+      "trigger": "你的妻子分娩（包括怀孕至少 22 周后的死产）"
+     },
+     "where_how": "通知你的雇主。如果你已婚，并在休假开始前为同一雇主工作至少 12 个月，每次分娩可享有按日常工资率计算的连续 7 天有薪陪产假。"
+    }
+   },
    "id": "paternity-leave-private",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -2198,6 +4494,54 @@
      "label": "Filing"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Lembaga Hasil Dalam Negeri (LHDN / HASiL)",
+     "documents": [
+      "Jangan hantar dokumen sokongan bersama borang nyata; simpan selama 7 tahun — cth. borang EA/EC, baucar dividen, resit insurans, derma dan zakat, sijil kelahiran anak, sijil nikah"
+     ],
+     "fees": [
+      {
+       "amount": "Tidak dinyatakan",
+       "label": "Pengisian"
+      }
+     ],
+     "notes": [
+      "Bayaran balik: dalam tempoh 30 hari bekerja selepas e-Filing, atau 90 hari bekerja selepas penghantaran manual, jika diisi tepat pada masa.",
+      "Borang: BE (pemastautin, tiada perniagaan), B (pemastautin dengan pendapatan perniagaan), M (bukan pemastautin), BT/MT (pekerja berpengetahuan/pakar)."
+     ],
+     "title": "Isi borang nyata cukai pendapatan tahunan anda",
+     "when": {
+      "deadline": "Tiada pendapatan perniagaan (Borang BE): manual sebelum 30 April, e-Filing (e-BE) sebelum 15 Mei. Pendapatan perniagaan (Borang B): manual sebelum 30 Jun, e-Filing (e-B) sebelum 15 Julai. HASiL menyatakan tarikh dalam talian mungkin berubah. Baki cukai perlu dibayar sebelum 30 April (pendapatan penggajian) atau 30 Jun (pendapatan perniagaan).",
+      "if_late": "Lewat mengisi ialah satu kesalahan dan membawa kepada penalti atau kenaikan cukai di bawah Akta Cukai Pendapatan 1967. Cukai yang tidak dibayar selepas 30 April tahun berikutnya dikenakan penalti 10%, ditambah 5% lagi jika cukai dan penalti masih tidak dibayar 60 hari kemudian. Tidak menyimpan rekod boleh membawa denda RM300 hingga RM10,000, penjara sehingga 1 tahun, atau kedua-duanya (seksyen 119A).",
+      "trigger": "Setiap tahun, jika anda mempunyai pendapatan bercukai pada tahun lepas (atau pernah perlu mengisi sebelum ini). Dengan potongan cukai bulanan (PCB/MTD) anda masih perlu mengisi, kecuali PCB anda dikira sebagai cukai muktamad: seorang majikan, satu sumber pendapatan penggajian, PCB dipotong mengikut peraturan, cukai tidak ditanggung oleh majikan, dan tiada taksiran bersama dengan pasangan anda."
+     },
+     "where_how": "Dalam talian melalui MyTax (mytax.hasil.gov.my) — pengguna kali pertama mengaktifkan sijil digital melalui e-CP55D atau e-KYC — atau melalui pos ke Seksyen Pengurusan Maklumat & Rekod Cukai HASiL, Karung Berkunci 00222, 43650 Bandar Baru Bangi, Selangor. Bayar baki melalui ByrHasil, perbankan internet atau ejen kutipan HASiL (kod bayaran 084 atau 095)."
+    },
+    "zh": {
+     "agency": "内陆税收局（Lembaga Hasil Dalam Negeri，LHDN / HASiL）",
+     "documents": [
+      "不要随报税表寄出证明文件；请保存 7 年——例如 EA/EC 表格、股息单、保险、捐款及天课（zakat）收据、孩子的出生证明书、结婚证书"
+     ],
+     "fees": [
+      {
+       "amount": "未列明",
+       "label": "申报"
+      }
+     ],
+     "notes": [
+      "退税：如按时申报，电子报税后 30 个工作日内，或纸本申报后 90 个工作日内。",
+      "表格：BE（居民，无营业收入）、B（有营业收入的居民）、M（非居民）、BT/MT（知识/专业人才）。"
+     ],
+     "title": "申报年度所得税",
+     "when": {
+      "deadline": "无营业收入（表格 BE）：纸本 4 月 30 日前，电子报税（e-BE）5 月 15 日前。有营业收入（表格 B）：纸本 6 月 30 日前，电子报税（e-B）7 月 15 日前。内陆税收局表示网上日期可能更改。任何应缴余额须在 4 月 30 日（受雇收入）或 6 月 30 日（营业收入）前缴清。",
+      "if_late": "逾期申报属于违法，会根据《1967 年所得税法令》被罚款或加税。次年 4 月 30 日后仍未缴的税款罚 10%；如 60 天后税款及罚款仍未缴清，再加罚 5%。没有保存记录可被罚款 RM300 至 RM10,000、监禁最长 1 年，或两者兼施（第 119A 条）。",
+      "trigger": "每年申报，如果你在过去一年有应税收入（或以前须申报）。即使有每月扣税（PCB/MTD），仍须申报，除非你的 PCB 被视为最终税款：只有一名雇主、只有一项受雇收入来源、PCB 按规定扣除、税款不由雇主承担，且没有与配偶联合评税。"
+     },
+     "where_how": "通过 MyTax（mytax.hasil.gov.my）网上申报——首次使用者须以 e-CP55D 或 e-KYC 启用数码证书——或邮寄至内陆税收局税务资料与记录管理组：Karung Berkunci 00222, 43650 Bandar Baru Bangi, Selangor。可通过 ByrHasil、网上银行或内陆税收局收款代理缴付余额（付款代码 084 或 095）。"
+    }
+   },
    "id": "tax-file-return",
    "in_checklist": true,
    "last_verified": "2026-11-28",
@@ -2251,6 +4595,54 @@
      "label": "Registration"
     }
    ],
+   "i18n": {
+    "ms": {
+     "agency": "Lembaga Hasil Dalam Negeri (LHDN / HASiL)",
+     "documents": [
+      "Warganegara dan PR berumur 18 tahun ke atas: tiada",
+      "Bukan warganegara / bukan pemastautin yang memohon melalui e-Daftar: salinan pasport atau dokumen berkaitan (pas lawatan sosial, kad UNHCR, dsb.)",
+      "Pemastautin sementara: salinan MyKAS"
+     ],
+     "fees": [
+      {
+       "amount": "Tidak dinyatakan",
+       "label": "Pendaftaran"
+      }
+     ],
+     "notes": [
+      "Mempunyai TIN tidak bermakna anda berhutang cukai. Selepas didaftarkan, isi borang nyata setiap tahun jika dikehendaki, dan simpan rekod anda selama 7 tahun."
+     ],
+     "title": "Nombor cukai pendapatan anda (TIN) dengan LHDN",
+     "when": {
+      "deadline": "Tiada dinyatakan bagi pendaftaran",
+      "trigger": "Warganegara dan pemastautin tetap mendapat Nombor Pengenalan Cukai (TIN) secara automatik mulai umur 18 tahun, menggunakan data JPN. Anda mesti mempunyainya jika anda bujang dengan pendapatan penggajian melebihi RM34,001 setahun (selepas KWSP), berkahwin dengan pasangan yang tidak bekerja dan pendapatan penggajian melebihi RM46,001 setahun, menjalankan perniagaan (walaupun rugi), pekerja baharu dengan potongan cukai bulanan (PCB/MTD), mempunyai pendapatan bercukai lain, atau menjual atau membeli hartanah."
+     },
+     "where_how": "Warganegara dan PR berumur 18 tahun ke atas: tiada permohonan diperlukan — TIN diwujudkan secara automatik. Orang lain memohon melalui e-Daftar di portal MyTax (mytax.hasil.gov.my). Kemas kini butiran anda melalui e-Kemaskini (ez.hasil.gov.my/ci), Borang Maklum Balas Pelanggan, atau di pejabat HASiL yang mengendalikan fail anda."
+    },
+    "zh": {
+     "agency": "内陆税收局（Lembaga Hasil Dalam Negeri，LHDN / HASiL）",
+     "documents": [
+      "18 岁或以上的公民及永久居民：无需文件",
+      "通过 e-Daftar 申请的非公民 / 非居民：护照或相关文件副本（社交访问准证、UNHCR 卡等）",
+      "临时居民：MyKAS 副本"
+     ],
+     "fees": [
+      {
+       "amount": "未列明",
+       "label": "注册"
+      }
+     ],
+     "notes": [
+      "拥有 TIN 不代表你需要缴税。注册后，如有需要须每年申报，并保存记录 7 年。"
+     ],
+     "title": "你在内陆税收局（LHDN）的所得税号码（TIN）",
+     "when": {
+      "deadline": "注册方面未列明期限",
+      "trigger": "公民及永久居民从 18 岁起会根据国民登记局的资料自动获得税务识别号码（TIN）。以下情况你必须拥有税号：单身且每年受雇收入超过 RM34,001（扣除公积金后）；已婚、配偶没有工作且每年受雇收入超过 RM46,001；经营生意（即使亏损）；有每月扣税（PCB/MTD）的新雇员；有其他应税收入；或买卖房地产。"
+     },
+     "where_how": "18 岁或以上的公民及永久居民：无需申请——TIN 会自动建立。其他人可通过 MyTax 网站（mytax.hasil.gov.my）的 e-Daftar 申请。可通过 e-Kemaskini（ez.hasil.gov.my/ci）、客户反馈表格，或在负责你档案的内陆税收局办事处更新资料。"
+    }
+   },
    "id": "tax-register-income-tax-number",
    "in_checklist": true,
    "last_verified": "2026-11-28",

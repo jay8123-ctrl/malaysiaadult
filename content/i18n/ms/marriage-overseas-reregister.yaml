@@ -1,0 +1,31 @@
+translated_from: '2026-11-27'
+title: Daftar semula perkahwinan yang dibuat di luar negara (bukan Islam)
+when:
+  trigger: >-
+    Warganegara Malaysia berkahwin di bawah undang-undang negara asing (wajib di bawah seksyen 31, Akta 164)
+  deadline: >-
+    Dalam tempoh 6 bulan dari tarikh perkahwinan di luar negara (atau, menurut Soalan Lazim JPN, dalam tempoh 6
+    bulan selepas tiba di Malaysia)
+  if_late: >-
+    Penalti: RM100 bagi tahun pertama lewat, ditambah RM50 bagi setiap tahun berikutnya atau sebahagian daripada
+    tahun.
+agency: JPN, atau perwakilan Malaysia (kedutaan/konsulat) di luar negara
+where_how: Hadir sendiri ke pejabat JPN atau perwakilan Malaysia di luar negara.
+documents:
+- Borang JPN.KC06 (asal sahaja)
+- MyKad (asal dan salinan)
+- Pasport sah yang menunjukkan tarikh ketibaan di Malaysia dan di luar negara (asal dan salinan)
+- >-
+  Sijil perkahwinan luar negara (asal dan salinan) — mesti disahkan oleh kedutaan negara tersebut di Malaysia, kemudian
+  disahkan semula oleh Wisma Putra (Putrajaya, Kuching atau Kota Kinabalu)
+- Sijil kelahiran (asal dan salinan)
+- Satu gambar saiz pasport seorang (latar belakang biru atau putih)
+- >-
+  Jika berkaitan: rekod pergerakan keluar masuk Imigresen, sijil perceraian atau kematian, surat pengesahan nama,
+  surat pengesahan agama
+- Dokumen yang bukan dalam bahasa Melayu atau Inggeris memerlukan terjemahan bertauliah
+fees:
+- label: Pendaftaran semula
+  amount: RM20
+- label: Penalti lewat
+  amount: RM100 (tahun pertama) + RM50 setahun selepas itu

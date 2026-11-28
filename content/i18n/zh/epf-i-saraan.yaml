@@ -1,0 +1,23 @@
+translated_from: '2026-11-28'
+title: i-Saraan（自雇人士的公积金）
+when:
+  trigger: 你是没有固定收入的自雇人士或零工工作者，想在公积金储蓄
+  deadline: 自愿参加——只要你是 60 岁以下的公积金会员即可
+agency: 雇员公积金局（KWSP / EPF）
+where_how: >-
+  通过 KWSP i-Akaun 应用程序、带 MyKad 到任何自助服务机（SST），或带表格 KWSP 16G (M) 到公积金局办事处注册。之后可通过 i-Akaun 应用程序、网上银行或注册银行代理缴款。款项会在
+  3 个工作日（电子方式）或 7 个工作日（其他渠道）内存入。
+documents:
+- MyKad
+- 在公积金局办事处：表格 KWSP 16G (M)，Permohonan Pendaftaran Caruman Sukarela i-Saraan/i-Suri
+fees:
+- label: 缴款
+  amount: 从 RM1 起；所有自愿缴款每年最高 RM100,000
+- label: 政府特别奖励
+  amount: 当年自愿缴款的 20%，每年最高 RM500；终身上限 RM5,000 或至 60 岁，以较早者为准
+notes:
+- 资格：马来西亚人、自雇（靠自己的工作赚取收入，不受雇于他人）、公积金会员、未满 60 岁。
+- >-
+  e-hailing 及 p-hailing 司机：i-Saraan Plus 提供 20% 奖励，每年最高 RM600（终身 RM6,000 或至 60 岁）。请先注册 i-Saraan；当你的平台业者通过 i-Akaun（雇主）为你缴款时，你会自动加入
+  i-Saraan Plus。
+- 20% 奖励须遵守政府的条款与条件。

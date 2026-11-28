@@ -1,0 +1,29 @@
+translated_from: '2026-11-28'
+title: 注册在海外缔结的穆斯林婚姻（联邦直辖区）
+when:
+  trigger: 受联邦直辖区宗教局（JAWI）管辖的情侣在马来西亚境外举行婚礼（nikah）
+  deadline: 如事先已获 JAWI 结婚批准，须在婚礼日期起 6 个月内注册。
+  if_late: >-
+    未经 JAWI 批准在海外举行的婚礼须先经伊斯兰法院处理：JAWI 婚姻组会向伊斯兰法院及 JAWI 执法组提交报告，你须就违反第 303 号法令的婚姻向执法组作出口供，伊斯兰法院确认婚姻后，你再将法院命令带到 JAWI
+    办理注册。
+agency: >-
+  联邦直辖区伊斯兰宗教局（Jabatan Agama Islam Wilayah Persekutuan，JAWI）婚姻与家庭发展组（Bahagian Perkahwinan dan Pembangunan Keluarga）
+where_how: >-
+  前往 JAWI 婚姻与家庭发展组（吉隆坡 Jalan Perdana 的 Kompleks Pusat Islam），填写海外婚姻注册申请表格（Borang Permohonan Pendaftaran Nikah Luar
+  Negara）。之后夫妻双方须在指定日期一同出席，接受询问、宣读 ta'liq 并完成注册。如事先没有获得批准，请先在 JAWI 填写表格 4P（Perintah Pengesahan Pendaftaran Perkahwinan）。
+documents:
+- 已获 JAWI 批准：丈夫和妻子的 MyKad（副本）
+- 双方护照首页，以及为结婚出行的出入境日期（副本）
+- 新教徒（Mualaf）：皈依伊斯兰教的声明信或卡（副本）
+- JAWI 结婚批准信（副本）
+- 以当地语言发出的结婚证书，须经马来西亚驻该国大使馆或该国驻马来西亚大使馆认证，并经布城外交部 Wisma Putra 领事组认证（正本及副本）
+- 婚礼举行国的马来西亚大使馆或领事馆发出的结婚通知信
+- 如结婚证书非马来文或英文，需由认可机构翻译（副本）
+- 在印度尼西亚结婚：Akta Nikah Model N（副本）
+- 丧偶者：前配偶的死亡证明书（副本）；离婚者：离婚证书（副本）
+- 以 wali hakim（官方监护人）证婚：使用 wali hakim 结婚的批准信（副本）
+- 一张婚礼（akad nikah）的冲印照片，清楚显示新人、wali（女方监护人）、证人及证婚人
+- 未获 JAWI 批准：双方的 MyKad 或护照（正本及副本）、伊斯兰法院的注册命令、外国结婚证书副本、曾离婚者的离婚证书正本，以及 JAWI 执法组执法官员的资料（Borang 5）
+fees:
+- label: 注册
+  amount: JAWI 网页未列明——请向 JAWI 询问

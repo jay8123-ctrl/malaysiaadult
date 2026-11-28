@@ -1,0 +1,41 @@
+translated_from: '2026-11-28'
+title: Daftar perkahwinan orang Islam yang dibuat di luar negara (Wilayah Persekutuan)
+when:
+  trigger: Pasangan di bawah bidang kuasa JAWI bernikah di luar Malaysia
+  deadline: Dengan kebenaran berkahwin JAWI terlebih dahulu, daftar dalam tempoh 6 bulan dari tarikh nikah.
+  if_late: >-
+    Nikah di luar negara tanpa kebenaran JAWI melalui Mahkamah Syariah terlebih dahulu: bahagian perkahwinan JAWI
+    menghantar laporan kepada Mahkamah Syariah dan Bahagian Penguatkuasaan JAWI, anda memberi keterangan kepada
+    Penguatkuasaan tentang perkahwinan yang bertentangan dengan Akta 303, Mahkamah Syariah mengesahkan perkahwinan,
+    dan kemudian anda membawa perintah mahkamah ke JAWI untuk didaftarkan.
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga
+where_how: >-
+  Pergi ke Bahagian Perkahwinan dan Pembangunan Keluarga JAWI (Kompleks Pusat Islam, Jalan Perdana, Kuala Lumpur)
+  dan isi Borang Permohonan Pendaftaran Nikah Luar Negara. Kedua-dua suami isteri kemudian hadir bersama pada tarikh
+  yang diberikan untuk soal siasat, bacaan ta'liq dan pendaftaran. Tanpa kebenaran terlebih dahulu, mulakan dengan
+  borang 4P (Perintah Pengesahan Pendaftaran Perkahwinan) di JAWI.
+documents:
+- 'Dengan kebenaran JAWI: MyKad suami dan isteri (salinan)'
+- >-
+  Muka hadapan pasport kedua-duanya, dengan tarikh keluar dan masuk bagi perjalanan untuk bernikah (salinan)
+- 'Mualaf: surat akuan atau kad memeluk Islam (salinan)'
+- Surat kebenaran berkahwin JAWI (salinan)
+- >-
+  Sijil nikah dalam bahasa tempatan, disahkan oleh kedutaan Malaysia di negara tersebut atau kedutaan negara tersebut
+  di Malaysia, dan oleh Bahagian Konsular, Wisma Putra, Putrajaya (asal dan salinan)
+- Surat pemberitahuan perkahwinan daripada kedutaan atau konsulat Malaysia di negara tempat nikah
+- >-
+  Terjemahan sijil nikah oleh badan yang diiktiraf jika ia bukan dalam bahasa Melayu atau Inggeris (salinan)
+- 'Bernikah di Indonesia: Akta Nikah Model N (salinan)'
+- 'Balu atau duda: sijil kematian bekas pasangan (salinan); janda/duda cerai: sijil cerai (salinan)'
+- 'Bernikah dengan wali hakim: surat kebenaran bernikah menggunakan wali hakim (salinan)'
+- >-
+  Satu gambar bercetak semasa akad nikah yang jelas menunjukkan pasangan, wali, saksi dan orang yang menjalankan
+  akad nikah
+- >-
+  Tanpa kebenaran JAWI: MyKad atau pasport kedua-duanya (asal dan salinan), perintah pendaftaran Mahkamah Syariah,
+  salinan sijil nikah luar negara, sijil cerai asal jika pernah bercerai, dan maklumat Pegawai Penguatkuasa (Borang
+  5) daripada Bahagian Penguatkuasaan JAWI
+fees:
+- label: Pendaftaran
+  amount: Tidak dinyatakan dalam halaman JAWI — tanya JAWI

@@ -1,0 +1,21 @@
+translated_from: '2026-11-27'
+title: 补办遗失的 MyKad
+when:
+  trigger: 你的 MyKad 遗失了（第 13 条——你必须立即申请补发）
+  deadline: 立即
+agency: 国民登记局（JPN）
+where_how: 在任何国民登记局柜台办理，或通过国民登记局网站的"Sistem Gantian MyKad"网上申请（只限公民，且你的照片与资料没有更改；网上付款只接受信用卡）。
+documents:
+- 警方报案书：如因犯罪事件遗失（每次都需要），以及因疏忽而第二次及之后遗失时，都必须提供。报案书须说明事件经过及遗失卡的资料。
+- 如以贫困/赤贫或 OKU（残障人士）身份申请费用减免：社会福利局（JKM）的确认信或福利卡，或 JAKOA、Penghulu、村长、县署或 JKKK 的信函
+- 天灾灾民：JKM、消防与拯救局、Penghulu、村长、县署或 JKKK 的确认信
+- 地址证明（如同时更改地址）
+fees:
+- label: 第一次遗失
+  amount: RM110（申请费 RM10 + 处理费 RM100）
+- label: 第二次遗失
+  amount: RM310（RM10 + RM300）
+- label: 第三次及之后遗失
+  amount: RM1,010（RM10 + RM1,000）
+notes:
+- 补发程序一经处理即不退款，即使找回旧卡也一样。

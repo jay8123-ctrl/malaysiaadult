@@ -1,0 +1,26 @@
+translated_from: '2026-11-27'
+title: Laporkan kematian rakyat Malaysia yang berlaku di luar negara
+when:
+  trigger: >-
+    Rakyat Malaysia meninggal dunia di luar Malaysia (setiap kematian sebegini mesti dilaporkan kepada JPN)
+  deadline: Tidak dinyatakan
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Di mana-mana pejabat JPN di Semenanjung Malaysia. JPN mengemas kini rekodnya dan mengeluarkan Perakuan Pengesahan
+  Kematian. Ini ialah prosedur Semenanjung; Sabah mempunyai halamannya sendiri di laman web JPN.
+who_can_apply:
+- Suami atau isteri
+- Anak berumur 18 tahun ke atas
+- Ibu atau bapa
+- Adik-beradik kandung berumur 18 tahun ke atas
+- Orang yang mengetahui tentang kematian dan boleh memberikan bukti
+documents:
+- Borang JPN.LK01 (kemas kini kematian di luar negara)
+- MyKad atau dokumen pengenalan asal si mati
+- MyKad atau dokumen pengenalan pemohon (asal dan salinan)
+- >-
+  Bukti kematian: sijil kematian luar negara (asal dan satu salinan), surat pengesahan kematian hospital (asal dan
+  salinan), dan surat pengesahan kematian daripada kedutaan Malaysia di negara tersebut (asal dan salinan)
+fees:
+- label: Laporan
+  amount: Percuma

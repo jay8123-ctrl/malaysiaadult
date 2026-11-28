@@ -1,0 +1,27 @@
+translated_from: '2026-11-27'
+title: Daftar kematian (Sabah)
+when:
+  trigger: Seseorang meninggal dunia di Sabah
+  deadline: Dalam tempoh 24 jam selepas kematian (percuma)
+  if_late: >-
+    Hari ke-2 hingga ke-10: fi pemprosesan RM5 ("lambat"). Selepas hari ke-10: pendaftaran lewat ("lewat"), RM10,
+    dan hanya ibu, bapa, anak, adik-beradik, pasangan si mati (atau pegawai polis penyiasat jika tiada waris) boleh
+    memohon, dengan kenyataan daripada Ketua Anak Negeri atau Ketua Kampung dan akuan saksi.
+agency: Jabatan Pendaftaran Negara (JPN) — Sabah
+where_how: Hadir sendiri ke kaunter JPN.
+who_can_apply:
+- Waris si mati
+- Orang yang mengetahui tentang kematian
+documents:
+- Borang B (pendaftaran kematian) dan Borang N2 (cabutan) yang lengkap diisi
+- Laporan polis jika kematian berlaku di rumah (asal dan salinan)
+- Pengesahan atau sijil kematian jika kematian berlaku di hospital (asal dan salinan)
+- MyKad, permit masuk atau pasport waris/pemberi maklumat (asal dan salinan)
+- MyKad atau dokumen pengenalan asal si mati — jika hilang, laporan polis
+fees:
+- label: Dalam tempoh 24 jam
+  amount: Percuma
+- label: Hari ke-2–10
+  amount: RM5
+- label: Selepas hari ke-10
+  amount: RM10

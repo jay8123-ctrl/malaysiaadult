@@ -1,0 +1,34 @@
+translated_from: '2026-11-27'
+title: Daftar kelahiran (Sabah)
+when:
+  trigger: Bayi dilahirkan di Sabah
+  deadline: Dalam tempoh 14 hari dari tarikh lahir (percuma)
+  if_late: >-
+    Hari ke-15 hingga ke-42 dikira sebagai "Pendaftaran Kelahiran Lambat", dengan fi RM5. Selepas 42 hari ia menjadi
+    "Pendaftaran Lewat Kelahiran": fi RM10, dibuat di pejabat JPN Sabah, dengan senarai dokumen yang jauh lebih
+    panjang (gambar, akuan dua saksi, dokumen adik-beradik, borang maklumat keluarga BMK-81/81A, akuan berkanun
+    JPN.LM27 oleh dua penjamin).
+agency: Jabatan Pendaftaran Negara (JPN) — Sabah
+where_how: Hadir sendiri ke mana-mana kaunter JPN dengan dokumen-dokumen berikut.
+who_can_apply:
+- Ibu atau bapa kanak-kanak
+- Penjaga sah kanak-kanak
+- Orang yang mengetahui tentang kelahiran
+documents:
+- Borang A (pendaftaran kelahiran) dan Borang N1 (cabutan) yang lengkap diisi
+- >-
+  Borang pengesahan kelahiran dari hospital, atau akuan bidan atau doktor bagi kelahiran di rumah (asal)
+- Buku Rawatan Mengandung (asal dan salinan)
+- Kad kesihatan dan imunisasi kanak-kanak (asal dan salinan)
+- MyKad, permit masuk atau pasport ibu, bapa dan orang yang melaporkan kelahiran (asal dan salinan)
+- Sijil perkahwinan atau perceraian ibu bapa, atau sijil kematian (asal dan salinan)
+- Bil utiliti, jika alamat rumah anda berbeza daripada alamat dalam dokumen pengenalan anda
+fees:
+- label: Dalam tempoh 14 hari
+  amount: Percuma
+- label: Hari ke-15–42 (Lambat)
+  amount: RM5
+- label: Selepas 42 hari (Lewat)
+  amount: RM10
+notes:
+- Tarikh akhir 14 hari di Sabah jauh lebih pendek berbanding 60 hari di Semenanjung Malaysia.

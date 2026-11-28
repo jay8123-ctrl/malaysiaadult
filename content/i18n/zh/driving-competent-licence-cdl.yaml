@@ -1,0 +1,20 @@
+translated_from: '2026-11-28'
+title: 将 PDL 转为正式驾驶执照（CDL）及更新
+when:
+  trigger: 你 2 年的试用驾驶执照（PDL）即将届满
+  deadline: 可在试用期届满前 7 天起申请。PDL 有效期届满后 1 年内仍可申请。
+agency: 陆路交通局（Jabatan Pengangkutan Jalan，JPJ）
+where_how: >-
+  自 2025 年 2 月 17 日起，你可通过 MyJPJ 应用程序转换（选单"Permohonan CDL"，选择更新期限并网上付款），或到任何州或分局陆路交通局办事处办理。CDL 有效期为 1 至 5 年。可在陆路交通局办事处、UTC、1JPJ
+  柜台、eKhidmat 自助机或马来西亚邮政局更新，期限 1 至 5 年。你不可被列入黑名单。
+documents:
+- MyKad（正本）；如由代表代办，则为副本，另加代表的身份证件
+- 更新：你的驾驶执照（正本或副本）
+- 1 张彩色照片，白色背景，25mm x 32mm（转换时可选；更新时列为所需）
+fees:
+- label: B2、B 及 C 级（公民）
+  amount: 每年 RM20
+- label: A/A1 级（公民）
+  amount: RM2
+- label: D 级及以上（公民）
+  amount: 每年 RM30

@@ -1,0 +1,32 @@
+translated_from: '2026-11-28'
+title: Caruman KWSP apabila anda mula bekerja
+when:
+  trigger: >-
+    Anda mula bekerja sebagai pekerja di bawah kontrak perkhidmatan atau perantisan (Akta KWSP 1991, seksyen 43(1))
+  deadline: >-
+    Majikan anda membayar kedua-dua bahagian kepada KWSP setiap bulan, pada atau sebelum 15 haribulan bulan berikutnya
+    (contohnya, gaji Januari dibayar sebelum 15 Februari). Bahagian anda dipotong daripada gaji anda.
+  if_late: >-
+    Caruman yang tidak dibayar menjadi tunggakan dan KWSP boleh membuat taksiran. Majikan membayar caj bayaran lewat
+    (kadar dividen yang lebih rendah antara Simpanan Konvensional dan Simpanan Shariah tahun tersebut ditambah 1%),
+    sekurang-kurangnya RM10.
+agency: Kumpulan Wang Simpanan Pekerja (KWSP)
+where_how: >-
+  Majikan anda mendaftarkan anda dan meremitkan caruman. Umur minimum untuk mendaftar dan mencarum ialah 14 tahun;
+  caruman boleh dibuat sehingga umur 75 tahun.
+documents:
+- Tiada daripada anda — majikan anda menguruskan pendaftaran dan bayaran
+fees:
+- label: Warganegara Malaysia bawah 60 tahun, gaji RM5,000 dan ke bawah
+  amount: Pekerja 11%, majikan 13%
+- label: Warganegara Malaysia bawah 60 tahun, gaji melebihi RM5,000
+  amount: Pekerja 11%, majikan 12%
+- label: Warganegara Malaysia berumur 60 tahun ke atas (sebarang gaji)
+  amount: Pekerja 0%, majikan 4%
+notes:
+- >-
+  Kadar berkuat kuasa mulai gaji Oktober 2025 (Jadual Ketiga, Akta KWSP 1991). Bagi gaji sehingga RM20,000, caruman
+  mengikut jadual Jadual Ketiga, bukan peratusan tepat.
+- >-
+  Pemastautin tetap dan bukan warganegara yang mencarum sebelum 1 Ogos 1998 membayar kadar berbeza mulai umur 60
+  tahun (pekerja 5.5%, majikan 6.5% atau 6%). Bukan warganegara yang mencarum mulai 1 Ogos 1998 membayar 2% + 2%.

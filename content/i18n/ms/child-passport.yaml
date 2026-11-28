@@ -1,0 +1,34 @@
+translated_from: '2026-11-27'
+title: Mohon pasport Malaysia untuk anak anda
+when:
+  trigger: Anak anda perlu ke luar negara (sebarang umur, termasuk bayi baru lahir)
+  deadline: Tiada tarikh akhir — mohon sebelum anda menempah perjalanan
+agency: Jabatan Imigresen Malaysia
+where_how: >-
+  Di pejabat pasport Imigresen. Gambar anak diambil di kaunter dengan kamera langsung. Bagi pemohon bawah 18 tahun,
+  ibu atau bapa mesti hadir.
+documents:
+- >-
+  Lahir di Malaysia: sijil kelahiran anak; MyKad atau dokumen pengenalan sementara (KPPK 09) — seperti yang disenaraikan
+  oleh Imigresen; pasport lama (untuk pembaharuan); MyKad ibu/bapa/penjaga yang sah (ibu atau bapa mesti hadir)
+- >-
+  Lahir di luar negara: Borang W / Borang H / sijil pengesahan taraf kewarganegaraan; pasport lama (untuk pembaharuan);
+  MyKad ibu atau bapa (ibu atau bapa mesti hadir); cabutan sijil kelahiran yang diperoleh selepas tiba di Malaysia
+- 'Sabah/Sarawak: Imigresen mungkin meminta dokumen lain di bawah bidang kuasa negeri'
+- >-
+  Kes khas (salah seorang atau kedua-dua ibu bapa meninggal dunia, ibu bapa bercerai dengan sekatan perjalanan,
+  anak angkat, anak OKU): lihat halaman Imigresen untuk dokumen tambahan
+fees:
+- label: Bawah 12 tahun (pasport 5 tahun)
+  amount: RM100
+- label: Bawah 18 tahun (pasport 5 tahun)
+  amount: RM200
+- label: Anak OKU bawah 18 tahun dengan kad OKU (pasport 5 tahun)
+  amount: Percuma
+- label: Pasport 10 tahun
+  amount: Tidak ditawarkan kepada pemohon bawah 18 tahun
+notes:
+- >-
+  Syarat gambar bagi kanak-kanak bawah 4 tahun: satu gambar 35mm x 50mm berlatar belakang PUTIH kosong tanpa bayang.
+- >-
+  Penggantian pasport hilang memerlukan laporan polis dan dokumen yang sama seperti permohonan pertama.

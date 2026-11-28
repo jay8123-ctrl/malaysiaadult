@@ -1,0 +1,28 @@
+translated_from: '2026-11-27'
+title: Mohon atau perbaharui pasport Malaysia anda (dewasa)
+when:
+  trigger: Anda perlu ke luar negara
+  deadline: Tiada tarikh akhir
+agency: Jabatan Imigresen Malaysia
+where_how: >-
+  Di pejabat pasport Imigresen (gambar diambil di kaunter dengan kamera langsung — tiada topi, rambut tidak boleh
+  menutup muka atau dahi bagi pemakai tudung, tiada cermin mata atau kanta lekap). Rakyat Malaysia di luar negara
+  memohon melalui perwakilan Malaysia (kedutaan/konsulat).
+documents:
+- MyKad atau dokumen pengenalan sementara (KPPK 09)
+- Pasport lama (untuk pembaharuan)
+- 'Sabah/Sarawak: dokumen lain mungkin diperlukan di bawah bidang kuasa negeri'
+- 'Pasport hilang: laporan polis dan MyKad'
+fees:
+- label: Umur 18–59, pasport 5 tahun
+  amount: RM200
+- label: Umur 18–59, pasport 10 tahun
+  amount: RM350
+- label: Umur 60 tahun ke atas, 5 tahun / 10 tahun
+  amount: RM100 / RM175
+- label: Pelajar bawah 21 tahun dalam program ijazah sarjana muda di luar negara (5 tahun)
+  amount: RM100
+- label: Jemaah haji dengan surat tawaran Tabung Haji (5 tahun)
+  amount: RM100
+- label: Pemegang kad OKU berumur 18 tahun ke atas (10 tahun)
+  amount: Percuma

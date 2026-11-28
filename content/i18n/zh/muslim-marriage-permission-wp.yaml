@@ -1,0 +1,29 @@
+translated_from: '2026-11-28'
+title: 申请结婚许可（穆斯林，联邦直辖区）
+when:
+  trigger: 穆斯林情侣计划结婚，新娘住在联邦直辖区，并在当地举行婚礼（akad nikah）
+  deadline: 未列明——请在婚礼前申请。JAWI 的客户宪章表明，许可会在收到申请当天发出。
+agency: 联邦直辖区伊斯兰宗教局（JAWI）婚姻与家庭发展组（Bahagian Perkahwinan dan Pembangunan Keluarga）
+where_how: >-
+  你必须已在联邦直辖区居住至少 90 天。在 www.sppim.gov.my 网上申请。新娘填写两份 Borang 1（Permohonan Untuk Kebenaran Berkahwin），并与其 wali（监护人）一同前往居住地教区（kariah）的助理婚姻注册官（jurunikah）确认
+  Borang 1，然后连同文件及新郎的许可，提交给 JAWI 婚姻组。来自其他州的新郎，须向其居住州的宗教局取得结婚许可。
+documents:
+- Borang 1 两份，经教区 jurunikah 确认
+- 新娘：MyKad 副本两份（非公民：有效护照或签证副本两份）
+- Wali：MyKad 副本两份（非公民：其他身份证明文件副本两份）
+- 婚前课程证书（正本及副本），获豁免者除外
+- 马来西亚政府医院或诊所发出的 HIV 筛检确认——不接受私人诊所
+- 父母的结婚证书，或显示结婚日期的父母离婚证书，或在穆斯林宣誓官面前就父母结婚日期作出的法定声明
+- >-
+  如适用：在联邦直辖区居住的证明（如 MyKad 地址在别处）；皈依卡或信函（mualaf）；伊斯兰法官的批准（未成年，或以 wali hakim 结婚）；如新郎住在另一个联邦直辖区，需新郎的许可信；离婚证书正本；前妻的死亡证明书及与她的结婚证书；大使馆的无婚姻障碍信及移民局准证确认（非公民）；KAGAT
+  表格 BAT D 193（武装部队）或警方 PDRM 批准（警察）
+fees:
+- label: 结婚许可，教区内
+  amount: RM5
+- label: 在教区外结婚的许可
+  amount: RM5
+- label: 结婚证书（Surat Perakuan Nikah）
+  amount: RM20
+notes:
+- 结婚证书（Surat Perakuan Nikah）在婚礼后 14 个工作日可在 JAWI 领取。
+- 费用取自 JAIS 发布的 SPPIM 网上申请指南，其中列出使用 SPPIM 的各州收费；JAWI 本身的网页没有列明。

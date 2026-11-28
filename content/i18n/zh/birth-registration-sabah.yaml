@@ -1,0 +1,31 @@
+translated_from: '2026-11-27'
+title: 登记出生（沙巴）
+when:
+  trigger: 婴儿在沙巴出生
+  deadline: 出生日期起 14 天内（免费）
+  if_late: >-
+    第 15 至第 42 天属于"慢报出生登记"（Pendaftaran Kelahiran Lambat），费用 RM5。超过 42 天即成为"迟报出生登记"（Pendaftaran Lewat Kelahiran）：费用
+    RM10，须在沙巴国民登记局办事处办理，所需文件多得多（照片、两名证人的声明书、兄弟姐妹的文件、家庭资料表格 BMK-81/81A、两名担保人签署的法定声明书 JPN.LM27）。
+agency: 国民登记局（JPN）— 沙巴
+where_how: 携带文件亲自前往任何国民登记局柜台。
+who_can_apply:
+- 孩子的母亲或父亲
+- 孩子的合法监护人
+- 知悉出生的人
+documents:
+- 填妥的 Borang A（出生登记）及 Borang N1（摘录本）
+- 医院的出生确认表格；在家分娩则需助产士或医生的声明书（正本）
+- 孕妇保健手册（Buku Rawatan Mengandung）（正本及副本）
+- 儿童健康及免疫接种卡（正本及副本）
+- 母亲、父亲及报告出生者的 MyKad、入境准证或护照（正本及副本）
+- 父母的结婚或离婚证书，或死亡证明书（正本及副本）
+- 水电费等账单（如你的住址与身份证明文件上的地址不同）
+fees:
+- label: 14 天内
+  amount: 免费
+- label: 第 15–42 天（Lambat，慢报）
+  amount: RM5
+- label: 超过 42 天（Lewat，迟报）
+  amount: RM10
+notes:
+- 沙巴的 14 天期限比马来西亚半岛的 60 天短得多。

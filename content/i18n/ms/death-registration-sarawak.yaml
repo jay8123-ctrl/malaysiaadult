@@ -1,0 +1,28 @@
+translated_from: '2026-11-27'
+title: Daftar kematian (Sarawak)
+when:
+  trigger: Seseorang meninggal dunia di Sarawak
+  deadline: Dalam tempoh 24 jam dari waktu kematian (percuma)
+  if_late: >-
+    Hari ke-2 hingga ke-7: fi pemprosesan RM5 ("lambat"). Selepas 7 hari: pendaftaran lewat ("lewat"), RM10, dan
+    hanya ibu, bapa, anak, adik-beradik, pasangan si mati (atau pegawai polis penyiasat jika tiada waris) boleh
+    memohon.
+agency: Jabatan Pendaftaran Negara (JPN) — Sarawak
+where_how: Hadir sendiri ke kaunter JPN.
+who_can_apply:
+- Waris si mati
+- Orang yang mengetahui tentang kematian
+documents:
+- Borang III dan Borang XI yang lengkap diisi
+- Pengesahan daripada Ketua Masyarakat atau Ketua Kaum si mati
+- Laporan polis jika kematian berlaku di rumah (asal dan salinan)
+- Sijil Perubatan Sebab Kematian (Borang VIII) / Selepas Bedah Siasat (Borang IX)
+- MyKad, permit masuk atau pasport pemberi maklumat (asal dan salinan)
+- MyKad atau dokumen pengenalan si mati — jika hilang, laporan polis
+fees:
+- label: Dalam tempoh 24 jam
+  amount: Percuma
+- label: Hari ke-2–7
+  amount: RM5
+- label: Selepas 7 hari
+  amount: RM10

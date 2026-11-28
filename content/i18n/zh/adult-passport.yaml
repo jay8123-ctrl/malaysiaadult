@@ -1,0 +1,25 @@
+translated_from: '2026-11-27'
+title: 申请或更新马来西亚护照（成人）
+when:
+  trigger: 你需要出国
+  deadline: 无截止日期
+agency: 马来西亚移民局（Jabatan Imigresen Malaysia）
+where_how: 前往移民局护照办事处办理（照片在柜台以实时相机拍摄：不可戴帽；戴头巾者头发不可遮住脸部或额头；不可戴眼镜或隐形眼镜）。 身在海外的马来西亚人可通过马来西亚驻外使领馆申请。
+documents:
+- MyKad 或临时身份证明文件（KPPK 09）
+- 旧护照（更新时）
+- 沙巴/砂拉越：根据州属管辖权，可能需要其他文件
+- 护照遗失：警方报案书及 MyKad
+fees:
+- label: 18–59 岁，5 年期护照
+  amount: RM200
+- label: 18–59 岁，10 年期护照
+  amount: RM350
+- label: 60 岁及以上，5 年 / 10 年
+  amount: RM100 / RM175
+- label: 在海外就读学士学位课程、21 岁以下的学生（5 年）
+  amount: RM100
+- label: 持有朝圣基金局（Tabung Haji）录取信的朝觐者（5 年）
+  amount: RM100
+- label: 18 岁及以上的 OKU（残障人士）卡持有人（10 年）
+  amount: 免费

@@ -1,0 +1,26 @@
+translated_from: '2026-11-27'
+title: Dapatkan salinan (cabutan) sijil kelahiran
+when:
+  trigger: Sijil kelahiran hilang, rosak atau musnah, atau anda memerlukan salinan rasmi
+  deadline: Tiada tarikh akhir
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Hadir sendiri ke pejabat JPN berhampiran. Di pejabat Semenanjung, anda boleh memohon bagi kelahiran yang didaftarkan
+  di Semenanjung (borang JPN.LM12), Sabah (borang N1) atau Sarawak (borang X).
+who_can_apply:
+- Pemilik sijil (yang sudah mempunyai MyKad atau pasport)
+- Ibu atau bapa (termasuk ibu bapa angkat yang sah)
+- Suami atau isteri yang sah
+- Anak (termasuk anak angkat atau anak tiri)
+- Adik-beradik, datuk dan nenek, cucu kandung
+- Penjaga yang sah (dengan Borang 13 JKM atau perintah mahkamah)
+- Firma guaman, badan berkanun dan agensi kerajaan, dengan surat rasmi
+documents:
+- >-
+  Borang JPN.LM12 (kelahiran Semenanjung) / N1 (kelahiran Sabah) / X (kelahiran Sarawak) yang lengkap diisi (asal)
+- MyKad atau dokumen pengenalan pemohon (asal dan salinan)
+fees:
+- label: Cabutan sijil kelahiran
+  amount: RM5
+- label: Keputusan carian daftar kelahiran
+  amount: RM10

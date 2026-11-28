@@ -1,0 +1,17 @@
+translated_from: '2026-11-28'
+title: 试用驾驶执照（PDL）
+when:
+  trigger: 你通过驾驶实践考试（第 2 及第 3 部分）
+  deadline: 在考试成绩仍有效时申请——1 年内
+agency: 陆路交通局（Jabatan Pengangkutan Jalan，JPJ）
+where_how: 只能在州或分局的陆路交通局办事处办理。你不可被列入黑名单。试用期为 2 年，从你最早取得的执照级别起计算。
+documents:
+- MyKad（正本）；如由代表代办，则为副本，另加代表的身份证件
+- 1 张彩色照片，白色背景，25mm x 32mm（可选）
+fees:
+- label: B 级及 C 级（公民）
+  amount: RM40
+- label: A/A1 级，或只有 B2 级（公民）
+  amount: RM2
+- label: D 级及以上（公民）
+  amount: RM60

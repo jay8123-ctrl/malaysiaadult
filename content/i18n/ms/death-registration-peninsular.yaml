@@ -1,0 +1,30 @@
+translated_from: '2026-11-27'
+title: Daftar kematian dan dapatkan sijil kematian (Semenanjung Malaysia)
+when:
+  trigger: Seseorang meninggal dunia di Semenanjung Malaysia
+  deadline: >-
+    Laporkan kematian kepada agensi pengesah kematian (hospital, polis/PDRM, atau DBKL) terlebih dahulu — anda memerlukan
+    permit pengebumian sebelum pengebumian. Halaman JPN tidak menyatakan had hari untuk mengambil sijil kematian.
+  if_late: >-
+    Pendaftaran lewat kematian JPN (RM50, dua penjamin, akuan berkanun JPN.LM28) terpakai bagi kematian yang didaftarkan
+    selepas hari ke-7 — tetapi JPN menyatakan ini hanya untuk kematian yang berlaku sebelum 1 Disember 2011.
+agency: Hospital / PDRM / DBKL (agensi pengesah), kemudian Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  1) Laporkan kematian kepada hospital, polis atau DBKL. Mereka mengeluarkan Daftar Kematian / Permit Pengebumian
+  JPN.LM02 (Pin.1/11) — anda menerima salinan BIRU. 2) Berikan satu salinan kepada penjaga tanah perkuburan untuk
+  pengebumian. 3) Agensi menghantar salinan kelabu kepada JPN dalam tempoh 7 hari bekerja. 4) Pergi ke pejabat JPN
+  untuk mengambil sijil kematian.
+who_can_apply:
+- >-
+  Siapa boleh mengambil sijil kematian: ibu atau bapa si mati, suami atau isteri, anak-anak, adik-beradik kandung,
+  atau pemberi maklumat yang dinamakan dalam JPN.LM02
+documents:
+- Salinan biru Daftar Kematian / Permit Pengebumian JPN.LM02 (Pin.1/11)
+- MyKad atau dokumen pengenalan asal si mati
+- MyKad atau dokumen pengenalan pemberi maklumat (asal dan salinan)
+- >-
+  Sijil doktor tentang sebab kematian, borang JPN.LM09 atau JPN.LM10 (bedah siasat), jika kematian berlaku di hospital
+  (asal)
+fees:
+- label: Pendaftaran dan sijil kematian
+  amount: Percuma

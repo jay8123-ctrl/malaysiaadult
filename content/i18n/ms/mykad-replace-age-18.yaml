@@ -1,0 +1,13 @@
+translated_from: '2026-11-27'
+title: Ganti MyKad anda selepas berumur 18 tahun (sebelum umur 25)
+when:
+  trigger: Anda mencapai umur 18 tahun (Peraturan 18, Peraturan-Peraturan Pendaftaran Negara 1990)
+  deadline: Bila-bila masa dari umur 18 tahun, selewat-lewatnya apabila anda mencapai umur 25 tahun
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: Hadir sendiri ke mana-mana kaunter JPN.
+documents:
+- MyKad semasa anda (asal)
+- Jika anda juga menukar alamat, bukti alamat (bil utiliti, cukai taksiran, perjanjian sewa, dsb.)
+fees:
+- label: Warganegara
+  amount: RM10

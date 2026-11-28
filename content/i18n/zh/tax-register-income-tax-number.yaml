@@ -1,0 +1,18 @@
+translated_from: '2026-11-28'
+title: 你在内陆税收局（LHDN）的所得税号码（TIN）
+when:
+  trigger: >-
+    公民及永久居民从 18 岁起会根据国民登记局的资料自动获得税务识别号码（TIN）。以下情况你必须拥有税号：单身且每年受雇收入超过 RM34,001（扣除公积金后）；已婚、配偶没有工作且每年受雇收入超过 RM46,001；经营生意（即使亏损）；有每月扣税（PCB/MTD）的新雇员；有其他应税收入；或买卖房地产。
+  deadline: 注册方面未列明期限
+agency: 内陆税收局（Lembaga Hasil Dalam Negeri，LHDN / HASiL）
+where_how: >-
+  18 岁或以上的公民及永久居民：无需申请——TIN 会自动建立。其他人可通过 MyTax 网站（mytax.hasil.gov.my）的 e-Daftar 申请。可通过 e-Kemaskini（ez.hasil.gov.my/ci）、客户反馈表格，或在负责你档案的内陆税收局办事处更新资料。
+documents:
+- 18 岁或以上的公民及永久居民：无需文件
+- 通过 e-Daftar 申请的非公民 / 非居民：护照或相关文件副本（社交访问准证、UNHCR 卡等）
+- 临时居民：MyKAS 副本
+fees:
+- label: 注册
+  amount: 未列明
+notes:
+- 拥有 TIN 不代表你需要缴税。注册后，如有需要须每年申报，并保存记录 7 年。

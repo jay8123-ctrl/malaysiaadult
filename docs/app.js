@@ -7,7 +7,7 @@
   var STORE_KEY = "malaysiaadult.v1";
   var LANGS = { en: "English", ms: "Bahasa Melayu", zh: "简体中文" };
   // UI text lives in i18n.js; states matter where rules are set per state (e.g. Muslim family law).
-  var T, REGION_LABEL, RELIGION_LABEL, STATE_LABEL; // set by setLang()
+  var LANG, T, REGION_LABEL, RELIGION_LABEL, STATE_LABEL; // set by setLang()
   var DAY = 86400000;
   var SOON_DAYS = 3 * 365; // "coming up" horizon
 
@@ -36,6 +36,7 @@
   }
   function setLang(code) {
     if (!LANGS[code]) code = "en";
+    LANG = code;
     T = merge(window.I18N.en, window.I18N[code]);
     REGION_LABEL = T.region; RELIGION_LABEL = T.religion; STATE_LABEL = T.state;
     document.documentElement.lang = T.htmlLang;
@@ -44,6 +45,17 @@
     sel.value = code;
     sel.setAttribute("aria-label", T.langLabel);
     if (DATA) setFooterMeta();
+  }
+  // Item text in the current language; English fills anything not translated.
+  function localize(item) {
+    var t = item.i18n && item.i18n[LANG];
+    if (!t) return item;
+    var o = {};
+    Object.keys(item).forEach(function (k) { o[k] = item[k]; });
+    Object.keys(t).forEach(function (k) { o[k] = t[k]; });
+    o.when = merge(item.when, t.when || {});
+    if (t.fees) o.fees = item.fees.map(function (f, i) { return merge(f, t.fees[i]); });
+    return o;
   }
   function stageText(s) { var x = T.stage[s.id] || []; return { title: x[0] || s.title, ages: x[1] || s.ages }; }
   function contentNote() { return T.contentNote ? el("p", { class: "content-note", text: T.contentNote }) : null; }
@@ -102,6 +114,7 @@
 
   /* ---------- item card ---------- */
   function itemCard(item, open) {
+    item = localize(item);
     var a = item.applies_to;
     var chips = el("div", { class: "chips" }, [
       el("span", { class: "chip" }, [a.region.map(function (r) { return REGION_LABEL[r]; }).join(" · ")]),
@@ -192,9 +205,12 @@
       var count = 0;
       var out = document.createDocumentFragment();
       // Title/agency matches win; fall back to full text only when no title matches.
-      function inTitle(it) { return (it.title + " " + it.agency).toLowerCase().indexOf(query) !== -1; }
+      // Search both English and the current language.
+      function inTitle(it) { var l = localize(it); return (it.title + " " + it.agency + " " + l.title + " " + l.agency).toLowerCase().indexOf(query) !== -1; }
       function inText(it) {
-        return JSON.stringify([it.title, it.agency, it.where_how, it.documents, it.notes || [], it.when, it.fees]).toLowerCase().indexOf(query) !== -1;
+        return [it, localize(it)].some(function (x) {
+          return JSON.stringify([x.title, x.agency, x.where_how, x.documents, x.notes || [], x.when, x.fees]).toLowerCase().indexOf(query) !== -1;
+        });
       }
       var visible = DATA.items.filter(function (it) { return matchesFilters(it, f.region, f.religion, f.state); });
       var matcher = !query ? null : (visible.some(inTitle) ? inTitle : inText);
@@ -307,7 +323,7 @@
     ]);
 
     function task(entry, badge) {
-      var it = entry.it, key = person.id + ":" + it.id, done = !!state.done[key];
+      var it = localize(entry.it), key = person.id + ":" + it.id, done = !!state.done[key];
       var box = el("input", { type: "checkbox", "aria-label": T.markDone + it.title, checked: done ? "" : null, onchange: function () {
         if (this.checked) state.done[key] = new Date().toISOString().slice(0, 10); else delete state.done[key];
         save(); render();

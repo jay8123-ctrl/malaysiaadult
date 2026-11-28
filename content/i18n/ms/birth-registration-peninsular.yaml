@@ -1,0 +1,42 @@
+translated_from: '2026-11-27'
+title: Daftar kelahiran (Semenanjung Malaysia)
+when:
+  trigger: Bayi dilahirkan di Semenanjung Malaysia
+  deadline: Dalam tempoh 60 hari dari tarikh lahir
+  if_late: >-
+    Selepas 60 hari ia menjadi "Pendaftaran Lewat Kelahiran": fi RM50 dan senarai dokumen yang jauh lebih panjang
+    (gambar anak, dokumen adik-beradik, borang maklumat keluarga, akuan penjamin, rekod sekolah jika anak berumur
+    7 tahun ke atas).
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: Hadir sendiri ke pejabat JPN berhampiran dengan dokumen-dokumen berikut.
+who_can_apply:
+- Ibu atau bapa kanak-kanak
+- Penjaga kanak-kanak
+- Orang yang mengetahui atau menyaksikan kelahiran
+- Ibu dan bapa bersama-sama (bagi anak yang lahir di luar perkahwinan)
+documents:
+- Borang pendaftaran kelahiran JPN.LM01 yang lengkap diisi (asal)
+- >-
+  Borang pengesahan kelahiran dari hospital, atau surat pengesahan doktor bagi kelahiran di rumah (asal)
+- >-
+  Laporan polis dan akuan AM80 (asal dan salinan) — disenaraikan oleh JPN; tanya kaunter sama ada ia terpakai untuk
+  kes anda
+- Buku Rawatan Mengandung atau kad rawatan kehamilan (asal dan salinan)
+- MyKad atau dokumen pengenalan ibu dan bapa (asal dan salinan)
+- MyKad atau dokumen pengenalan pemberi maklumat, jika bukan ibu atau bapa (asal dan salinan)
+- Sijil kematian ibu atau bapa, jika berkaitan (asal dan salinan)
+- Dokumen perkahwinan atau perceraian ibu bapa (asal dan salinan)
+- Akuan AM80 jika ibu tidak mendapat rawatan antenatal
+- >-
+  Bil utiliti (air, elektrik, Astro atau telefon), jika alamat rumah anda berbeza daripada alamat dalam MyKad ibu
+  atau bapa
+fees:
+- label: Pendaftaran dalam tempoh 60 hari
+  amount: Percuma
+- label: Pendaftaran lewat (selepas 60 hari)
+  amount: RM50
+notes:
+- >-
+  Bukan Islam, anak lahir di luar perkahwinan: butiran bapa tidak direkodkan dalam daftar kelahiran kecuali ibu
+  dan lelaki yang mengaku sebagai bapa memohon bersama-sama dan kedua-duanya menandatangani daftar.
+- Borang di laman web JPN adalah untuk rujukan sahaja; gunakan borang asal di kaunter.

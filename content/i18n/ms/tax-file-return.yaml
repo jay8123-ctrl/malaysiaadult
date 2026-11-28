@@ -1,0 +1,38 @@
+translated_from: '2026-11-28'
+title: Isi borang nyata cukai pendapatan tahunan anda
+when:
+  trigger: >-
+    Setiap tahun, jika anda mempunyai pendapatan bercukai pada tahun lepas (atau pernah perlu mengisi sebelum ini).
+    Dengan potongan cukai bulanan (PCB/MTD) anda masih perlu mengisi, kecuali PCB anda dikira sebagai cukai muktamad:
+    seorang majikan, satu sumber pendapatan penggajian, PCB dipotong mengikut peraturan, cukai tidak ditanggung
+    oleh majikan, dan tiada taksiran bersama dengan pasangan anda.
+  deadline: >-
+    Tiada pendapatan perniagaan (Borang BE): manual sebelum 30 April, e-Filing (e-BE) sebelum 15 Mei. Pendapatan
+    perniagaan (Borang B): manual sebelum 30 Jun, e-Filing (e-B) sebelum 15 Julai. HASiL menyatakan tarikh dalam
+    talian mungkin berubah. Baki cukai perlu dibayar sebelum 30 April (pendapatan penggajian) atau 30 Jun (pendapatan
+    perniagaan).
+  if_late: >-
+    Lewat mengisi ialah satu kesalahan dan membawa kepada penalti atau kenaikan cukai di bawah Akta Cukai Pendapatan
+    1967. Cukai yang tidak dibayar selepas 30 April tahun berikutnya dikenakan penalti 10%, ditambah 5% lagi jika
+    cukai dan penalti masih tidak dibayar 60 hari kemudian. Tidak menyimpan rekod boleh membawa denda RM300 hingga
+    RM10,000, penjara sehingga 1 tahun, atau kedua-duanya (seksyen 119A).
+agency: Lembaga Hasil Dalam Negeri (LHDN / HASiL)
+where_how: >-
+  Dalam talian melalui MyTax (mytax.hasil.gov.my) — pengguna kali pertama mengaktifkan sijil digital melalui e-CP55D
+  atau e-KYC — atau melalui pos ke Seksyen Pengurusan Maklumat & Rekod Cukai HASiL, Karung Berkunci 00222, 43650
+  Bandar Baru Bangi, Selangor. Bayar baki melalui ByrHasil, perbankan internet atau ejen kutipan HASiL (kod bayaran
+  084 atau 095).
+documents:
+- >-
+  Jangan hantar dokumen sokongan bersama borang nyata; simpan selama 7 tahun — cth. borang EA/EC, baucar dividen,
+  resit insurans, derma dan zakat, sijil kelahiran anak, sijil nikah
+fees:
+- label: Pengisian
+  amount: Tidak dinyatakan
+notes:
+- >-
+  Bayaran balik: dalam tempoh 30 hari bekerja selepas e-Filing, atau 90 hari bekerja selepas penghantaran manual,
+  jika diisi tepat pada masa.
+- >-
+  Borang: BE (pemastautin, tiada perniagaan), B (pemastautin dengan pendapatan perniagaan), M (bukan pemastautin),
+  BT/MT (pekerja berpengetahuan/pakar).

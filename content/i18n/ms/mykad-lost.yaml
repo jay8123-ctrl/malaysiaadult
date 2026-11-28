@@ -1,0 +1,29 @@
+translated_from: '2026-11-27'
+title: Ganti MyKad yang hilang
+when:
+  trigger: MyKad anda hilang (Peraturan 13 — anda mesti memohon penggantian dengan segera)
+  deadline: Dengan segera
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Di mana-mana kaunter JPN, atau dalam talian melalui "Sistem Gantian MyKad" di portal JPN (warganegara sahaja,
+  dan hanya jika gambar dan butiran anda tidak berubah; bayaran dalam talian melalui kad kredit sahaja).
+documents:
+- >-
+  Laporan polis: diperlukan jika kad hilang akibat jenayah (setiap kali), dan wajib bagi kehilangan kali kedua dan
+  seterusnya akibat kecuaian. Ia mesti menerangkan kejadian dan butiran kad yang hilang.
+- >-
+  Untuk pengurangan fi sebagai miskin/papa kedana atau OKU: surat pengesahan atau kad kebajikan daripada JKM, atau
+  surat daripada JAKOA, Penghulu, Ketua Kampung, Pejabat Daerah atau JKKK
+- >-
+  Untuk mangsa bencana alam: surat pengesahan daripada JKM, Jabatan Bomba dan Penyelamat, Penghulu, Ketua Kampung,
+  Pejabat Daerah atau JKKK
+- Bukti alamat, jika anda menukar alamat pada masa yang sama
+fees:
+- label: Kehilangan pertama
+  amount: RM110 (RM10 permohonan + RM100 pemprosesan)
+- label: Kehilangan kedua
+  amount: RM310 (RM10 + RM300)
+- label: Kehilangan ketiga dan seterusnya
+  amount: RM1,010 (RM10 + RM1,000)
+notes:
+- Tiada bayaran balik selepas penggantian diproses, walaupun kad lama dijumpai.

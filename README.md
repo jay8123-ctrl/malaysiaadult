@@ -10,6 +10,7 @@ See [SPEC.md](SPEC.md) for the full product spec.
 ```
 content/items/*.yaml     one file per verified process (the only thing the site shows)
 content/review/          items not yet verified against an official source — never published
+content/i18n/ms|zh/      Bahasa Melayu and Simplified Chinese text for each item (same shape as the English)
 content/stages.yaml      life stages, in display order
 build.py                 validates content and writes docs/data.json (verified items only)
 docs/                    the static website (GitHub Pages serves this folder)
@@ -30,6 +31,14 @@ python3 build.py
 ```
 
 4. Commit both the YAML file and `docs/data.json`. CI fails if you forget step 3.
+
+### Translations
+
+`content/i18n/<lang>/<id>.yaml` holds only the text fields (title, when, agency, where_how, who_can_apply,
+documents, fees, notes), with lists in the same order and length as the English item, plus
+`translated_from: <the English item's last_verified>`. When you re-verify an English item and change its
+`last_verified`, the build drops that item's translations and shows English until you update them and their
+`translated_from`. The site's menus and labels are in `docs/i18n.js`.
 
 ## Preview locally
 

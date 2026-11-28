@@ -1,0 +1,26 @@
+translated_from: '2026-11-27'
+title: 登记死亡（砂拉越）
+when:
+  trigger: 有人在砂拉越去世
+  deadline: 死亡时间起 24 小时内（免费）
+  if_late: >-
+    第 2 至第 7 天：处理费 RM5（"lambat"，慢报）。7 天之后：迟报登记（"lewat"），RM10，且只有死者的母亲、父亲、子女、兄弟姐妹、配偶（若没有继承人，则为负责调查的警官）可以申请。
+agency: 国民登记局（JPN）— 砂拉越
+where_how: 亲自前往国民登记局柜台办理。
+who_can_apply:
+- 死者的继承人
+- 知悉死亡的人
+documents:
+- 填妥的 Borang III 及 Borang XI
+- 死者所属社区领袖或族长（Ketua Kaum）的确认
+- 如在家中去世，需警方报案书（正本及副本）
+- 死因医疗证明书（Borang VIII）/ 验尸后证明书（Borang IX）
+- 报告人的 MyKad、入境准证或护照（正本及副本）
+- 死者的 MyKad 或身份证明文件——如遗失，需警方报案书
+fees:
+- label: 24 小时内
+  amount: 免费
+- label: 第 2–7 天
+  amount: RM5
+- label: 7 天之后
+  amount: RM10

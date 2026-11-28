@@ -1,0 +1,32 @@
+translated_from: '2026-11-27'
+title: Mohon MyKad apabila anak anda berumur 12 tahun
+when:
+  trigger: >-
+    Anak mencapai umur 12 tahun (wajib bagi warganegara di bawah Peraturan 3, Peraturan-Peraturan Pendaftaran Negara
+    1990)
+  deadline: Dalam tempoh 30 hari selepas hari lahir ke-12 (percuma)
+  if_late: >-
+    Dari umur 12 tahun 30 hari hingga 16 tahun: fi pemprosesan RM10. Jika anak mencapai 16 tahun tanpa pernah mempunyai
+    MyKad, proses berasingan "pendaftaran lewat kad pengenalan" terpakai, dengan lebih banyak borang.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: Anak pergi ke kaunter JPN bersama penganjur, membawa dokumen asal.
+who_can_apply:
+- >-
+  Anak berumur 12 hingga bawah 16 tahun, ditemani penganjur: ibu atau bapa, atau penjaga (datuk/nenek, ibu saudara,
+  bapa saudara, kakak atau abang berumur lebih 21 tahun)
+- Penganjur lain memerlukan akuan berkanun serta surat pengesahan jagaan daripada JKM
+documents:
+- Borang JPN.KP01 (dapatkan di kaunter JPN) yang lengkap diisi
+- >-
+  Anak (asal): sijil kelahiran, atau sijil pengangkatan, sijil kewarganegaraan, pengesahan taraf kewarganegaraan,
+  borang kewarganegaraan atau Lampiran A (JAKOA)
+- Pasport anak, jika anak tinggal di luar negara
+- 'Penganjur (asal): MyKad ibu, bapa atau penjaga; pasport asing jika penganjur bukan warganegara'
+- >-
+  Jika alamat anak berbeza daripada alamat penganjur: bukti alamat (bil utiliti, cukai taksiran, perjanjian sewa,
+  surat daripada Penghulu/Ketua Kampung/ADUN/Ahli Parlimen/majikan, dsb.)
+fees:
+- label: Dalam tempoh 30 hari selepas berumur 12 tahun
+  amount: Percuma
+- label: 12 tahun 30 hari hingga 16 tahun
+  amount: RM10

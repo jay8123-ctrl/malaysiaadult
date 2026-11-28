@@ -1,0 +1,28 @@
+translated_from: '2026-11-28'
+title: Nombor cukai pendapatan anda (TIN) dengan LHDN
+when:
+  trigger: >-
+    Warganegara dan pemastautin tetap mendapat Nombor Pengenalan Cukai (TIN) secara automatik mulai umur 18 tahun,
+    menggunakan data JPN. Anda mesti mempunyainya jika anda bujang dengan pendapatan penggajian melebihi RM34,001
+    setahun (selepas KWSP), berkahwin dengan pasangan yang tidak bekerja dan pendapatan penggajian melebihi RM46,001
+    setahun, menjalankan perniagaan (walaupun rugi), pekerja baharu dengan potongan cukai bulanan (PCB/MTD), mempunyai
+    pendapatan bercukai lain, atau menjual atau membeli hartanah.
+  deadline: Tiada dinyatakan bagi pendaftaran
+agency: Lembaga Hasil Dalam Negeri (LHDN / HASiL)
+where_how: >-
+  Warganegara dan PR berumur 18 tahun ke atas: tiada permohonan diperlukan — TIN diwujudkan secara automatik. Orang
+  lain memohon melalui e-Daftar di portal MyTax (mytax.hasil.gov.my). Kemas kini butiran anda melalui e-Kemaskini
+  (ez.hasil.gov.my/ci), Borang Maklum Balas Pelanggan, atau di pejabat HASiL yang mengendalikan fail anda.
+documents:
+- 'Warganegara dan PR berumur 18 tahun ke atas: tiada'
+- >-
+  Bukan warganegara / bukan pemastautin yang memohon melalui e-Daftar: salinan pasport atau dokumen berkaitan (pas
+  lawatan sosial, kad UNHCR, dsb.)
+- 'Pemastautin sementara: salinan MyKAS'
+fees:
+- label: Pendaftaran
+  amount: Tidak dinyatakan
+notes:
+- >-
+  Mempunyai TIN tidak bermakna anda berhutang cukai. Selepas didaftarkan, isi borang nyata setiap tahun jika dikehendaki,
+  dan simpan rekod anda selama 7 tahun.

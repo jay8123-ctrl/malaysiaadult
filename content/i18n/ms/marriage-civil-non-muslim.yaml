@@ -1,0 +1,47 @@
+translated_from: '2026-11-27'
+title: Daftar perkahwinan sivil di JPN (bukan Islam)
+when:
+  trigger: Pasangan bukan Islam ingin berkahwin
+  deadline: >-
+    Bukan tarikh akhir tetapi tempoh menunggu — notis perkahwinan dipamerkan selama 21+1 hari, kemudian upacara
+    diadakan pada tarikh yang tersedia. Permohonan sah selama 6 bulan dari tarikh JPN menerimanya.
+  if_late: >-
+    Semua perkahwinan bukan Islam selepas 1 Mac 1982 mesti didaftarkan di bawah Akta Membaharui Undang-Undang (Perkahwinan
+    dan Perceraian) 1976 (Akta 164). Perkahwinan yang tidak dibuat di bawah Akta ini tidak sah. Perkahwinan adalah
+    monogami; berkahwin lagi semasa perkahwinan masih wujud ialah kesalahan di bawah seksyen 494 Kanun Keseksaan.
+agency: Jabatan Pendaftaran Negara (JPN)
+where_how: >-
+  Hantar di pejabat JPN yang sepadan dengan alamat dalam MyKad anda (atau dalam talian di oskc.jpn.gov.my; semak
+  kelulusan di semakoskc.jpn.gov.my). Upacara boleh diadakan di mana-mana pejabat JPN pilihan pasangan. Kedua-dua
+  pasangan mesti berumur 21 tahun ke atas dan bujang, bercerai atau balu/duda. Untuk melangkau notis 21 hari bagi
+  upacara di pejabat JPN, anda boleh memohon lesen khas (borang JPN.KC01C) — RM100 jika diluluskan.
+documents:
+- Borang JPN.KC02 (Notis Perkahwinan dan Akuan Bertulis) — asal sahaja, dari mana-mana pejabat JPN
+- >-
+  Warganegara Malaysia: MyKad (asal dan salinan); sijil kelahiran terkini jika tiada kad pengenalan (asal dan salinan);
+  satu gambar berwarna saiz pasport berlatar belakang biru atau putih, seorang satu
+- >-
+  Jika berkaitan: sijil perceraian, sijil kematian (bekas pasangan), sijil tukar nama, pengesahan kewarganegaraan
+  (asal dan salinan)
+- >-
+  Anggota polis / angkatan tentera: surat kebenaran berkahwin (atau HRMIS Lampiran A yang ditandatangani pegawai
+  atasan bagi polis)
+- >-
+  Pasangan warga asing: MyPR/MyKAS, atau pasport dan visa sah yang menunjukkan tarikh ketibaan; surat pengesahan
+  status perkahwinan daripada kerajaan mereka; sijil kelahiran; gambar. Pasangan dari negara majoriti Islam memerlukan
+  surat pengesahan agama daripada negara mereka.
+- Dokumen yang bukan dalam bahasa Melayu atau Inggeris mesti diterjemahkan oleh penterjemah bertauliah
+fees:
+- label: Sijil perkahwinan
+  amount: RM10
+- label: Pendaftaran perkahwinan (pada hari upacara)
+  amount: RM20
+- label: Lesen khas untuk mengetepikan notis 21 hari (jika diluluskan)
+  amount: RM100
+notes:
+- >-
+  Pasangan campuran dengan bukan warganegara: jika anda memohon di pejabat JPN selain Ibu Pejabat Putrajaya atau
+  Ibu Pejabat JPN negeri, anda memerlukan 'Surat Pengesahan Taraf Perkahwinan Dalam Negara' terlebih dahulu.
+- >-
+  Bukan warganegara mesti telah tinggal di Malaysia selama 7 hari berturut-turut dan hanya boleh memohon pada hari
+  ke-8.

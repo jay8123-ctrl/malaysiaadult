@@ -1,0 +1,36 @@
+translated_from: '2026-11-28'
+title: 申请结婚许可（穆斯林，雪兰莪）
+when:
+  trigger: 穆斯林情侣计划在雪兰莪结婚
+  deadline: 未列明——请在婚礼（akad nikah）前申请。HIV 筛检结果自检测日起至婚礼日期 6 个月内有效；如已过期，须重新检测。
+agency: 雪兰莪伊斯兰宗教局（Jabatan Agama Islam Selangor，JAIS），经由县伊斯兰宗教办事处（Pejabat Agama Islam Daerah，PAID）
+where_how: >-
+  在 sppim.gov.my 网上填写申请，然后打印表格：结婚许可申请表（Permohonan Kebenaran Berkahwin，2 份）、HIV 筛检表格、居住确认书（Akuan Pengesahan Permastautinan，如适用——雪兰莪申请人须居住至少
+  6 个月）、住址确认书（Pengesahan Tempat Tinggal）、女方申请人的 wali（监护人）表格，以及核对清单。请所属清真寺教区（kariah）的婚姻注册官（PPP / PNCR / PPNCR）确认表格，再向
+  PAID 取得批准。携带文件正本前往 PAID。只处理齐全的申请。
+documents:
+- 结婚许可申请表（Permohonan Kebenaran Berkahwin，2 份）
+- 你的 MyKad（正本及 2 份副本），以及伴侣的 MyKad 或护照（2 份副本）
+- 如没有 MyKad，需出生证明书——只限马来西亚公民（正本及 2 份副本）
+- 卫生部婚前 HIV 筛检申请表（2 份正本）——须在政府诊所或医院检测
+- 婚前课程（KPPI，MBKPI 单元）证书（正本及 1 份副本），获豁免者除外
+- >-
+  新娘：wali 的 MyKad（2 份副本）；显示结婚日期的父母结婚证书或离婚证书（1 份副本）；wali 表格（如适用则包括 wakalah wali、tertib susunan wali）；如适用，父亲或祖父、或
+  wali mujbir 的死亡证明书（1 份副本）
+- >-
+  如适用：皈依伊斯兰教的信函或卡，以及在海外皈依者向州宗教理事会的注册（正本及 1 份副本）；雇主批准（警察或武装部队）；如 MyKad 地址在本县或本州以外，需居住确认书；未成年申请人需伊斯兰法院的批准
+- 白色背景护照尺寸照片（1 张）
+fees:
+- label: 结婚许可，教区内（公民，或其中一方为公民）
+  amount: RM20
+- label: 结婚许可，教区内（非公民）
+  amount: RM40
+- label: 结婚证书（Surat Perakuan Nikah）
+  amount: RM40（公民，或其中一方为公民）；RM80（非公民）
+- label: 在教区外结婚的许可
+  amount: RM20（公民，或其中一方为公民）；RM40（非公民）
+notes:
+- HIV 筛检必须在马来西亚或海外的政府诊所或医院进行。只有在当地没有政府机构提供该检测时，才接受海外私人诊所的结果。
+- 如在 iddah（守制期）结束后 6 个月内，或法庭解除婚姻后 6 个月内，与同一伴侣复婚，则无需 HIV 筛检。
+- 未成年申请人在取得法院批准后，须到 PAID 参加家庭辅导课程。
+- 多妻：先到 PAID 取得注册官的附函，向伊斯兰法院申请，然后再回到 PAID 申请结婚许可。

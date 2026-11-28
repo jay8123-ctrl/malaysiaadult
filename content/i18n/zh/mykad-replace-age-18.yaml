@@ -1,0 +1,13 @@
+translated_from: '2026-11-27'
+title: 满 18 岁后更换 MyKad（25 岁前）
+when:
+  trigger: 你年满 18 岁（《1990 年国民登记条例》第 18 条）
+  deadline: 18 岁起随时可办，最迟在你满 25 岁时
+agency: 国民登记局（JPN）
+where_how: 亲自前往任何国民登记局柜台办理。
+documents:
+- 你目前的 MyKad（正本）
+- 如同时更改地址，需地址证明（水电费账单、门牌税、租约等）
+fees:
+- label: 公民
+  amount: RM10
