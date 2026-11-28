@@ -58,7 +58,22 @@
     return o;
   }
   function stageText(s) { var x = T.stage[s.id] || []; return { title: x[0] || s.title, ages: x[1] || s.ages }; }
-  function contentNote() { return T.contentNote ? el("p", { class: "content-note", text: T.contentNote }) : null; }
+  function contentNote() { return T.contentNote ? el("p", { class: "content-note" }, [icon("info"), el("span", { text: T.contentNote })]) : null; }
+  // Small inline SVG icons (decorative: hidden from screen readers; the text beside them carries the meaning).
+  var ICONS = {
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
+    info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+    chevron: '<path d="m6 9 6 6 6-6"/>'
+  };
+  function icon(name, cls) {
+    var n = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    n.setAttribute("viewBox", "0 0 24 24"); n.setAttribute("fill", "none"); n.setAttribute("stroke", "currentColor");
+    n.setAttribute("stroke-width", "2"); n.setAttribute("stroke-linecap", "round"); n.setAttribute("stroke-linejoin", "round");
+    n.setAttribute("aria-hidden", "true"); n.setAttribute("class", cls || "icon");
+    n.innerHTML = ICONS[name];
+    return n;
+  }
   function setFooterMeta() {
     document.getElementById("footer-meta").textContent = T.footerMeta(DATA.items.length, fmtDate(DATA.last_verified));
   }
@@ -123,8 +138,8 @@
       item.fees[0] ? el("span", { class: "chip fee" }, [feeSummary(item)]) : null
     ]);
     var summary = el("summary", null, [
-      el("div", { class: "item-title" }, [el("span", { text: item.title })]),
-      el("div", { class: "item-deadline", text: "⏱ " + item.when.deadline }),
+      el("div", { class: "item-title" }, [el("span", { text: item.title }), icon("chevron", "chev")]),
+      el("div", { class: "item-deadline" }, [icon("clock"), el("span", { text: item.when.deadline })]),
       chips
     ]);
 
@@ -257,7 +272,7 @@
     frag.appendChild(el("h1", { text: T.checklistH1 }));
     frag.appendChild(el("p", { class: "lead", text: T.checklistLead }));
     var note = contentNote(); if (note) frag.appendChild(note);
-    frag.appendChild(el("p", { class: "privacy", text: T.privacy }));
+    frag.appendChild(el("p", { class: "privacy" }, [icon("lock"), el("span", { text: T.privacy })]));
 
     var form = el("form", { class: "card person-form", onsubmit: function (e) {
       e.preventDefault();
