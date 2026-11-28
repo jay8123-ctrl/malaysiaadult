@@ -1,10 +1,10 @@
-/* MalaysiaAdult — static, no tracking. All personal data stays in localStorage. */
+/* LifeAdmin MY — static, no tracking. All personal data stays in localStorage. */
 (function () {
   "use strict";
 
   var main = document.getElementById("main");
   var DATA = null;
-  var STORE_KEY = "malaysiaadult.v1";
+  var STORE_KEY = "malaysiaadult.v1"; // old name kept: changing it would wipe saved checklists
   var LANGS = { en: "English", ms: "Bahasa Melayu", zh: "简体中文" };
   // UI text lives in i18n.js; states matter where rules are set per state (e.g. Muslim family law).
   var LANG, T, REGION_LABEL, RELIGION_LABEL, STATE_LABEL; // set by setLang()
@@ -40,6 +40,7 @@
     T = merge(window.I18N.en, window.I18N[code]);
     REGION_LABEL = T.region; RELIGION_LABEL = T.religion; STATE_LABEL = T.state;
     document.documentElement.lang = T.htmlLang;
+    document.title = T.docTitle;
     document.querySelectorAll("[data-i18n]").forEach(function (n) { n.textContent = T[n.getAttribute("data-i18n")]; });
     var sel = document.getElementById("lang");
     sel.value = code;

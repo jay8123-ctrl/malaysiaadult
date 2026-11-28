@@ -1,4 +1,4 @@
-# MalaysiaAdult — Life Admin Guide
+# LifeAdmin MY — Malaysia life admin guide
 
 A free public website showing Malaysians every government process, document and fee from pregnancy to
 death: what to do, at which age, where, with which documents, what it costs, and what happens if you're late.

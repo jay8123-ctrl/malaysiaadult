@@ -2,6 +2,7 @@
 window.I18N = {
   en: {
     htmlLang: "en", locale: "en-MY", langLabel: "Language",
+    docTitle: "LifeAdmin MY — Malaysia life admin guide",
     skip: "Skip to content",
     tagline: "What to do, when, and what it costs — from birth to death.",
     tabTimeline: "Timeline", tabChecklist: "My checklist", tabAbout: "About",
@@ -54,7 +55,7 @@ window.I18N = {
     gPast: "Should already be done", bPast: "Check",
     gAnytime: function (n) { return "If it comes up (" + n + ")"; },
     aboutH1: "About this guide",
-    aboutP1: "MalaysiaAdult is a free public guide to the government processes Malaysians go through from birth to death: what to do, at what age, where, with which documents, and what it costs.",
+    aboutP1: "LifeAdmin MY is a free public guide to the government processes Malaysians go through from birth to death: what to do, at what age, where, with which documents, and what it costs.",
     aboutH2Facts: "How we check facts",
     aboutFacts: ["Every item is copied from the official government page linked under it, on the date shown.",
       "If we can't read the official source, the item stays hidden until we can.",
@@ -69,6 +70,7 @@ window.I18N = {
 
   ms: {
     htmlLang: "ms", locale: "ms-MY", langLabel: "Bahasa",
+    docTitle: "LifeAdmin MY — Panduan urusan hidup di Malaysia",
     skip: "Langkau ke kandungan",
     tagline: "Apa perlu dibuat, bila, dan berapa kosnya — dari lahir hingga meninggal dunia.",
     tabTimeline: "Garis masa", tabChecklist: "Senarai semak saya", tabAbout: "Perihal",
@@ -125,7 +127,7 @@ window.I18N = {
     gPast: "Sepatutnya sudah dibuat", bPast: "Semak",
     gAnytime: function (n) { return "Jika berlaku (" + n + ")"; },
     aboutH1: "Tentang panduan ini",
-    aboutP1: "MalaysiaAdult ialah panduan awam percuma tentang urusan kerajaan yang dilalui rakyat Malaysia dari lahir hingga meninggal dunia: apa perlu dibuat, pada umur berapa, di mana, dengan dokumen apa, dan berapa kosnya.",
+    aboutP1: "LifeAdmin MY (Urusan Hidup) ialah panduan awam percuma tentang urusan kerajaan yang dilalui rakyat Malaysia dari lahir hingga meninggal dunia: apa perlu dibuat, pada umur berapa, di mana, dengan dokumen apa, dan berapa kosnya.",
     aboutH2Facts: "Cara kami menyemak fakta",
     aboutFacts: ["Setiap item disalin daripada halaman rasmi kerajaan yang dipautkan di bawahnya, pada tarikh yang ditunjukkan.",
       "Jika kami tidak dapat membaca sumber rasmi, item itu tidak dipaparkan sehingga kami dapat membacanya.",
@@ -140,6 +142,7 @@ window.I18N = {
 
   zh: {
     htmlLang: "zh-Hans", locale: "zh-CN", langLabel: "语言",
+    docTitle: "LifeAdmin MY — 马来西亚人生事务指南",
     skip: "跳到内容",
     tagline: "从出生到身后：要办什么、何时办、费用多少。",
     tabTimeline: "时间线", tabChecklist: "我的清单", tabAbout: "关于",
@@ -199,7 +202,7 @@ window.I18N = {
     gPast: "应已办妥", bPast: "请核查",
     gAnytime: function (n) { return "如有需要（" + n + "）"; },
     aboutH1: "关于本指南",
-    aboutP1: "MalaysiaAdult 是一份免费的公共指南，介绍马来西亚人从出生到身后需办理的政府事务：要办什么、几岁办、在哪里办、需要哪些文件、费用多少。",
+    aboutP1: "LifeAdmin MY（人生事务）是一份免费的公共指南，介绍马来西亚人从出生到身后需办理的政府事务：要办什么、几岁办、在哪里办、需要哪些文件、费用多少。",
     aboutH2Facts: "我们如何核实资料",
     aboutFacts: ["每个项目都摘自其下方链接的政府官方网页，摘录日期已注明。",
       "如果无法读取官方来源，该项目会暂不显示，直到可以核实为止。",
