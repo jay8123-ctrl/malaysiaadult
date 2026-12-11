@@ -9,6 +9,8 @@
   blocker: >-
     No lead has been collected yet, so there is nothing to verify. 2026-11-28: www.moh.gov.my opens in a normal
     browser (403 only to plain HTTP clients); myhealth.moh.gov.my still doesn't load.
+    2026-12-12: myhealth.moh.gov.my still shows a browser error page. www.moh.gov.my search for these topics returns
+    only press releases; its outpatient fee page lists hospitals/polyclinics, not antenatal care at a Klinik Kesihatan.
   verify_at:
     - https://www.moh.gov.my
     - https://myhealth.moh.gov.my
@@ -36,6 +38,8 @@
     Re-checked 2026-11-28: JPN's Article 14 (overseas birth) page still says citizenship is confirmed "berdasarkan
     taraf kewarganegaraan bapa" (fees RM20 registration, RM10 certificate via embassy, RM30 via the Registrar-General).
     No official commencement date for the mother-based change was found on JPN.
+    Re-checked 2026-12-12: the Article 14 (Kelahiran Luar Negara) page still says "berdasarkan taraf
+    kewarganegaraan bapa". No change.
   verify_at:
     - https://www.jpn.gov.my/perkhidmatan/warganegara/
     - Federal Gazette (Warta Kerajaan)
