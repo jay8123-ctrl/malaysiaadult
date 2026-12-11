@@ -1496,6 +1496,65 @@
   },
   {
    "age_window": null,
+   "agency": "Mahkamah Syariah (state Syariah Court), then the state religious department (registration)",
+   "applies_to": {
+    "region": [
+     "peninsular",
+     "sabah",
+     "sarawak"
+    ],
+    "religion": [
+     "muslim"
+    ]
+   },
+   "documents": [
+    "Marriage certificate (surat nikah)",
+    "Children's birth certificates",
+    "MyKad",
+    "Other related documents — the JKSM page advises phoning the court first to confirm the list"
+   ],
+   "fees": [
+    {
+     "amount": "Not stated by the agency",
+     "label": "Syariah Court filing"
+    },
+    {
+     "amount": "Set by each state religious department — not stated by JKSM (Federal Territories RM20 per couple, per JAWI)",
+     "label": "Divorce registration"
+    }
+   ],
+   "id": "muslim-divorce-court",
+   "in_checklist": true,
+   "last_verified": "2026-12-12",
+   "notes": [
+    "The divorce certificate is usually ready about 2 weeks after the divorce is registered at the religious office.",
+    "Ways a marriage can be dissolved under the state Islamic family laws: talaq, ta'liq, khulu', fasakh and li'an.",
+    "Claims that can be made at the Syariah Court after divorce: nafkah iddah, mut'ah, harta sepencarian, hadhanah (custody), child maintenance, arrears of maintenance and the right to accommodation.",
+    "Each state has its own Islamic family law, so forms, fees and procedure details differ by state."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JKSM — Soalan Lazim (Perceraian)",
+     "url": "https://www.jksm.gov.my/soalan-lazim/?mcat=1"
+    },
+    {
+     "title": "JAWI — Cawangan Nikah Cerai Ruju' (Federal Territories registration fee)",
+     "url": "https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Apply for divorce at the Syariah Court (Muslims)",
+   "when": {
+    "deadline": "None stated. A talaq divorce must first be applied for at the Syariah Court and then registered; it is not complete on paper until registered.",
+    "trigger": "A Muslim husband or wife wants to end the marriage"
+   },
+   "when_needed": false,
+   "where_how": "File at the Syariah Court where the husband or wife lives. The court hears a divorce claim only if the marriage was registered under the law and is valid under Hukum Syarak. Only the applicant needs to attend to register the case. Fill in the divorce application form; you get a mention or hearing date within 21 days, and can ask for a sulh (mediation) session if needed. If the husband agrees, the case is usually short and ends with the pronouncement of talaq; if not, the wife may have to change the claim to divorce by ta'liq or fasakh, on the grounds the law allows. After the court's decision, collect it from the court and take it to the religious department (Pejabat Agama Islam) to register the divorce."
+  },
+  {
+   "age_window": null,
    "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Bahagian Perkahwinan dan Pembangunan Keluarga",
    "applies_to": {
     "region": [
@@ -1761,6 +1820,170 @@
    },
    "when_needed": false,
    "where_how": "Register and pay online with one of the 10 KPPI organisers in Selangor: JAIS's Bahagian Undang-Undang Keluarga in Shah Alam, or the district religious office (PAID) of Petaling, Klang, Hulu Langat, Sepang, Gombak, Kuala Langat, Kuala Selangor, Hulu Selangor or Sabak Bernam. JAIS does not authorise private companies to run KPPI. You must attend every module to get the certificate."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "wp"
+    ]
+   },
+   "documents": [
+    "Not listed by JAWI — ask the course centre"
+   ],
+   "fees": [
+    {
+     "amount": "Not stated by the agency — ask the course centre",
+     "label": "Course fee"
+    }
+   ],
+   "id": "muslim-premarriage-course-wp",
+   "in_checklist": true,
+   "last_verified": "2026-12-12",
+   "notes": [
+    "Exempt: people who have married before, OKU, men aged 45 and above, women aged 40 and above.",
+    "Lost certificate: get a copy at JAWI's marriage division with an attendance letter from the course centre, or a statutory declaration before a Muslim Commissioner for Oaths if the centre has closed. JAWI does not state a fee."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "url": "https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk"
+    },
+    {
+     "title": "JAWI — Cawangan Rundingcara dan Pembangunan Keluarga Islam",
+     "url": "https://www.jawi.gov.my/bahagian-jawi-3/bahagian-pembangunan-keluarga-islam/cawangan-rundingcara-dan-pembangunan-keluarga-islam"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Attend the pre-marriage course (Muslims, Federal Territories)",
+   "when": {
+    "deadline": "Before applying for permission to marry — the course certificate (original and copy) is attached to the application",
+    "trigger": "A Muslim who has never married plans to marry in the Federal Territories"
+   },
+   "when_needed": false,
+   "where_how": "Attend the course at a pre-marriage course centre appointed by JAWI (JAWI's Cawangan Rundingcara dan Pembangunan Keluarga Islam is responsible for the appointed centres). JAWI's pages do not explain how to register or list the centres — ask JAWI (03-2274 9333)."
+  },
+  {
+   "age_window": null,
+   "agency": "Jabatan Agama Islam Wilayah Persekutuan (JAWI), Cawangan Nikah Cerai Ruju'",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "wp"
+    ]
+   },
+   "documents": [
+    "Ruju' application form (borang permohonan ruju')",
+    "Divorce record from the Syariah Court of the Federal Territories (Rekod Perceraian)",
+    "Original marriage certificate (Surat Perakuan Nikah)"
+   ],
+   "fees": [
+    {
+     "amount": "RM20 per couple",
+     "label": "Ruju' registration"
+    }
+   ],
+   "id": "muslim-ruju-wp",
+   "in_checklist": true,
+   "last_verified": "2026-12-12",
+   "notes": [
+    "Lost ruju' certificate: apply for a second copy with the application form and a statutory declaration sworn before a Muslim Commissioner for Oaths."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "JAWI — Cawangan Nikah Cerai Ruju'",
+     "url": "https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju"
+    },
+    {
+     "title": "JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "url": "https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Register a ruju' (reconciliation during iddah) (Muslims, Federal Territories)",
+   "when": {
+    "deadline": "The ruju' is processed only after the Syariah Court order on the divorce has been obtained, and only while the wife is still in iddah.",
+    "trigger": "A divorced Muslim couple reconcile (ruju') while the wife is still in her iddah"
+   },
+   "when_needed": false,
+   "where_how": "First register the confirmation of the divorce pronouncement (pengesahan lafaz cerai) at the Syariah Court. After the court order, husband and wife go together before the Registrar of Marriage, Divorce and Ruju' at JAWI."
+  },
+  {
+   "age_window": null,
+   "agency": "Mahkamah Syariah Wilayah Persekutuan, then JAWI (registration)",
+   "applies_to": {
+    "region": [
+     "peninsular"
+    ],
+    "religion": [
+     "muslim"
+    ],
+    "state": [
+     "wp"
+    ]
+   },
+   "documents": [
+    "Syariah Court: not listed on the official pages — ask the court",
+    "Registration at JAWI: the Syariah Court's registration order and the original marriage certificate (Surat Perakuan Nikah)"
+   ],
+   "fees": [
+    {
+     "amount": "RM20 per couple",
+     "label": "Divorce registration at JAWI"
+    },
+    {
+     "amount": "Not stated by the agency",
+     "label": "Syariah Court fees"
+    }
+   ],
+   "id": "muslim-talaq-report-wp",
+   "in_checklist": true,
+   "last_verified": "2026-12-12",
+   "notes": [
+    "The divorce letter (surat cerai) is issued within 2 weeks of registration.",
+    "Law text read on the Attorney General's Chambers portal (Act 303, reprint as at 1 January 2014); later amendment acts were not listed there."
+   ],
+   "person_age": {},
+   "sources": [
+    {
+     "title": "Attorney General's Chambers — Islamic Family Law (Federal Territories) Act 1984 [Act 303], sections 55A, 124 and 125",
+     "url": "https://lom.agc.gov.my/"
+    },
+    {
+     "title": "JAWI — Cawangan Nikah Cerai Ruju'",
+     "url": "https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju"
+    },
+    {
+     "title": "JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga",
+     "url": "https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk"
+    }
+   ],
+   "stage": "life-events",
+   "status": "verified",
+   "title": "Report a talaq pronounced outside court within 7 days (Federal Territories)",
+   "when": {
+    "deadline": "The husband must report the pronouncement to the Syariah Court within 7 days (Act 303, section 55A)",
+    "if_late": "Wilfully failing to report when the Act requires it is an offence: fine up to RM1,000, jail up to 6 months, or both (section 125). Divorcing by talaq outside court without the court's permission is itself an offence with the same maximum penalty (section 124).",
+    "trigger": "A husband pronounces talaq outside court without the court's permission"
+   },
+   "when_needed": false,
+   "where_how": "Go to the Syariah Court where the husband or wife lives to confirm the pronouncement (pengesahan lafaz cerai). The court holds an inquiry into whether the talaq is valid under Hukum Syarak. If it is, the court makes an order approving the divorce, records it and sends a copy of the record to the registrar. Then register the divorce at JAWI with the court's registration order."
   },
   {
    "age_window": {
@@ -2275,7 +2498,7 @@
    "where_how": "Citizens and PRs aged 18+: no application needed — the TIN is created automatically. Everyone else applies through e-Daftar on the MyTax portal (mytax.hasil.gov.my). Keep your details up to date through e-Kemaskini (ez.hasil.gov.my/ci), the Customer Feedback Form, or at the HASiL office handling your file."
   }
  ],
- "last_verified": "2026-11-28",
+ "last_verified": "2026-12-12",
  "stages": [
   {
    "ages": "Before birth",

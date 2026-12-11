@@ -18,4 +18,4 @@ Full item files built from leads, in the same format as `content/items/`. Parts 
 `status: verified` and `last_verified`, move it to `content/items/`, then run `python3 build.py`.
 The build refuses to publish any verified item that still contains `[CHECK]`.
 
-Current drafts — Muslim family law, Federal Territories (JAWI) and Selangor (JAIS) first; other states later.
+No drafts at the moment (the two FT drafts were verified and published on 2026-12-12).

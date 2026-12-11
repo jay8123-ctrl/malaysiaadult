@@ -1,0 +1,32 @@
+id: muslim-ruju-wp
+title: Register a ruju' (reconciliation during iddah) (Muslims, Federal Territories)
+stage: life-events
+status: verified
+last_verified: 2026-12-12
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A divorced Muslim couple reconcile (ruju') while the wife is still in her iddah
+  deadline: >-
+    The ruju' is processed only after the Syariah Court order on the divorce has been obtained, and only while the
+    wife is still in iddah.
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI), Cawangan Nikah Cerai Ruju'
+where_how: >-
+  First register the confirmation of the divorce pronouncement (pengesahan lafaz cerai) at the Syariah Court.
+  After the court order, husband and wife go together before the Registrar of Marriage, Divorce and Ruju' at JAWI.
+documents:
+  - Ruju' application form (borang permohonan ruju')
+  - Divorce record from the Syariah Court of the Federal Territories (Rekod Perceraian)
+  - Original marriage certificate (Surat Perakuan Nikah)
+fees:
+  - label: Ruju' registration
+    amount: RM20 per couple
+notes:
+  - "Lost ruju' certificate: apply for a second copy with the application form and a statutory declaration sworn before a Muslim Commissioner for Oaths."
+sources:
+  - title: JAWI — Cawangan Nikah Cerai Ruju'
+    url: https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk

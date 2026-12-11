@@ -1,0 +1,30 @@
+id: muslim-premarriage-course-wp
+title: Attend the pre-marriage course (Muslims, Federal Territories)
+stage: life-events
+status: verified
+last_verified: 2026-12-12
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A Muslim who has never married plans to marry in the Federal Territories
+  deadline: Before applying for permission to marry — the course certificate (original and copy) is attached to the application
+agency: Jabatan Agama Islam Wilayah Persekutuan (JAWI)
+where_how: >-
+  Attend the course at a pre-marriage course centre appointed by JAWI (JAWI's Cawangan Rundingcara dan
+  Pembangunan Keluarga Islam is responsible for the appointed centres). JAWI's pages do not explain how to
+  register or list the centres — ask JAWI (03-2274 9333).
+documents:
+  - Not listed by JAWI — ask the course centre
+fees:
+  - label: Course fee
+    amount: Not stated by the agency — ask the course centre
+notes:
+  - "Exempt: people who have married before, OKU, men aged 45 and above, women aged 40 and above."
+  - "Lost certificate: get a copy at JAWI's marriage division with an attendance letter from the course centre, or a statutory declaration before a Muslim Commissioner for Oaths if the centre has closed. JAWI does not state a fee."
+sources:
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk
+  - title: JAWI — Cawangan Rundingcara dan Pembangunan Keluarga Islam
+    url: https://www.jawi.gov.my/bahagian-jawi-3/bahagian-pembangunan-keluarga-islam/cawangan-rundingcara-dan-pembangunan-keluarga-islam

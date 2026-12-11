@@ -1,0 +1,42 @@
+id: muslim-divorce-court
+title: Apply for divorce at the Syariah Court (Muslims)
+stage: life-events
+status: verified
+last_verified: 2026-12-12
+applies_to:
+  region: [peninsular, sabah, sarawak]
+  religion: [muslim]
+when:
+  trigger: A Muslim husband or wife wants to end the marriage
+  deadline: >-
+    None stated. A talaq divorce must first be applied for at the Syariah Court and then registered; it is not
+    complete on paper until registered.
+agency: Mahkamah Syariah (state Syariah Court), then the state religious department (registration)
+where_how: >-
+  File at the Syariah Court where the husband or wife lives. The court hears a divorce claim only if the marriage
+  was registered under the law and is valid under Hukum Syarak. Only the applicant needs to attend to register
+  the case. Fill in the divorce application form; you get a mention or hearing date within 21 days, and can ask
+  for a sulh (mediation) session if needed. If the husband agrees, the case is usually short and ends with the
+  pronouncement of talaq; if not, the wife may have to change the claim to divorce by ta'liq or fasakh, on the
+  grounds the law allows. After the court's decision, collect it from the court and take it to the religious
+  department (Pejabat Agama Islam) to register the divorce.
+documents:
+  - Marriage certificate (surat nikah)
+  - Children's birth certificates
+  - MyKad
+  - "Other related documents — the JKSM page advises phoning the court first to confirm the list"
+fees:
+  - label: Syariah Court filing
+    amount: Not stated by the agency
+  - label: Divorce registration
+    amount: Set by each state religious department — not stated by JKSM (Federal Territories RM20 per couple, per JAWI)
+notes:
+  - The divorce certificate is usually ready about 2 weeks after the divorce is registered at the religious office.
+  - "Ways a marriage can be dissolved under the state Islamic family laws: talaq, ta'liq, khulu', fasakh and li'an."
+  - "Claims that can be made at the Syariah Court after divorce: nafkah iddah, mut'ah, harta sepencarian, hadhanah (custody), child maintenance, arrears of maintenance and the right to accommodation."
+  - Each state has its own Islamic family law, so forms, fees and procedure details differ by state.
+sources:
+  - title: JKSM — Soalan Lazim (Perceraian)
+    url: https://www.jksm.gov.my/soalan-lazim/?mcat=1
+  - title: JAWI — Cawangan Nikah Cerai Ruju' (Federal Territories registration fee)
+    url: https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju

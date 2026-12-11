@@ -4,6 +4,9 @@
 # Blocked from this environment: jawi.gov.my, mais.gov.my, islam.gov.my (403); jais.gov.my, jksm.gov.my,
 # esyariah.gov.my (TLS failure). Every lead is from a web-search summary, not a direct read.
 # Several JAWI pages in results appeared years old — confirm everything is current.
+# 2026-12-12: FT talaq report (muslim-talaq-report-wp), FT ruju' (muslim-ruju-wp) and the general Syariah Court
+# divorce item (muslim-divorce-court, from JKSM) were verified and published. Premarriage course, permission and
+# overseas marriage were published for FT/Selangor on 2026-11-28; their leads stay here for the other states.
 
 - id: muslim-premarriage-course
   title: Pre-marriage course (Kursus Praperkahwinan Islam, KPPI)
@@ -57,38 +60,14 @@
     - https://jawi.gov.my/prkahwinan/senarai-prosedur/pernikahan/pendaftaran-nikah-yang-dilangsungkan-di-luar-negara-tanpa-kebenaran-jawi
     - https://www.islam.gov.my/images/garis-panduan/garis_panduan_pengurusan_perkahwinan_perceraian_dan_rujuk_di_luar_negara.pdf
 
-- id: muslim-divorce-out-of-court
-  title: Talaq pronounced outside court — report within 7 days
-  stage: life-events
-  status: unverified
-  applies_to: {religion: [muslim]}
-  lead: >-
-    Federal Territories, Act 303 section 55A: a husband who pronounces talaq outside court without the court's
-    permission must report it to the Syariah Court within 7 days. The court investigates whether the talaq is valid
-    under Hukum Syarak and, if so, orders it registered. JAWI registers the divorce after receiving the Syariah
-    Court's registration order. Equivalent provisions exist in state enactments (not yet checked).
-  caveat: Penalty for failing to report within 7 days NOT found — check the offences part of Act 303.
-  verify_at:
-    - http://www2.esyariah.gov.my/esyariah/mal/portalv1/enakmen/Federal_Updated.nsf/b3ac9c218c8efdc4482568310022d8b3/9aa4ed04212a044a48256fd500184618
-    - https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju
-
-- id: muslim-divorce-court
-  title: Divorce through the Syariah Court (Muslims)
-  stage: life-events
-  status: unverified
-  applies_to: {religion: [muslim]}
-  lead: >-
-    Act 303 section 47 covers divorce by talaq or by court order. File at the Syariah Court where the husband or
-    wife lives. No procedure, fee or timeline details collected yet.
-  verify_at:
-    - http://www2.esyariah.gov.my/esyariah/mal/portalv1/enakmen/Federal_Updated.nsf/b3ac9c218c8efdc4482568310022d8b3/be07751de42d1fb748256fd500115827
-    - https://www.jksm.gov.my/soalan-lazim/?mcat=1
-
 - id: muslim-ruju
-  title: Ruju' (reconciliation during iddah) registration
+  title: Ruju' (reconciliation during iddah) registration — Selangor and other states
   stage: life-events
   status: unverified
   applies_to: {religion: [muslim]}
-  lead: None collected yet — covered in the JAIS "Tatacara Pengurusan Nikah, Cerai dan Pembatalan serta Ruju'" PDF.
+  lead: None collected yet.
+  blocker: >-
+    2026-12-12: Federal Territories published as muslim-ruju-wp (JAWI). The JAIS "Tatacara" PDF online is only an
+    11-page excerpt (cover to the HIV-test section) — it has no ruju' or divorce sections, so Selangor is unverified.
   verify_at:
     - https://www.jais.gov.my/wp-content/uploads/2024/12/TATACARA-PENGURUSAN-NIKAH-CERAI-DAN-PEMBATALAN-SERTA-RUJU-ORANG-ISLAM-NEGERI-SELANGOR.pdf

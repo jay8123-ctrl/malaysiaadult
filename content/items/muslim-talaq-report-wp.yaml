@@ -1,0 +1,40 @@
+id: muslim-talaq-report-wp
+title: Report a talaq pronounced outside court within 7 days (Federal Territories)
+stage: life-events
+status: verified
+last_verified: 2026-12-12
+applies_to:
+  region: [peninsular]
+  religion: [muslim]
+  state: [wp]
+when:
+  trigger: A husband pronounces talaq outside court without the court's permission
+  deadline: The husband must report the pronouncement to the Syariah Court within 7 days (Act 303, section 55A)
+  if_late: >-
+    Wilfully failing to report when the Act requires it is an offence: fine up to RM1,000, jail up to 6 months, or
+    both (section 125). Divorcing by talaq outside court without the court's permission is itself an offence with
+    the same maximum penalty (section 124).
+agency: Mahkamah Syariah Wilayah Persekutuan, then JAWI (registration)
+where_how: >-
+  Go to the Syariah Court where the husband or wife lives to confirm the pronouncement (pengesahan lafaz cerai).
+  The court holds an inquiry into whether the talaq is valid under Hukum Syarak. If it is, the court makes an
+  order approving the divorce, records it and sends a copy of the record to the registrar. Then register the
+  divorce at JAWI with the court's registration order.
+documents:
+  - "Syariah Court: not listed on the official pages — ask the court"
+  - "Registration at JAWI: the Syariah Court's registration order and the original marriage certificate (Surat Perakuan Nikah)"
+fees:
+  - label: Divorce registration at JAWI
+    amount: RM20 per couple
+  - label: Syariah Court fees
+    amount: Not stated by the agency
+notes:
+  - The divorce letter (surat cerai) is issued within 2 weeks of registration.
+  - "Law text read on the Attorney General's Chambers portal (Act 303, reprint as at 1 January 2014); later amendment acts were not listed there."
+sources:
+  - title: Attorney General's Chambers — Islamic Family Law (Federal Territories) Act 1984 [Act 303], sections 55A, 124 and 125
+    url: https://lom.agc.gov.my/
+  - title: JAWI — Cawangan Nikah Cerai Ruju'
+    url: https://www.jawi.gov.my/index.php/bahagianjawi/perkahwinan-a-pembangunan-keluarga/nikah-cerai-a-ruju
+  - title: JAWI — Soalan Lazim Bahagian Perkahwinan dan Pembangunan Keluarga
+    url: https://jawi.gov.my/index.php/component/content/article?id=3525%3Asoalan-lazimbppk
